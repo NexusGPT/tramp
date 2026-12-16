@@ -1,4 +1,4 @@
-<img src="docs/images/banner.svg" alt="tramp, the open-source Ramp alternative, on iPhone, in the browser, on Mac and on Windows" width="100%">
+<img src="docs/images/banner-loop.svg" alt="tramp, the open-source Ramp alternative, on iPhone, in the browser, on Mac and on Windows" width="100%">
 
 <h1 align="center">The open-source Ramp alternative</h1>
 
