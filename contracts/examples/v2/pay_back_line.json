@@ -1,0 +1,15 @@
+{
+  "id": "pbl_democ16239",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "payBackId": "pb_demo01",
+  "amount": {
+    "cents": 4680,
+    "currency": "EUR"
+  },
+  "vatAmount": {
+    "cents": 812,
+    "currency": "EUR"
+  },
+  "memo": "Train to Namur"
+}

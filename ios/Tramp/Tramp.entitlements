@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Lane ios-release. Push: the App ID needs the Push Notifications capability in your Apple team.
+     "development" is right for device builds; the App Store export sets "production" from the distribution profile.
+     The server's Apple push key (gap g-push-key) is a server setting and never enters this file. -->
+<plist version="1.0">
+<dict>
+	<key>aps-environment</key>
+	<string>development</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+{
+  "id": "aiir_demo6c92b3",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "fromDate": "2026-11-17",
+  "toDate": "2026-11-17",
+  "startedAt": "2026-11-17T09:12:00+01:00",
+  "endedAt": "2026-11-17T09:12:00+01:00",
+  "state": "Example",
+  "rowsWritten": 1,
+  "errorCode": "Example"
+}

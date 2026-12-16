@@ -1,0 +1,29 @@
+{
+  "id": "sxp_demof1da69",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "sourceKind": "report",
+  "reportId": "rpt_demo01",
+  "dataset": "movements",
+  "content": "aggregated",
+  "format": "csv",
+  "columns": {},
+  "steps": {},
+  "destinationKind": "people",
+  "recipientPersonIds": [
+    "per_demo01"
+  ],
+  "exportTargetId": "xtg_demo01",
+  "folder": "Example",
+  "message": "Example",
+  "schedule": {},
+  "notifyOn": "none",
+  "runAsPersonId": "per_demo01",
+  "state": "on",
+  "nextRunAt": "2026-11-17T09:12:00+01:00",
+  "lastRunAt": "2026-11-17T09:12:00+01:00",
+  "createdBy": "per_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00"
+}

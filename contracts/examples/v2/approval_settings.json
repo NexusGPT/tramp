@@ -1,0 +1,10 @@
+{
+  "organisationId": "org_demo01",
+  "fallbackGroupId": "pgp_demo01",
+  "remindEveryDays": 1,
+  "escalateAfterDays": 1,
+  "delegationManagedBy": "each_person",
+  "aiReviewOn": false,
+  "aiMayClearExpenses": false,
+  "policyChangeReviewOn": false
+}

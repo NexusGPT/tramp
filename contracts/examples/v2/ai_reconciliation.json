@@ -1,0 +1,21 @@
+{
+  "id": "airc_demo68ae57",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "month": "2026-11",
+  "supplierId": "sup_demo01",
+  "importedCost": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "movementId": "mv_demo01",
+  "billId": "bill_demo01",
+  "difference": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "fxRateId": "fxr_demo01",
+  "state": "Example",
+  "reason": "Example"
+}

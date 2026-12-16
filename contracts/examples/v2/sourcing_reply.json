@@ -1,0 +1,12 @@
+{
+  "id": "svr_demo95e863",
+  "organisationId": "org_demo01",
+  "eventId": "ref_demo01",
+  "supplierId": "sup_demo01",
+  "invitedEmail": "Example",
+  "linkTokenHash": "Example",
+  "ndaAcceptedAt": "2026-11-17T09:12:00+01:00",
+  "answers": {},
+  "score": 1,
+  "invitedAt": "2026-11-17T09:12:00+01:00"
+}

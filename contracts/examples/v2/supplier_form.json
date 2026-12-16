@@ -1,0 +1,15 @@
+{
+  "id": "sfm_demoadd23a",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "outsideMessageId": "req_demo01",
+  "asks": [
+    "bank_details"
+  ],
+  "linkTokenSha256": "Example",
+  "expiresAt": "2026-11-17T09:12:00+01:00",
+  "state": "sent",
+  "answeredChangeId": "sch_demo01",
+  "codeSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "codeExpiresAt": "2026-11-17T09:27:00+01:00"
+}

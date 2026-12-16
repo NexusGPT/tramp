@@ -1,0 +1,10 @@
+{
+  "id": "aplm_demofa5a03",
+  "organisationId": "org_demo01",
+  "groupId": "pgp_demo01",
+  "limit": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "source": "person"
+}

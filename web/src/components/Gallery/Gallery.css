@@ -1,0 +1,126 @@
+/* tramp web kit · the gallery page only. Its page frame stands in for the app shell (web-frame's part). */
+.tk-gallery {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--tx);
+  position: relative;
+  overflow: hidden;
+}
+
+.tk-gallery::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--aur);
+  opacity: .45;
+  pointer-events: none;
+}
+
+.tk-gallery > * {
+  position: relative;
+}
+
+.tk-g-top {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  height: var(--h-bar);
+  padding: 0 var(--sp-8);
+  flex: none;
+}
+
+.tk-g-top .tk-tabs {
+  border-bottom: 0;
+}
+
+.tk-g-name {
+  font-weight: var(--weight-medium);
+}
+
+.tk-g-theme {
+  margin-left: auto;
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.tk-g-panel {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tk-g-panel:focus {
+  outline: none;
+}
+
+.tk-g-page {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  padding: var(--sp-2) var(--sp-8) var(--sp-6);
+}
+
+.tk-g-grid2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.tk-g-grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-6);
+  align-content: start;
+}
+
+.tk-g-label {
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--mu);
+  margin-bottom: var(--sp-3);
+}
+
+.tk-g-muted {
+  color: var(--mu);
+}
+
+.tk-g-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.tk-g-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+}
+
+.tk-g-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.tk-g-tabtext {
+  color: var(--mu);
+  margin-top: calc(var(--sp-6) * -1 + var(--sp-3));
+}
+
+.tk-g-gap {
+  flex: 1;
+}

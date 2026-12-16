@@ -1,0 +1,22 @@
+{
+  "id": "crn_demo7e23b7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "contactId": "cuc_demo01",
+  "number": "Example",
+  "date": "2026-11-17",
+  "memo": "Example",
+  "total": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "balance": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "invoiceId": "inv_demo01",
+  "pdfFileKey": "Example",
+  "syncState": "Example"
+}

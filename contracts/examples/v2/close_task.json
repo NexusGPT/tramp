@@ -1,0 +1,19 @@
+{
+  "id": "ctk_demodda915",
+  "organisationId": "org_demo01",
+  "templateId": "ctt_demo01",
+  "closePeriodId": "clp_demo01",
+  "title": "Example",
+  "group": "Example",
+  "assignee": "per_demo01",
+  "approver": "per_demo01",
+  "dueDate": "2026-11-17",
+  "state": "todo",
+  "doneBy": "per_demo01",
+  "doneAt": "2026-11-17T09:12:00+01:00",
+  "evidenceDocumentId": "doc_demo01",
+  "note": "Example",
+  "approvedBy": "per_demo01",
+  "approvedAt": "2026-11-17T09:12:00+01:00",
+  "sendBackReason": "Example"
+}

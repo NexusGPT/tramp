@@ -1,0 +1,35 @@
+/* tramp web kit · KeyValue (look-ramp.css .kv · hand.css .kv.kvs) */
+.tk-kv {
+  display: grid;
+  grid-template-columns: var(--w-kv-label) minmax(0, 1fr);
+  column-gap: var(--sp-4);
+}
+
+.tk-kv[data-space="inset"] {
+  padding: var(--sp-1) var(--sp-6) var(--sp-3);
+}
+
+.tk-kv-row {
+  display: contents;
+}
+
+.tk-kv dt,
+.tk-kv dd {
+  min-height: var(--h-l);
+  display: flex;
+  align-items: center;
+  margin: 0;
+  min-width: 0;
+}
+
+.tk-kv dt {
+  color: var(--mu);
+}
+
+.tk-kv dd {
+  font-weight: var(--weight-medium);
+}
+
+.tk-kv dd[data-tone="late"] {
+  color: var(--late);
+}

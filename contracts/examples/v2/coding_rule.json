@@ -1,0 +1,14 @@
+{
+  "id": "cr_demo7319a1",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "card",
+  "name": "Example",
+  "conditions": [],
+  "outputs": [],
+  "markReady": false,
+  "appliesTo": "Example",
+  "state": "active",
+  "createdBy": "per_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

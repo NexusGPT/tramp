@@ -1,0 +1,25 @@
+{
+  "id": "pul_demo05e0be",
+  "organisationId": "org_demo01",
+  "poId": "ref_demo01",
+  "position": 1,
+  "description": "Example",
+  "quantityMilli": 2000,
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "isGoods": false,
+  "startDate": "2026-11-17",
+  "endDate": "2026-11-17",
+  "accrualCadence": "monthly",
+  "savingKind": "price_reduction",
+  "saving": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

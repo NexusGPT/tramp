@@ -1,0 +1,69 @@
+{
+  "billId": "bill_team00001",
+  "entity": {
+    "id": "ent_team00001",
+    "name": "Bureau Verhaegen"
+  },
+  "supplier": {
+    "id": "sup_delvaux01",
+    "name": "Delvaux Transport & Logistique BVBA"
+  },
+  "number": "DT-2026-118",
+  "amount": {
+    "cents": 163346,
+    "currency": "EUR"
+  },
+  "vat": {
+    "cents": 28349,
+    "currency": "EUR"
+  },
+  "issuedOn": "2026-11-12",
+  "dueOn": "2026-12-12",
+  "iban": "BE34 0019 9471 8821",
+  "lastPaidIban": "BE71 0961 2345 6760",
+  "reference": "+++118/2026/11845+++",
+  "file": {
+    "url": "https://tramp.example/files/bill_dt2026118?sig=example",
+    "expiresAt": "2026-11-17T10:12:00+01:00",
+    "fileName": "DT-2026-118.pdf",
+    "contentType": "application/pdf"
+  },
+  "source": "photo",
+  "stage": "to_approve",
+  "addedBy": {
+    "id": "per_teamlead1",
+    "name": "Lotte Verhaegen",
+    "initials": "LV"
+  },
+  "warnings": [
+    "new_bank_account"
+  ],
+  "approval": {
+    "mode": "blocked_needs_second_finance_lead",
+    "stepsTotal": 2,
+    "currentStep": 1,
+    "steps": [
+      {
+        "step": 1,
+        "rule": "Member",
+        "expected": null,
+        "verdict": null,
+        "by": null,
+        "at": null
+      },
+      {
+        "step": 2,
+        "rule": "Finance lead · bills of €500 and more",
+        "expected": null,
+        "verdict": null,
+        "by": null,
+        "at": null
+      }
+    ],
+    "youMayApprove": false,
+    "whyNotYou": "you_added_it"
+  },
+  "payment": null,
+  "paymentOrder": null,
+  "currency": "EUR"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pcf_demo14d996",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "personId": "per_demo01",
+  "action": "approve",
+  "subjectType": "Example",
+  "subjectId": "ref_demo01",
+  "askedByGrantId": "ref_demo01",
+  "state": "waiting",
+  "expiresAt": "2026-11-17T09:12:00+01:00"
+}

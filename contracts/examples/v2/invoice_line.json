@@ -1,0 +1,24 @@
+{
+  "id": "invl_demo567340",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "parentType": "invoice",
+  "parentId": "ref_demo01",
+  "productId": "prd_demo01",
+  "description": "Example",
+  "quantityMilli": 1,
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "vatCode": "Example",
+  "vatRateBasisPoints": 1,
+  "lineTotal": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "vatAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

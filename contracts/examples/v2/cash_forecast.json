@@ -1,0 +1,16 @@
+{
+  "id": "cfc_demo5ce13b",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "cashAccountId": "cac_demo01",
+  "computedAt": "2026-11-17T09:12:00+01:00",
+  "startBalance": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "startReadAt": "2026-11-17T09:12:00+01:00",
+  "weeks": [],
+  "lines": {},
+  "settingsHash": "Example"
+}

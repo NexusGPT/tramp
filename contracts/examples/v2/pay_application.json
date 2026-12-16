@@ -1,0 +1,13 @@
+{
+  "id": "pap_democbe2a9",
+  "organisationId": "org_demo01",
+  "project": "Example",
+  "periodEnd": "Example",
+  "billIds": [
+    "bill_demo01"
+  ],
+  "invoiceIds": [
+    "example"
+  ],
+  "fileDocumentId": "doc_demo01"
+}

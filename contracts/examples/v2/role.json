@@ -1,0 +1,19 @@
+{
+  "id": "rol_demo8dca46",
+  "organisationId": "org_demo01",
+  "name": "Centre bookkeeper",
+  "description": "Example",
+  "kind": "base",
+  "builtIn": "Example",
+  "baseRolesAllowed": [
+    "member"
+  ],
+  "actions": [
+    "read_bills"
+  ],
+  "fixedActions": [
+    "read_bills"
+  ],
+  "scopable": false,
+  "createdBy": "per_demo01"
+}

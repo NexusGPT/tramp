@@ -1,0 +1,37 @@
+/* tramp web kit · StatusWord (look-ramp.css .sd · hand.css .sd.ok) */
+.tk-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  white-space: nowrap;
+}
+
+.tk-status::before {
+  content: "";
+  width: var(--sp-1-5);
+  height: var(--sp-1-5);
+  border-radius: 50%;
+  flex: none;
+  background: var(--line2);
+}
+
+.tk-status[data-tone="late"] {
+  color: var(--late);
+  font-weight: var(--weight-medium);
+}
+
+.tk-status[data-tone="late"]::before {
+  background: var(--late);
+}
+
+.tk-status[data-tone="wait"]::before {
+  background: var(--waitdot);
+}
+
+.tk-status[data-tone="ok"]::before {
+  background: var(--ok);
+}
+
+.tk-status[data-tone="muted"] {
+  color: var(--mu);
+}

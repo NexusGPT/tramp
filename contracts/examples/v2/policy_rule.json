@@ -1,0 +1,17 @@
+{
+  "id": "pr_demo0d9a23",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "policyVersionId": "pv_demo01",
+  "appliesTo": "expense",
+  "kind": "requirement",
+  "sentence": "Example",
+  "conditions": {},
+  "audience": {},
+  "effect": {},
+  "outcome": "out_of_policy",
+  "notifyPersonId": "per_demo01",
+  "fromTemplate": false,
+  "changed": false,
+  "writtenByArea": "Example"
+}

@@ -1,0 +1,56 @@
+{
+  "person": {
+    "id": "per_camille1",
+    "name": "Camille Lefèvre",
+    "initials": "CL",
+    "email": "camille@centres-example.test"
+  },
+  "access": {
+    "role": "member",
+    "scope": {
+      "kind": "entities",
+      "entityIds": [
+        "ent_aurore01"
+      ]
+    }
+  },
+  "organisation": {
+    "id": "org_demogroup",
+    "name": "Groupe Aurore",
+    "entityWord": {
+      "singular": "Centre",
+      "plural": "Centres"
+    }
+  },
+  "entitiesInScope": [
+    {
+      "id": "ent_aurore01",
+      "name": "Centre Aurore"
+    }
+  ],
+  "loneMode": false,
+  "groupShown": true,
+  "entityCount": 3,
+  "rights": {
+    "read": true,
+    "export_month": false,
+    "add_document": true,
+    "set_reason": true,
+    "decide_reason": false,
+    "confirm_pair": true,
+    "send_request": true,
+    "decide_duplicate": true,
+    "add_bill": true,
+    "correct_bill": true,
+    "approve_bill": true,
+    "pay_bill": true,
+    "change_rules": false,
+    "invite_person": false,
+    "remove_person": false,
+    "add_entity": false,
+    "update_organisation": false,
+    "manage_connection": false,
+    "register_device": true
+  },
+  "dataMode": "full"
+}

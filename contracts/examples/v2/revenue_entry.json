@@ -1,0 +1,14 @@
+{
+  "id": "rev_demo84ccfe",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "invoiceId": "inv_demo01",
+  "month": "2026-11",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "deferredAccount": "Example",
+  "unbilledAccount": "Example",
+  "state": "proposed"
+}

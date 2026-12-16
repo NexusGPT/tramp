@@ -1,0 +1,16 @@
+{
+  "id": "bsc_demoa4ed93",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "termsDays": 1,
+  "poNumber": "Example",
+  "billingDay": 1,
+  "memo": "Example",
+  "footer": "Example",
+  "collectionMethod": "transfer",
+  "paymentMethods": "Example",
+  "state": "active",
+  "nextDraftOn": "2026-11-17",
+  "revenueSpread": false
+}

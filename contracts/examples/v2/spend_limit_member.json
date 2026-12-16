@@ -1,0 +1,8 @@
+{
+  "id": "lmm_demo775293",
+  "organisationId": "org_demo01",
+  "spendLimitId": "lim_demo01",
+  "personId": "per_demo01",
+  "suspendedAt": "2026-11-17T09:12:00+01:00",
+  "suspendedBy": "per_demo01"
+}

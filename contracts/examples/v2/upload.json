@@ -1,0 +1,12 @@
+{
+  "id": "upl_demobb73aa",
+  "organisationId": "org_demo01",
+  "fileKey": "Example",
+  "sizeBytes": 1,
+  "contentType": "Example",
+  "sha256": "Example",
+  "state": "waiting",
+  "expiresAt": "2026-11-17T09:12:00+01:00",
+  "usedByType": "Example",
+  "usedById": "ref_demo01"
+}

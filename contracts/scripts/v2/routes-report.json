@@ -1,0 +1,33 @@
+{
+ "rows": 911,
+ "skipped": [
+  [
+   "accounting-sync",
+   "—"
+  ],
+  [
+   "expenses",
+   "(assistant)"
+  ],
+  [
+   "expenses",
+   "(policy questions)"
+  ],
+  [
+   "expenses",
+   "(spend programs, limits)"
+  ],
+  [
+   "expenses",
+   "(spend requests)"
+  ],
+  [
+   "expenses",
+   "(sender addresses)"
+  ],
+  [
+   "expenses",
+   "(person fields)"
+  ]
+ ]
+}

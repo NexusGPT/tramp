@@ -1,0 +1,11 @@
+{
+  "id": "ptp_demoefd648",
+  "organisationId": "org_demo01",
+  "email": "person@example.test",
+  "name": "Example",
+  "supplierIds": [
+    "example"
+  ],
+  "invitedBy": "per_demo01",
+  "lastSignInAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "acr_demo7fef72",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "month": "2026-11",
+  "kind": "card",
+  "state": "draft",
+  "postingDate": "2026-11-17",
+  "reversalDate": "2026-11-17",
+  "memo": "Example",
+  "lineFormat": "per_item",
+  "total": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "entryRef": "ext-demo-01",
+  "reversalRef": "ext-demo-01",
+  "preparedBy": "per_demo01",
+  "syncedBy": "per_demo01"
+}

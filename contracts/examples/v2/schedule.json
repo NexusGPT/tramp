@@ -1,0 +1,23 @@
+{
+  "id": "scd_demo11e9ba",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "amortization",
+  "subjectType": "movement",
+  "subjectId": "ref_demo01",
+  "supplierId": "sup_demo01",
+  "total": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "startMonth": "2026-11",
+  "endMonth": "2026-11",
+  "balanceAccount": "Example",
+  "expenseAccount": "Example",
+  "assetClass": "Example",
+  "usefulLifeMonths": 1,
+  "managedBy": "tramp",
+  "state": "active",
+  "createdBy": "per_demo01",
+  "source": "person"
+}

@@ -1,0 +1,29 @@
+{
+  "budgetLineId": "bdl_demo01",
+  "plan": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "actual": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "committed": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "thisItem": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "remainingAfter": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "takenAt": "2026-11-17T09:12:00+01:00",
+  "remainingPercent": 12.5,
+  "budgetOwners": [
+    "per_demo01"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pbt_demo136055",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "rhythm": "Example",
+  "runDate": "2026-11-17",
+  "payingAccount": "Example",
+  "state": "open",
+  "kind": "pay_back",
+  "name": "Example",
+  "builtBy": "per_demo01",
+  "releasedBy": "per_demo01",
+  "bankCall": "one"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "pbst_demo611653",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "payBacksEnabled": false,
+  "purchaseEnabled": false,
+  "kilometresEnabled": false,
+  "dailyAllowanceEnabled": false,
+  "kilometreRate": {
+    "micros": 420000,
+    "currency": "EUR",
+    "per": "km"
+  },
+  "declarationMax": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "manualKmMax": 1,
+  "approverRule": "manager",
+  "paymentDay": 1,
+  "messagePattern": "Example",
+  "updatedAt": "2026-11-17T09:12:00+01:00"
+}

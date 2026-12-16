@@ -1,0 +1,15 @@
+{
+  "id": "syr_demo97494a",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "entityIds": [
+    "ent_demo01"
+  ],
+  "trigger": "button",
+  "startedBy": "per_demo01",
+  "startedAt": "2026-11-17T09:12:00+01:00",
+  "finishedAt": "2026-11-17T09:12:00+01:00",
+  "syncedCount": 12,
+  "failedCount": 1,
+  "skippedCount": 0
+}

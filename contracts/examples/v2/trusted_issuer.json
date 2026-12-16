@@ -1,0 +1,10 @@
+{
+  "id": "iss_demodf7c23",
+  "organisationId": "org_demo01",
+  "issuerUrl": "https://issuer.example.test",
+  "kind": "claude",
+  "audience": "Example",
+  "addedBy": "per_demo01",
+  "state": "enabled",
+  "addedAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vcl_demo649d8c",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "country": "Example",
+  "period": "Example",
+  "codingIds": [
+    "cod_demo01"
+  ],
+  "vatTotal": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "fileKey": "Example",
+  "state": "draft"
+}

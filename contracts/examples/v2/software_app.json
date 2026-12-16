@@ -1,0 +1,10 @@
+{
+  "id": "swa_demo112605",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "name": "Example",
+  "domain": "Example",
+  "source": "bank",
+  "assignedUsers": 1,
+  "activeUsers": 1
+}

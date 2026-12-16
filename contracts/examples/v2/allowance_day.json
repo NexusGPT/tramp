@@ -1,0 +1,19 @@
+{
+  "id": "pad_demof63f35",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "payBackId": "pb_demo01",
+  "date": "2026-11-17",
+  "country": "Example",
+  "place": "Example",
+  "departureTime": "Example",
+  "returnTime": "Example",
+  "breakfast": "Example",
+  "lunch": "Example",
+  "dinnerProvided": false,
+  "rateId": "ref_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

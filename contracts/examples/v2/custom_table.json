@@ -1,0 +1,8 @@
+{
+  "id": "ctb_demob45925",
+  "organisationId": "org_demo01",
+  "kind": "native_extension",
+  "apiName": "project_codes",
+  "label": "Project codes",
+  "nativeTable": "Example"
+}

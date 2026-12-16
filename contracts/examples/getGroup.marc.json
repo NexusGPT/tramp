@@ -1,0 +1,118 @@
+{
+  "shown": true,
+  "month": "2026-11",
+  "waiting": {
+    "count": 11,
+    "total": {
+      "cents": 1070613,
+      "currency": "EUR"
+    },
+    "lateCount": 2,
+    "oldestPaidOn": "2026-10-17"
+  },
+  "entities": [
+    {
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "month": "2026-11",
+      "waiting": {
+        "count": 6,
+        "total": {
+          "cents": 770613,
+          "currency": "EUR"
+        },
+        "lateCount": 2,
+        "oldestPaidOn": "2026-10-17"
+      },
+      "matched": {
+        "month": "2026-11",
+        "matched": 60,
+        "total": 64,
+        "percent": 94
+      },
+      "paidTwiceCount": 1,
+      "billsWaitingCount": 1,
+      "people": [
+        {
+          "id": "per_camille1",
+          "name": "Camille Lefèvre",
+          "initials": "CL"
+        }
+      ],
+      "connectionAlert": null,
+      "shareOfWaitingPercent": 72
+    },
+    {
+      "entity": {
+        "id": "ent_lumen001",
+        "name": "Centre Lumen"
+      },
+      "month": "2026-11",
+      "waiting": {
+        "count": 3,
+        "total": {
+          "cents": 214000,
+          "currency": "EUR"
+        },
+        "lateCount": 0,
+        "oldestPaidOn": "2026-11-03"
+      },
+      "matched": {
+        "month": "2026-11",
+        "matched": 58,
+        "total": 60,
+        "percent": 97
+      },
+      "paidTwiceCount": 0,
+      "billsWaitingCount": 0,
+      "people": [
+        {
+          "id": "per_sofia001",
+          "name": "Sofia Peeters",
+          "initials": "SP"
+        }
+      ],
+      "connectionAlert": {
+        "kind": "bank",
+        "state": "ends_soon",
+        "on": "2026-11-22"
+      },
+      "shareOfWaitingPercent": 20
+    },
+    {
+      "entity": {
+        "id": "ent_cobalt01",
+        "name": "Centre Cobalt"
+      },
+      "month": "2026-11",
+      "waiting": {
+        "count": 2,
+        "total": {
+          "cents": 86000,
+          "currency": "EUR"
+        },
+        "lateCount": 0,
+        "oldestPaidOn": "2026-11-09"
+      },
+      "matched": {
+        "month": "2026-11",
+        "matched": 68,
+        "total": 69,
+        "percent": 99
+      },
+      "paidTwiceCount": 0,
+      "billsWaitingCount": 0,
+      "people": [
+        {
+          "id": "per_yann0001",
+          "name": "Yann Claes",
+          "initials": "YC"
+        }
+      ],
+      "connectionAlert": null,
+      "shareOfWaitingPercent": 8
+    }
+  ]
+}

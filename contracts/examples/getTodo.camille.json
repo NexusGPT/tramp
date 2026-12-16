@@ -1,0 +1,195 @@
+{
+  "today": "2026-11-17",
+  "person": {
+    "id": "per_camille1",
+    "name": "Camille Lefèvre",
+    "initials": "CL"
+  },
+  "entities": [
+    {
+      "id": "ent_aurore01",
+      "name": "Centre Aurore"
+    }
+  ],
+  "waiting": {
+    "count": 6,
+    "total": {
+      "cents": 770613,
+      "currency": "EUR"
+    },
+    "lateCount": 2,
+    "oldestPaidOn": "2026-10-17"
+  },
+  "matched": {
+    "month": "2026-11",
+    "matched": 60,
+    "total": 64,
+    "percent": 94
+  },
+  "cards": [
+    {
+      "kind": "document",
+      "count": 3,
+      "total": {
+        "cents": 321634,
+        "currency": "EUR"
+      },
+      "lateCount": 2
+    },
+    {
+      "kind": "bill",
+      "count": 1,
+      "total": {
+        "cents": 163346,
+        "currency": "EUR"
+      },
+      "lateCount": 0
+    },
+    {
+      "kind": "paid_twice",
+      "count": 1,
+      "total": {
+        "cents": 188101,
+        "currency": "EUR"
+      },
+      "lateCount": 0
+    },
+    {
+      "kind": "pair",
+      "count": 1,
+      "total": {
+        "cents": 97532,
+        "currency": "EUR"
+      },
+      "lateCount": 0
+    }
+  ],
+  "items": [
+    {
+      "kind": "document",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_garagenord",
+        "name": "Garage Nordique"
+      },
+      "amount": {
+        "cents": 173140,
+        "currency": "EUR"
+      },
+      "movementId": "mv_gn20261017",
+      "paidOn": "2026-10-17",
+      "state": "late",
+      "daysSincePayment": 31,
+      "daysLeftBeforeHandOver": 3
+    },
+    {
+      "kind": "document",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_cabalpha1",
+        "name": "Cabinet Alpha"
+      },
+      "amount": {
+        "cents": 81743,
+        "currency": "EUR"
+      },
+      "movementId": "mv_ca20261029",
+      "paidOn": "2026-10-29",
+      "state": "late",
+      "daysSincePayment": 19,
+      "daysLeftBeforeHandOver": 9
+    },
+    {
+      "kind": "document",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_studioqz1",
+        "name": "Studio Quartz Architecture & Intérieur"
+      },
+      "amount": {
+        "cents": 66751,
+        "currency": "EUR"
+      },
+      "movementId": "mv_sq20261116",
+      "paidOn": "2026-11-16",
+      "state": "waiting",
+      "daysSincePayment": 1,
+      "daysLeftBeforeHandOver": 13
+    },
+    {
+      "kind": "bill",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_delvaux01",
+        "name": "Delvaux Transport & Logistique BVBA"
+      },
+      "amount": {
+        "cents": 163346,
+        "currency": "EUR"
+      },
+      "billId": "bill_dt2026118",
+      "dueOn": "2026-12-12",
+      "stage": "to_approve",
+      "step": 1,
+      "stepsTotal": 2,
+      "daysToDue": 25,
+      "warnings": [
+        "new_bank_account"
+      ]
+    },
+    {
+      "kind": "paid_twice",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_lumprint1",
+        "name": "Lumiere Print BV"
+      },
+      "amount": {
+        "cents": 188101,
+        "currency": "EUR"
+      },
+      "duplicateId": "dup_lp20261112",
+      "secondPaidOn": "2026-11-12",
+      "sharedFields": [
+        "supplier",
+        "amount",
+        "reference"
+      ]
+    },
+    {
+      "kind": "pair",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_hendrick1",
+        "name": "Hendrickx Print"
+      },
+      "amount": {
+        "cents": 97532,
+        "currency": "EUR"
+      },
+      "pairId": "pair_hp20261102",
+      "movementId": "mv_hp20261102",
+      "paidOn": "2026-11-02",
+      "rule": "equal amount and similar supplier name only",
+      "candidateCount": 1
+    }
+  ]
+}

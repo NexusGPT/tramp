@@ -1,0 +1,12 @@
+{
+  "id": "prp_demob3234b",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "productId": "prd_demo01",
+  "label": "Example",
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "isDefault": false
+}

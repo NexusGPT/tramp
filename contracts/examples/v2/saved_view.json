@@ -1,0 +1,16 @@
+{
+  "id": "svw_demo9b384c",
+  "organisationId": "org_demo01",
+  "ownerPersonId": "per_demo01",
+  "tableKey": "Example",
+  "surface": "web",
+  "name": "Example",
+  "builtIn": false,
+  "filters": {},
+  "dateFilters": {},
+  "sort": {},
+  "groupBy": {},
+  "columns": {},
+  "columnWidths": {},
+  "isDefault": false
+}

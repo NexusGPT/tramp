@@ -1,0 +1,14 @@
+{
+  "id": "amtx_demo2b7ff7",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "mode": "columns",
+  "groupByField": "Example",
+  "currency": "EUR",
+  "defaultApprovers": "Example",
+  "resultColumns": [
+    "example"
+  ],
+  "cells": {},
+  "source": "person"
+}

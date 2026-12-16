@@ -1,0 +1,12 @@
+{
+  "id": "shr_demoaab90d",
+  "organisationId": "org_demo01",
+  "subjectType": "report",
+  "subjectId": "ref_demo01",
+  "access": "view",
+  "recipientPersonId": "per_demo01",
+  "sharedBy": "per_demo01",
+  "accessMode": "sender_view",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "removedAt": "2026-11-17T09:12:00+01:00"
+}

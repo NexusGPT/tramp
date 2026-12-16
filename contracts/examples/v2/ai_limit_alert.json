@@ -1,0 +1,13 @@
+{
+  "id": "aial_demo8c449a",
+  "organisationId": "org_demo01",
+  "limitId": "alim_demo01",
+  "periodStart": "2026-11-17",
+  "threshold": 1,
+  "noticeId": null,
+  "recipients": [
+    "per_demo01"
+  ],
+  "subjectPersonId": "per_demo01",
+  "aiKeyId": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "atl_democ79bb9",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "appId": "dap_demo01",
+  "clientKind": "mcp",
+  "clientName": "Example",
+  "access": "read_only",
+  "scopes": [
+    "example"
+  ],
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "revokedBy": "per_demo01",
+  "endsAt": "2026-11-17T09:12:00+01:00",
+  "lastUseAt": "2026-11-17T09:12:00+01:00",
+  "state": "active"
+}

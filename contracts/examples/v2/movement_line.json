@@ -1,0 +1,11 @@
+{
+  "id": "mvl_demo9d233a",
+  "organisationId": "org_demo01",
+  "movementId": "mv_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "memo": "Example",
+  "position": 1
+}

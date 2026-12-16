@@ -1,0 +1,39 @@
+tramp
+Copyright (c) 2026 tramp contributors
+
+The code of tramp is under the MIT licence in LICENSE, except for the files named below. Each keeps
+its own licence.
+
+Outfit fonts: SIL Open Font License, Version 1.1
+
+  ios/Tramp/Resources/Fonts/Outfit-Regular.ttf
+  ios/Tramp/Resources/Fonts/Outfit-Medium.ttf
+  ios/Tramp/Resources/Fonts/Outfit-SemiBold.ttf
+  web/src/styles/fonts/Outfit-Regular.ttf
+  web/src/styles/fonts/Outfit-Medium.ttf
+  web/src/styles/fonts/Outfit-SemiBold.ttf
+
+  Licence files: ios/Tramp/Resources/Fonts/Outfit-OFL.txt and web/src/styles/fonts/Outfit-OFL.txt
+  Copyright 2021 The Outfit Project Authors.
+
+Lucide icons: ISC License
+
+  ios/Tramp/Resources/Icons/lucide-*.svg (56 files)
+  the Lucide icon shapes in ios/Tramp/App/Router/NavIcon.swift
+  the Lucide icon shapes in web/src/components/Icon/icons.ts
+
+  Licence file: ios/Tramp/Resources/Icons/lucide-LICENSE.txt
+
+Bank and mail logos
+
+The five logos in ios/Tramp/Features/Connections/Logos/ are trademarks of their owners:
+
+  logo-belfius.png               Belfius
+  logo-bnp-paribas-fortis.png    BNP Paribas Fortis
+  logo-ing.png                   ING
+  logo-kbc.png                   KBC
+  logo-outlook.png               Outlook
+
+tramp shows each logo only to name the bank or mail service a person connects. Their owners do not
+make, endorse or sponsor tramp. The logos are not covered by the MIT licence in LICENSE: that licence
+gives no right to use them.

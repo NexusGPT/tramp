@@ -1,0 +1,19 @@
+{
+  "id": "dtk_demo980273",
+  "organisationId": "org_demo01",
+  "appId": "dap_demo01",
+  "agentId": "agid_demo01",
+  "linkId": "atl_demo01",
+  "actsAs": "per_demo01",
+  "kind": "Example",
+  "prefix": "Example",
+  "tokenSha256": "Example",
+  "scopes": [
+    "example"
+  ],
+  "readOnly": false,
+  "parentRefreshId": "dtk_demo01",
+  "expiresAt": "2026-11-17T09:12:00+01:00",
+  "revokedAt": "2026-11-17T09:12:00+01:00",
+  "lastUsedAt": "2026-11-17T09:12:00+01:00"
+}

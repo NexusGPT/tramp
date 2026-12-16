@@ -1,0 +1,19 @@
+{
+  "id": "pos_demo4e1b38",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "numberPrefix": "Example",
+  "nextNumber": "Example",
+  "logoDocumentId": "doc_demo01",
+  "footer": "Example",
+  "billTo": "Example",
+  "shipTo": "Example",
+  "autoCloseDays": 1,
+  "sendOnApproval": false,
+  "overbillingPercentBp": 1,
+  "overbillingAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "threeWayByDefault": false
+}

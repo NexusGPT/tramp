@@ -1,0 +1,14 @@
+{
+  "id": "lsg_demo9e6b3f",
+  "organisationId": "org_demo01",
+  "appId": "dap_demo01",
+  "stage": "build",
+  "category": "Example",
+  "description": "Example",
+  "priceText": "Example",
+  "securityProof": [
+    "soc2_type2"
+  ],
+  "securityPolicyUrl": "https://example.test/item",
+  "securityContactEmail": "security@example.test"
+}

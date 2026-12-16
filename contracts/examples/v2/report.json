@@ -1,0 +1,12 @@
+{
+  "id": "rpt_demoa27297",
+  "organisationId": "org_demo01",
+  "dashboardId": "dsh_demo01",
+  "title": "Example",
+  "definition": {},
+  "origin": "person",
+  "createdBy": "per_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00",
+  "version": 1
+}

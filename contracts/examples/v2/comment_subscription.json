@@ -1,0 +1,8 @@
+{
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectType": "expense",
+  "subjectId": "exp_demo01",
+  "personId": "per_demo01",
+  "state": "subscribed"
+}

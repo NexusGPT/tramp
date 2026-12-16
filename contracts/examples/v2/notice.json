@@ -1,0 +1,22 @@
+{
+  "id": "ntc_demoa81b09",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "recipientKind": "person",
+  "recipientPersonId": "per_demo01",
+  "recipientChannelRuleId": "ccr_demo01",
+  "kind": "Example",
+  "group": "personal",
+  "subjectType": "movement",
+  "subjectId": "ref_demo01",
+  "facts": [],
+  "linkPath": "Example",
+  "linkKind": "screen",
+  "linkFileKey": "Example",
+  "linkExpiresAt": "2026-11-17T09:12:00+01:00",
+  "mandatory": false,
+  "dedupeKey": "Example",
+  "sentByArea": "Example",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "readAt": "2026-11-17T09:12:00+01:00"
+}

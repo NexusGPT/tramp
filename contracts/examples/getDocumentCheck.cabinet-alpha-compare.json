@@ -1,0 +1,60 @@
+{
+  "document": {
+    "id": "doc_caphoto001",
+    "source": "photo",
+    "file": {
+      "url": "https://tramp.example/files/doc_caphoto001?sig=example",
+      "expiresAt": "2026-11-17T10:12:00+01:00",
+      "fileName": "inv-b.jpg",
+      "contentType": "image/jpeg"
+    },
+    "supplier": "Cabinet Alpha",
+    "invoiceNumber": "INV-2291",
+    "total": {
+      "cents": 81743,
+      "currency": "EUR"
+    },
+    "date": "2026-10-28",
+    "reference": "INV-2291",
+    "addedBy": {
+      "id": "per_camille1",
+      "name": "Camille Lefèvre",
+      "initials": "CL"
+    }
+  },
+  "check": {
+    "verdict": "differs",
+    "equalCount": 3,
+    "differs": [
+      "reference"
+    ],
+    "details": {
+      "supplier": {
+        "onDocument": "Cabinet Alpha",
+        "onPayment": "Cabinet Alpha",
+        "equal": true
+      },
+      "total": {
+        "onDocument": {
+          "cents": 81743,
+          "currency": "EUR"
+        },
+        "onPayment": {
+          "cents": 81743,
+          "currency": "EUR"
+        },
+        "equal": true
+      },
+      "date": {
+        "onDocument": "2026-10-28",
+        "onPayment": "2026-10-29",
+        "equal": true
+      },
+      "reference": {
+        "onDocument": "INV-2291",
+        "onPayment": "INV-2219",
+        "equal": false
+      }
+    }
+  }
+}

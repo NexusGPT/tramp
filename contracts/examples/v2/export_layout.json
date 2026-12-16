@@ -1,0 +1,10 @@
+{
+  "id": "xly_demo3cae68",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "subjectKind": "Example",
+  "columns": {},
+  "refundsNegative": false,
+  "preset": "standard"
+}

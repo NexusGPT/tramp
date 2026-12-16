@@ -1,0 +1,10 @@
+{
+  "id": "prd_demo38a007",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "description": "Example",
+  "vatCode": "Example",
+  "ledgerAccount": "Example",
+  "state": "Example"
+}

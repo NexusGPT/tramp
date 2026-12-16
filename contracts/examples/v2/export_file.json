@@ -1,0 +1,16 @@
+{
+  "id": "exf_demo27488e",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "connectionId": "con_demo01",
+  "layoutId": "ref_demo01",
+  "subjectKind": "Example",
+  "itemIds": [
+    "example"
+  ],
+  "fileKey": "Example",
+  "choice": "mark_as_synced",
+  "state": "exported",
+  "createdBy": "per_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

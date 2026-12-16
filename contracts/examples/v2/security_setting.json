@@ -1,0 +1,16 @@
+{
+  "id": "secs_demo6e9b7c",
+  "organisationId": "org_demo01",
+  "methodsByRole": {
+    "rol_demo01": [
+      "email_code",
+      "google"
+    ]
+  },
+  "methodExceptions": [
+    "per_demo01"
+  ],
+  "strictTwoStep": false,
+  "inviteExpiryDays": 14,
+  "scimRemovalWaitDays": 7
+}

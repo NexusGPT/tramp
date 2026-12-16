@@ -1,0 +1,13 @@
+{
+  "id": "sfl_demo13114c",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "contractId": "ctr_demo01",
+  "type": "contract",
+  "typeSource": "person",
+  "version": 1,
+  "versionGroup": "Example",
+  "fileKey": "Example",
+  "expiresOn": "2026-11-17",
+  "uploadedBy": "per_demo01"
+}

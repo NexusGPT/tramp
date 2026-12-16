@@ -1,0 +1,12 @@
+{
+  "id": "apv_demo745e38",
+  "organisationId": "org_demo01",
+  "policyId": "ref_demo01",
+  "number": 1,
+  "tree": {},
+  "state": "draft",
+  "writtenBy": "per_demo01",
+  "publishedAt": "2026-11-17T09:12:00+01:00",
+  "reviewedBy": "per_demo01",
+  "changeNote": "Example"
+}

@@ -1,0 +1,153 @@
+/* tramp web kit · Button (look-base.css .b, .rb · hand.css .sbt, .cp, .vr .b.no · look-ramp.css .ib4)
+   Reject and Send back are neutral outline pills: the lock keeps red for late only (lead, 15 Dec; hand.css .vr .b.no). */
+.tk-btn {
+  position: relative;
+  height: var(--h-tap);
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  flex: none;
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+  color: var(--tx);
+  background: var(--card);
+  box-shadow: inset 0 var(--stroke-hair) 0 var(--glassli), var(--sh1);
+  transition: filter var(--dur-fast) var(--ease-settle), transform var(--dur-fast) var(--ease-settle);
+}
+
+.tk-btn:hover {
+  filter: brightness(.96);
+}
+
+.tk-btn:active {
+  transform: translateY(var(--stroke-hair));
+  filter: brightness(.92);
+}
+
+.tk-btn[data-variant="primary"] {
+  padding: 0 var(--sp-6);
+  background: var(--cy);
+  color: var(--inkc);
+  box-shadow: var(--sh-primary);
+}
+
+.tk-btn[data-variant="ghost"] {
+  background: transparent;
+  box-shadow: inset 0 0 0 var(--stroke-hair) var(--line2);
+}
+
+.tk-btn[data-variant="link"] {
+  padding: 0 var(--sp-3);
+  background: transparent;
+  box-shadow: none;
+  color: var(--mu);
+}
+
+.tk-btn[data-variant="link"]:hover {
+  color: var(--tx);
+  filter: none;
+}
+
+.tk-btn[data-variant="reject"] {
+  background: transparent;
+  box-shadow: inset 0 0 0 var(--stroke-hair) var(--line2);
+  color: var(--tx);
+}
+
+/* the small button of a card or a row: 32 px drawn, 44 px to the finger */
+.tk-btn[data-size="s"] {
+  height: var(--h-s);
+  padding: 0 var(--sp-3-5);
+  gap: var(--sp-1-5);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  background: transparent;
+  box-shadow: inset 0 0 0 var(--stroke-hair) var(--line2);
+}
+
+.tk-btn[data-size="s"]::after {
+  content: "";
+  position: absolute;
+  inset: calc((var(--h-s) - var(--h-tap)) / 2) 0;
+}
+
+.tk-btn[data-size="s"]:hover {
+  background: var(--hover);
+  filter: none;
+}
+
+.tk-btn[data-size="s"][data-variant="primary"] {
+  background: var(--cy);
+  color: var(--inkc);
+  box-shadow: var(--sh-primary);
+}
+
+.tk-btn:disabled {
+  opacity: .45;
+  box-shadow: none;
+  filter: none;
+  transform: none;
+}
+
+/* ---------- the icon-only button ---------- */
+.tk-ibtn {
+  position: relative;
+  width: var(--h-l);
+  height: var(--h-l);
+  flex: none;
+  border-radius: var(--r-pill);
+  display: grid;
+  place-items: center;
+  color: var(--mu);
+  box-shadow: inset 0 0 0 var(--stroke-hair) var(--line2);
+  transition: background var(--dur-fast) var(--ease-settle), color var(--dur-fast) var(--ease-settle);
+}
+
+.tk-ibtn::after {
+  content: "";
+  position: absolute;
+  inset: calc((var(--h-l) - var(--h-tap)) / 2);
+}
+
+.tk-ibtn:hover {
+  color: var(--tx);
+  background: var(--hover);
+}
+
+.tk-ibtn[data-variant="raised"] {
+  width: var(--h-tap);
+  height: var(--h-tap);
+  color: var(--tx);
+  background: var(--card);
+  box-shadow: inset 0 var(--stroke-hair) 0 var(--glassli), var(--sh1);
+}
+
+.tk-ibtn[data-variant="raised"]::after {
+  content: none;
+}
+
+.tk-ibtn[data-variant="plain"] {
+  width: var(--h-s);
+  height: var(--h-s);
+  border-radius: var(--r-s);
+  color: var(--fa);
+  box-shadow: none;
+}
+
+.tk-ibtn[data-variant="plain"]::after {
+  inset: calc((var(--h-s) - var(--h-tap)) / 2);
+}
+
+.tk-ibtn-dot {
+  position: absolute;
+  top: var(--sp-3);
+  right: var(--sp-3);
+  width: var(--sp-2);
+  height: var(--sp-2);
+  border-radius: 50%;
+  background: var(--late);
+  box-shadow: 0 0 0 var(--stroke-focus) var(--card);
+}

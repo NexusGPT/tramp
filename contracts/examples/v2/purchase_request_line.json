@@ -1,0 +1,18 @@
+{
+  "id": "prl_demo062008",
+  "organisationId": "org_demo01",
+  "requestId": "prq_demo01",
+  "description": "Example",
+  "quantityMilli": 1,
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "catalogItemId": "cti_demo01",
+  "startDate": "2026-11-17",
+  "endDate": "2026-11-17"
+}

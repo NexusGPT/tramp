@@ -1,0 +1,10 @@
+{
+  "id": "inr_demo02b4d3",
+  "organisationId": "org_demo01",
+  "kind": "intake",
+  "scope": "general",
+  "supplierId": "sup_demo01",
+  "condition": "Example",
+  "action": "skip",
+  "position": 1
+}

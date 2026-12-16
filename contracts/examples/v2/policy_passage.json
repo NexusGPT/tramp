@@ -1,0 +1,11 @@
+{
+  "id": "ppa_demo278326",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "policyVersionId": "pv_demo01",
+  "number": "Example",
+  "text": "Example",
+  "scope": {},
+  "audience": "employees",
+  "position": 1
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sfd_demo28c62f",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "description": "Example",
+  "type": "text",
+  "options": [
+    "example"
+  ],
+  "expires": false,
+  "expiryFirstDate": "2026-11-17",
+  "expiryRhythm": "weekly"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bc_demo9d966a",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "bankAccountIban": "BE00 1234 5678 9012",
+  "last4": "Example",
+  "holderPersonId": "per_demo01",
+  "programId": "ref_demo01",
+  "firstSeenOn": "2026-11-17",
+  "lastSeenOn": "2026-11-17"
+}

@@ -1,0 +1,94 @@
+/* tramp web kit · PageHead (look-base.css .ph, .crumb, h1.t, .acts · hand.css .hl2, .meta and the 44 px path links) */
+.tk-pagehead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-6);
+  flex: none;
+}
+
+.tk-pagehead-main {
+  min-width: 0;
+}
+
+.tk-crumb {
+  position: relative;
+  z-index: var(--z-bar);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  margin-bottom: var(--sp-1);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+.tk-crumb .tk-icon {
+  color: var(--fa);
+}
+
+/* each level of the path is a 44 px target, drawn at 16 px */
+.tk-crumb-link,
+.tk-crumb-text {
+  display: inline-flex;
+  align-items: center;
+  height: var(--h-tap);
+  margin: calc((var(--line-s) - var(--h-tap)) / 2) 0;
+  padding: 0 var(--sp-1);
+}
+
+.tk-crumb-link {
+  min-width: var(--h-tap);
+  color: var(--mu);
+}
+
+.tk-crumb > :first-child {
+  padding-left: 0;
+}
+
+.tk-crumb-link:hover {
+  color: var(--tx);
+  text-decoration: underline;
+}
+
+.tk-pagehead-title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.tk-pagehead-text {
+  min-width: 0;
+}
+
+.tk-pagehead-h1 {
+  font-size: var(--text-xl);
+  line-height: var(--line-xl);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-title);
+}
+
+.tk-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+  color: var(--mu);
+  white-space: nowrap;
+}
+
+.tk-meta-dot {
+  width: var(--dot-s);
+  height: var(--dot-s);
+  border-radius: 50%;
+  background: var(--fa);
+  flex: none;
+}
+
+.tk-pagehead-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex: none;
+}

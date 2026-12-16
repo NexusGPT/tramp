@@ -1,0 +1,13 @@
+{
+  "id": "sftp_demob9c6c8",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "connectionId": "con_demo01",
+  "direction": "export",
+  "kind": "Example",
+  "layoutId": "ref_demo01",
+  "folder": "Example",
+  "schedule": "daily",
+  "lastRunAt": "2026-11-17T09:12:00+01:00",
+  "lastResult": "Example"
+}

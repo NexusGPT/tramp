@@ -1,0 +1,182 @@
+{
+  "month": "2026-11",
+  "entity": {
+    "id": "ent_aurore01",
+    "name": "Centre Aurore"
+  },
+  "matched": {
+    "month": "2026-11",
+    "matched": 60,
+    "total": 64,
+    "percent": 94
+  },
+  "missingDays": [
+    {
+      "date": "2026-11-04",
+      "total": {
+        "cents": 21460,
+        "currency": "EUR"
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "total": {
+        "cents": 188101,
+        "currency": "EUR"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "total": {
+        "cents": 109218,
+        "currency": "EUR"
+      }
+    }
+  ],
+  "items": [
+    {
+      "movementId": "mv_eb20261126",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-26",
+      "counterparty": "Elec Benelux Energie NV",
+      "amount": {
+        "cents": 109218,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "waiting",
+      "matchSource": null,
+      "matchedBy": null,
+      "documentLabel": null,
+      "askedDate": "2026-11-17",
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_po20261125",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-25",
+      "counterparty": "Papeterie Ouest",
+      "amount": {
+        "cents": 38800,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "matched",
+      "matchSource": "mailbox",
+      "matchedBy": null,
+      "documentLabel": "Invoice PO-118",
+      "askedDate": null,
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_bl20261124",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-24",
+      "counterparty": "Brasserie Lumen & Fils Distribution SRL",
+      "amount": {
+        "cents": 21460,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "matched",
+      "matchSource": "photo",
+      "matchedBy": {
+        "id": "per_camille1",
+        "name": "Camille Lefèvre",
+        "initials": "CL"
+      },
+      "documentLabel": "Invoice BL-5530",
+      "askedDate": null,
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_ca20261121",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-21",
+      "counterparty": "Cabinet Alpha Expertise Comptable SPRL",
+      "amount": {
+        "cents": 81743,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "matched",
+      "matchSource": "mailbox",
+      "matchedBy": null,
+      "documentLabel": "Invoice INV-2291",
+      "askedDate": null,
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_lp20261112",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-12",
+      "counterparty": "Lumiere Print BV",
+      "amount": {
+        "cents": 188101,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "matched",
+      "matchSource": "mailbox",
+      "matchedBy": null,
+      "documentLabel": "Invoice LP-4471",
+      "askedDate": null,
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_lp20261110",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-10",
+      "counterparty": "Lumiere Print BV",
+      "amount": {
+        "cents": 188101,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "paid_twice",
+      "matchSource": null,
+      "matchedBy": null,
+      "documentLabel": null,
+      "askedDate": null,
+      "remindersSent": 0
+    },
+    {
+      "movementId": "mv_bl20261104",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "date": "2026-11-04",
+      "counterparty": "Brasserie Lumen & Fils Distribution SRL",
+      "amount": {
+        "cents": 21460,
+        "currency": "EUR"
+      },
+      "direction": "out",
+      "state": "waiting",
+      "matchSource": null,
+      "matchedBy": null,
+      "documentLabel": null,
+      "askedDate": "2026-11-05",
+      "remindersSent": 2
+    }
+  ]
+}

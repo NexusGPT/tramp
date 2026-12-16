@@ -1,0 +1,52 @@
+/* tramp web kit · Field (look-ramp.css .inp · hand.css .fld label, .inp.typed, .mono) */
+.tk-field {
+  min-width: 0;
+}
+
+.tk-field-label {
+  display: block;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+  font-weight: var(--weight-medium);
+  margin-bottom: var(--sp-2);
+}
+
+.tk-field-input {
+  width: 100%;
+  height: var(--h-tap);
+  border: 0;
+  border-radius: var(--r-m);
+  background: var(--well);
+  box-shadow: var(--sh-well);
+  padding: 0 var(--sp-4);
+  color: var(--tx);
+  outline: none;
+  transition: background var(--dur-fast) var(--ease-settle), box-shadow var(--dur-fast) var(--ease-settle);
+}
+
+.tk-field-input:focus {
+  background: var(--card);
+  box-shadow: 0 0 0 var(--stroke-focus) var(--cy2);
+}
+
+.tk-field-input[data-mono] {
+  font-family: var(--font-mono);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.tk-field-input[aria-invalid="true"] {
+  box-shadow: 0 0 0 var(--stroke-focus) var(--late);
+}
+
+.tk-field-hint {
+  margin-top: var(--sp-2);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+.tk-field-hint[data-error] {
+  color: var(--late);
+}

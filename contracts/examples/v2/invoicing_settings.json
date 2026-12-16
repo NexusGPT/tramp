@@ -1,0 +1,20 @@
+{
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "enabled": false,
+  "legalName": "Example",
+  "address": "Example",
+  "vatNumber": "Example",
+  "companyNumber": "Example",
+  "iban": "BE00 1234 5678 9012",
+  "bic": "Example",
+  "accountHolder": "Example",
+  "vatRates": {},
+  "treatmentMentions": {},
+  "defaultTermsDays": 1,
+  "defaultCc": "Example",
+  "language": "Example",
+  "revenueAccounts": "Example",
+  "peppolOn": false,
+  "seriesId": "ivs_demo01"
+}

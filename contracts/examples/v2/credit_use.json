@@ -1,0 +1,10 @@
+{
+  "id": "cru_demoeb1152",
+  "organisationId": "org_demo01",
+  "creditId": "ref_demo01",
+  "billId": "bill_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

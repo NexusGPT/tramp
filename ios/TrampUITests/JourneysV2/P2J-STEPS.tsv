@@ -1,0 +1,40 @@
+id	step	class	method	people	seed_checkpoint	arrival	screen
+P2J-001	EXP-1.1	P2J_EXP1Tests	test_P2J_001_EXP_1_1	lucas	EXP-1.1	opens the app	exp-i1-to-do-iphone
+P2J-002	EXP-1.2	P2J_EXP1Tests	test_P2J_002_EXP_1_2	lucas	EXP-1.2	Home › the expense row	exp-i2-expense-iphone
+P2J-003	EXP-1.3	P2J_EXP1Tests	test_P2J_003_EXP_1_3	lucas	EXP-1.3	Expense › memo field	exp-i2-expense-iphone
+P2J-004	EXP-1.4	P2J_EXP1Tests	test_P2J_004_EXP_1_4	lucas	EXP-1.4	Expense › Submit	exp-i2-expense-iphone
+P2J-005	PAY-1.1	P2J_PAY1Tests	test_P2J_005_PAY_1_1	ines	PAY-1.1	opens the app, then Pay-backs (ruling 1)	pay-4-1-my-pay-backs-iphone
+P2J-006	PAY-1.2	P2J_PAY1Tests	test_P2J_006_PAY_1_2	ines	PAY-1.2	My pay-backs › New pay-back, Purchase	pay-4-2-new-pay-back-iphone
+P2J-007	PAY-1.3	P2J_PAY1Tests	test_P2J_007_PAY_1_3	camille	PAY-1.3	notice › sent at PAY-1.2	v1-to-do-iphone
+P2J-008	PAY-1.6	P2J_PAY1Tests	test_P2J_008_PAY_1_6	ines	PAY-1.6	To do › the pay-back row	pay-4-8-one-pay-back-iphone
+P2J-009	BUD-2.1	P2J_BUD2Tests	test_P2J_009_BUD_2_1	camille	BUD-2.1	Bills › Delvaux, as in v1 J3 step 2	bud-w4-budget-field-on-bill-iphone
+P2J-010	BUD-2.2	P2J_BUD2Tests	test_P2J_010_BUD_2_2	nora	BUD-2.2	opens the app	v1-to-do-iphone
+P2J-011	BUD-2.3	P2J_BUD2Tests	test_P2J_011_BUD_2_3	nora	BUD-2.3	To do › the row	bud-w4-budget-field-on-bill-iphone
+P2J-012	BUD-2.4	P2J_BUD2Tests	test_P2J_012_BUD_2_4	marc	BUD-2.4	notice › to the next approver after BUD-2.3	bud-w4-budget-field-on-bill-iphone
+P2J-013	BUD-2.5	P2J_BUD2Tests	test_P2J_013_BUD_2_5	nora	BUD-2.5	notice › the 80% alert after BUD-2.4	bud-w3-my-budget-lines-iphone
+P2J-014	CASH-2.3	P2J_CASH2Tests	test_P2J_014_CASH_2_3	camille	CASH-2.3	notice › sent at CASH-2.2	apr-i2-approve-iphone
+P2J-015	ACC-3.1	P2J_ACC3Tests	test_P2J_015_ACC_3_1	camille	ACC-3.1	Check the document › Match and close (v1 J1 step 3)	acc-4-11-payment-coding-iphone
+P2J-016	ACC-3.2	P2J_ACC3Tests	test_P2J_016_ACC_3_2	camille	ACC-3.1	Coding › Split (replays ACC-3.1)	acc-4-3-split-iphone
+P2J-017	CLOSE-1.3	P2J_CLOSE1Tests	test_P2J_017_CLOSE_1_3	camille	CLOSE-1.3	opens the app	v1-to-do-iphone
+P2J-018	CLOSE-1.4	P2J_CLOSE1Tests	test_P2J_018_CLOSE_1_4	camille	CLOSE-1.4	To do › the item, then the shutter	v1-check-the-document-iphone
+P2J-019	CLOSE-1.5	P2J_CLOSE1Tests	test_P2J_019_CLOSE_1_5	camille	CLOSE-1.5	To do › the close_task row	close-i1-close-tasks-iphone
+P2J-020	BILL-1.4	P2J_BILL1Tests	test_P2J_020_BILL_1_4	marc	BILL-1.4	notice › "DT-2026-121 waits for you." sent at BILL-1.3	bill-4-2-bill-iphone
+P2J-021	SUP-1.1	P2J_SUP1Tests	test_P2J_021_SUP_1_1	camille	SUP-1.1	To do › the Delvaux bill	sup-w9-supplier-change-on-bill-iphone
+P2J-022	SUP-1.2	P2J_SUP1Tests	test_P2J_022_SUP_1_2	marc	SUP-1.2	notice › Marc's push after SUP-1.1	sup-w9-supplier-change-on-bill-iphone
+P2J-023	SUP-1.3	P2J_SUP1Tests	test_P2J_023_SUP_1_3	camille	SUP-1.3	Bill › Pay, after both approvals	v1-pay-iphone
+P2J-024	PUR-2.1	P2J_PUR2Tests	test_P2J_024_PUR_2_1	julie	PUR-2.1	opens the app	v1-to-do-iphone
+P2J-025	PUR-2.2	P2J_PUR2Tests	test_P2J_025_PUR_2_2	julie	PUR-2.2	To do › the row	pur-4-10-record-a-delivery-iphone
+P2J-026	INV-2.2	P2J_INV2Tests	test_P2J_026_INV_2_2	marc	INV-2.2	opens the app	v1-to-do-iphone
+P2J-027	INV-2.3	P2J_INV2Tests	test_P2J_027_INV_2_3	marc	INV-2.3	To do › the row	inv-4-9-money-in-payment-iphone
+P2J-028	APR-1.1	P2J_APR1Tests	test_P2J_028_APR_1_1	camille	APR-1.1	To do › To approve	apr-i1-approvals-iphone
+P2J-029	APR-1.2	P2J_APR1Tests	test_P2J_029_APR_1_2	camille	APR-1.2	Approvals › the row	apr-i2-approve-iphone
+P2J-030	SEC-1.5	P2J_SEC1Tests	test_P2J_030_SEC_1_5	camille	SEC-1.5	To do › Inès's pay-back row	pay-4-8-one-pay-back-iphone
+P2J-031	AI-3.2	P2J_AI3Tests	test_P2J_031_AI_3_2	camille	AI-3.2	To do › the Delvaux bill row	ai-4-2-ai-box-on-bill-iphone
+P2J-032	AI-3.3	P2J_AI3Tests	test_P2J_032_AI_3_3	camille	AI-3.3	AI box › the flag's dismiss	ai-4-2-ai-box-on-bill-iphone
+P2J-033	AI-3.4	P2J_AI3Tests	test_P2J_033_AI_3_4	marc	AI-3.4	notice › to the next approver after AI-3.3	apr-i2-approve-iphone
+P2J-034	ENT-2.1	P2J_ENT2Tests	test_P2J_034_ENT_2_1	camille	ENT-2.1	opens the app	v1-to-do-iphone
+P2J-035	ENT-2.2	P2J_ENT2Tests	test_P2J_035_ENT_2_2	camille	ENT-2.2	To do › the item	ent-4-7-payment-original-amount-iphone
+P2J-036	ENT-2.3	P2J_ENT2Tests	test_P2J_036_ENT_2_3	camille	ENT-2.2	the shutter (replays ENT-2.2)	ent-check-the-document-currency-iphone
+P2J-037	APP-1.1	P2J_APP1Tests	test_P2J_037_APP_1_1	ines	APP-1.1	notice › the prompt after a payment	none (a push on the lock screen)
+P2J-038	APP-1.2	P2J_APP1Tests	test_P2J_038_APP_1_2	ines	APP-1.2	notice › tapped at APP-1.1	exp-i2-expense-iphone
+P2J-039	APP-1.3	P2J_APP1Tests	test_P2J_039_APP_1_3	ines,camille	APP-1.2	the shutter (replays APP-1.2)	exp-i2-expense-iphone

@@ -1,0 +1,13 @@
+{
+  "id": "wof_demo9f8b36",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "invoiceId": "inv_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "reason": "Example",
+  "date": "2026-11-17",
+  "by": "per_demo01"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ofp_democ6ffd4",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "paidOn": "2026-11-17",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "kind": "Example",
+  "importedFrom": "Example"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "atsk_demo4f01ff",
+  "organisationId": "org_demo01",
+  "flowId": "aflw_demo01",
+  "nodeId": "ext-demo-01",
+  "position": 1,
+  "kind": "Example",
+  "minCount": 1,
+  "eligibleIds": [
+    "per_demo01"
+  ],
+  "ownerId": "ref_demo01",
+  "deadline": "2026-11-17",
+  "onOverdue": "nothing",
+  "overdueHandledAt": "2026-11-17T09:12:00+01:00",
+  "timeoutAt": "2026-11-19",
+  "state": "waiting",
+  "escalatedAt": "2026-11-17T09:12:00+01:00",
+  "waitsFor": "Example",
+  "aiFindings": {},
+  "outside": {
+    "status": "sent",
+    "statusDetail": null,
+    "url": "https://example.test/sign/1",
+    "recipients": [
+      "signer@example.test"
+    ],
+    "isError": false
+  }
+}

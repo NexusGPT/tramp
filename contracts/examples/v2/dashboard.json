@@ -1,0 +1,12 @@
+{
+  "id": "dsh_demof90453",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "kind": "custom",
+  "builtInKey": "Example",
+  "ownerPersonId": "per_demo01",
+  "layout": {},
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00",
+  "version": 1
+}

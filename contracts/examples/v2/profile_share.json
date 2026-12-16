@@ -1,0 +1,14 @@
+{
+  "id": "psh_democ425be",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "what": [
+    "details",
+    "bank_account"
+  ],
+  "endsOn": "2026-11-17",
+  "revokedAt": "2026-11-17T09:12:00+01:00",
+  "openings": {},
+  "createdBy": "ptp_demo01",
+  "tokenSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+}

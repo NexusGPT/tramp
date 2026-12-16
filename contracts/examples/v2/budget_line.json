@@ -1,0 +1,11 @@
+{
+  "id": "bdl_demo12a6a4",
+  "organisationId": "org_demo01",
+  "budgetId": "bud_demo01",
+  "parentLineId": "bdl_demo01",
+  "path": {},
+  "isOther": false,
+  "entityId": "ent_demo01",
+  "supplierId": "sup_demo01",
+  "plan": []
+}

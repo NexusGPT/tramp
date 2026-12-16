@@ -1,0 +1,30 @@
+{
+  "id": "bln_demo2c44ea",
+  "organisationId": "org_demo01",
+  "billId": "bill_demo01",
+  "position": 1,
+  "kind": "item",
+  "description": "Example",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "vatAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "itemName": "Projector",
+  "quantityMilli": 2000,
+  "unitPrice": {
+    "cents": 124000,
+    "currency": "EUR"
+  },
+  "poLineId": "pul_demo01",
+  "retainagePercentBp": 1,
+  "retainage": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "splitTemplateId": "spt_demo01",
+  "scheduleId": "scd_demo01"
+}

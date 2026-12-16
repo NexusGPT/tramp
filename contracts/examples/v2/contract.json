@@ -1,0 +1,24 @@
+{
+  "id": "ctr_demod61cea",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "total": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "startOn": "2026-11-17",
+  "endOn": "2026-11-17",
+  "lastDateToAct": "2026-11-17",
+  "autoRenew": false,
+  "billingRhythm": "monthly",
+  "status": "active",
+  "renewalStatus": "none",
+  "snoozedUntil": "2026-11-17T09:12:00+01:00",
+  "renewsContractId": "ctr_demo01",
+  "mergedIntoId": "ref_demo01",
+  "source": "person",
+  "externalId": "ext-demo-01",
+  "reminders": {}
+}

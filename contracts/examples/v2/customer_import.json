@@ -1,0 +1,11 @@
+{
+  "id": "cim_democe419d",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "customers",
+  "fileKey": "Example",
+  "rowCount": 1,
+  "errors": {},
+  "state": "checked",
+  "pushToAccounting": false
+}

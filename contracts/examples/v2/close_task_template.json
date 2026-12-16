@@ -1,0 +1,13 @@
+{
+  "id": "ctt_demo5465d9",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "title": "Example",
+  "group": "Example",
+  "assigneePersonId": "per_demo01",
+  "approverPersonId": "per_demo01",
+  "dueBusinessDay": 1,
+  "recurring": false,
+  "evidenceNeeded": false,
+  "archivedAt": "2026-11-17T09:12:00+01:00"
+}

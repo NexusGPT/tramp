@@ -1,0 +1,18 @@
+{
+  "id": "ccr_demo3a5b9b",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "purpose": "business_activity",
+  "channelId": "ext-demo-01",
+  "channelName": "Example",
+  "kindsOn": [
+    "example"
+  ],
+  "largeMovementAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "entityIds": [
+    "ent_demo01"
+  ]
+}

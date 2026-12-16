@@ -1,0 +1,87 @@
+{
+  "dataMode": "full",
+  "sourcesSending": 4,
+  "sourcesTotal": 4,
+  "toRenew": 1,
+  "lastReadAt": "2026-11-17T09:12:00+01:00",
+  "entities": [
+    {
+      "entity": {
+        "id": "ent_lumen001",
+        "name": "Centre Lumen"
+      },
+      "connections": [
+        {
+          "id": "con_lumenbank",
+          "kind": "bank",
+          "provider": "belfius",
+          "state": "ends_soon",
+          "label": "BE68 •••• 5530",
+          "accessEndsOn": "2026-11-22",
+          "daysLeft": 5,
+          "daysTotal": 90,
+          "lastReadAt": "2026-11-17T09:12:00+01:00",
+          "invoicesFoundThisMonth": null,
+          "weeklyFound": null
+        },
+        {
+          "id": "con_lumenmail",
+          "kind": "mailbox",
+          "provider": "gmail",
+          "state": "connected",
+          "label": "lumen@",
+          "accessEndsOn": null,
+          "daysLeft": null,
+          "daysTotal": null,
+          "lastReadAt": "2026-11-17T09:00:00+01:00",
+          "invoicesFoundThisMonth": 18,
+          "weeklyFound": [
+            4,
+            6,
+            5,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "connections": [
+        {
+          "id": "con_aurorebank",
+          "kind": "bank",
+          "provider": "bnp_paribas_fortis",
+          "state": "connected",
+          "label": "BE12 •••• 2204",
+          "accessEndsOn": "2027-02-12",
+          "daysLeft": 87,
+          "daysTotal": 90,
+          "lastReadAt": "2026-11-17T09:12:00+01:00",
+          "invoicesFoundThisMonth": null,
+          "weeklyFound": null
+        },
+        {
+          "id": "con_auroremail",
+          "kind": "mailbox",
+          "provider": "outlook",
+          "state": "connected",
+          "label": "aurore@",
+          "accessEndsOn": null,
+          "daysLeft": null,
+          "daysTotal": null,
+          "lastReadAt": "2026-11-17T09:00:00+01:00",
+          "invoicesFoundThisMonth": 41,
+          "weeklyFound": [
+            9,
+            12,
+            11,
+            9
+          ]
+        }
+      ]
+    }
+  ]
+}

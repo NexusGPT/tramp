@@ -1,0 +1,30 @@
+{
+  "id": "syi_demo947c8f",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectType": "card_movement",
+  "subjectId": "ref_demo01",
+  "writtenByArea": "sync",
+  "connectionId": "con_demo01",
+  "runId": "syr_demo01",
+  "operation": "push",
+  "state": "queued",
+  "idempotencyKey": "Example",
+  "remoteId": "ext-demo-01",
+  "remoteLink": "ext-demo-01",
+  "accountingDate": "2026-11-17",
+  "movedFromDate": "2026-11-17",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "originalAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "errorMessage": "Example",
+  "attempts": 1,
+  "by": "per_demo01",
+  "syncedAt": "2026-11-17T09:12:00+01:00",
+  "readBackAt": "2026-11-17T09:12:00+01:00"
+}

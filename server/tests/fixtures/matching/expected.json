@@ -1,0 +1,465 @@
+{
+  "mv-001": {
+    "list": "sure",
+    "link": "doc-001",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-002": {
+    "list": "sure",
+    "link": "doc-002",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-003": {
+    "list": "sure",
+    "link": "doc-003",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-004": {
+    "list": "sure",
+    "link": "doc-004",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-005": {
+    "list": "sure",
+    "link": "doc-005",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-006": {
+    "list": "sure",
+    "link": "doc-006",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-007": {
+    "list": "sure",
+    "link": "doc-007",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-008": {
+    "list": "sure",
+    "link": "doc-008",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-009": {
+    "list": "sure",
+    "link": "doc-009",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-010": {
+    "list": "sure",
+    "link": "doc-010",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-011": {
+    "list": "sure",
+    "link": "doc-011",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-012": {
+    "list": "sure",
+    "link": "doc-012",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-013": {
+    "list": "sure",
+    "link": "doc-013",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-014": {
+    "list": "sure",
+    "link": "doc-014",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-015": {
+    "list": "sure",
+    "link": "doc-015",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-016": {
+    "list": "sure",
+    "link": "doc-016",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-017": {
+    "list": "sure",
+    "link": "doc-017",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-018": {
+    "list": "sure",
+    "link": "doc-018",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-019": {
+    "list": "sure",
+    "link": "doc-019",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-020": {
+    "list": "sure",
+    "link": "doc-020",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-021": {
+    "list": "sure",
+    "link": "doc-021",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-022": {
+    "list": "sure",
+    "link": "doc-022",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-023": {
+    "list": "sure",
+    "link": "doc-023",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-024": {
+    "list": "sure",
+    "link": "doc-024",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-025": {
+    "list": "sure",
+    "link": "doc-025",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-026": {
+    "list": "sure",
+    "link": "doc-026",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-027": {
+    "list": "sure",
+    "link": "doc-027",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-028": {
+    "list": "sure",
+    "link": "doc-028",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-029": {
+    "list": "sure",
+    "link": "doc-029",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-030": {
+    "list": "sure",
+    "link": "doc-030",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-031": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "similar name",
+    "candidates": [
+      "doc-031"
+    ]
+  },
+  "mv-032": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "similar name",
+    "candidates": [
+      "doc-032"
+    ]
+  },
+  "mv-033": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "similar name",
+    "candidates": [
+      "doc-033"
+    ]
+  },
+  "mv-034": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "similar name",
+    "candidates": [
+      "doc-034"
+    ]
+  },
+  "mv-035": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "several candidates",
+    "candidates": [
+      "doc-035",
+      "doc-036"
+    ]
+  },
+  "mv-036": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "several candidates",
+    "candidates": [
+      "doc-037",
+      "doc-038"
+    ]
+  },
+  "mv-037": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "reference with amount difference",
+    "candidates": [
+      "doc-039"
+    ]
+  },
+  "mv-038": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "reference with amount difference",
+    "candidates": [
+      "doc-040"
+    ]
+  },
+  "mv-039": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "group",
+    "candidates": [
+      "doc-041",
+      "doc-042"
+    ]
+  },
+  "mv-040": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-041": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-042": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-043": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-044": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-045": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-046": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-047": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-048": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-049": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-050": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-051": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-052": {
+    "list": "paidTwice",
+    "link": "mv-001",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-053": {
+    "list": "paidTwice",
+    "link": "mv-002",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-054": {
+    "list": "paidTwice",
+    "link": "mv-003",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-055": {
+    "list": "pending",
+    "link": null,
+    "reason": "money in",
+    "candidates": []
+  },
+  "mv-056": {
+    "list": "pending",
+    "link": null,
+    "reason": "money in",
+    "candidates": []
+  },
+  "mv-057": {
+    "list": "noDocument",
+    "link": null,
+    "reason": "own account transfer",
+    "candidates": []
+  },
+  "mv-058": {
+    "list": "noDocument",
+    "link": null,
+    "reason": "own account transfer",
+    "candidates": []
+  },
+  "mv-059": {
+    "list": "noDocument",
+    "link": null,
+    "reason": "bank fee",
+    "candidates": []
+  },
+  "mv-060": {
+    "list": "noDocument",
+    "link": null,
+    "reason": "bank fee",
+    "candidates": []
+  },
+  "mv-061": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "reference differs",
+    "candidates": [
+      "doc-048"
+    ]
+  },
+  "mv-062": {
+    "list": "uncertain",
+    "link": null,
+    "reason": "reference differs",
+    "candidates": [
+      "doc-049"
+    ]
+  },
+  "mv-063": {
+    "list": "sure",
+    "link": "doc-050",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-064": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-065": {
+    "list": "sure",
+    "link": "doc-052",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-066": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-067": {
+    "list": "sure",
+    "link": "doc-054",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-068": {
+    "list": "paidTwice",
+    "link": "mv-067",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-069": {
+    "list": "sure",
+    "link": "doc-055",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-070": {
+    "list": "paidTwice",
+    "link": "mv-069",
+    "reason": null,
+    "candidates": []
+  },
+  "mv-071": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-072": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  },
+  "mv-073": {
+    "list": "pending",
+    "link": null,
+    "reason": "no document found",
+    "candidates": []
+  }
+}

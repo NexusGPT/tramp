@@ -1,0 +1,14 @@
+{
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "payBackId": "pb_demo01",
+  "places": {},
+  "roundTrip": false,
+  "distanceM": 1,
+  "correctedDistanceM": 1,
+  "commute": "none",
+  "commuteM": 1,
+  "rateId": "ref_demo01",
+  "vehicleClass": "Example",
+  "gpsTrackFile": "Example"
+}

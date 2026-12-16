@@ -1,0 +1,12 @@
+{
+  "id": "ccl_demo468112",
+  "organisationId": "org_demo01",
+  "tableId": "ctb_demo01",
+  "apiName": "code",
+  "label": "Example",
+  "type": "text",
+  "linkTable": "Example",
+  "options": [
+    "example"
+  ]
+}

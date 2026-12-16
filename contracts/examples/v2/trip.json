@@ -1,0 +1,19 @@
+{
+  "id": "trp_demofdd91f",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "travellerPersonId": "per_demo01",
+  "guestName": "Example",
+  "guestEmail": "Example",
+  "name": "Example",
+  "purpose": "Example",
+  "startDate": "2026-11-17",
+  "endDate": "2026-11-17",
+  "destinations": {},
+  "state": "draft",
+  "source": "request",
+  "purchaseRequestId": "prq_demo01",
+  "refundable": "yes",
+  "createdBy": "per_demo01",
+  "actsForId": "per_demo01"
+}

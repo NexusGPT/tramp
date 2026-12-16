@@ -1,0 +1,350 @@
+/* Version 1's Payment on the web: the drawn regions of hand.css (.pay, .heroc, .prog, .look .lr2, .pair, .docc, .dz,
+   .chk4, .alt), in the kit's tokens. Two columns from 761 px; one column below, the document card after the facts. */
+.pm {
+  /* grows to fill the page, never shrinks below its content: the page area scrolls instead */
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
+
+.pm-cols {
+  flex: 1 0 auto;
+  display: grid;
+  /* the drawn right column is 448 px, the width the kit names for a drawer */
+  grid-template-columns: minmax(0, 1fr) var(--w-drawer);
+  gap: var(--sp-6);
+}
+
+.pm-cols > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  min-width: 0;
+}
+
+/* the loading lines */
+.pm-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+/* ---------- the lead card ---------- */
+.pm-hero {
+  padding: var(--sp-6);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sp-8);
+  align-items: center;
+  flex: none;
+}
+
+.pm-label {
+  margin: 0;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--mu);
+}
+
+.pm-amount {
+  margin: var(--sp-2) 0;
+}
+
+.pm-steps {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pm-step {
+  position: relative;
+  width: calc(var(--sp-4) * 7);
+  text-align: center;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+.pm-step::before {
+  content: "";
+  display: block;
+  width: var(--sp-3);
+  height: var(--sp-3);
+  margin: 0 auto;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+  background: var(--card);
+}
+
+.pm-step + .pm-step::after {
+  content: "";
+  position: absolute;
+  left: -50%;
+  right: 50%;
+  top: calc(var(--sp-1) + var(--stroke-hair));
+  height: var(--stroke-focus);
+  margin: 0 var(--sp-2-5);
+  background: var(--line2);
+}
+
+.pm-step-over,
+.pm-step-name {
+  display: block;
+}
+
+.pm-step-name {
+  margin-top: var(--sp-2);
+  font-size: var(--text-m);
+  line-height: var(--line-m);
+  font-weight: var(--weight-medium);
+  color: var(--tx);
+}
+
+.pm-step[data-mark="done"]::before {
+  background: var(--tx);
+  box-shadow: none;
+}
+
+.pm-step[data-mark="late"]::before {
+  background: var(--late);
+  box-shadow: 0 0 0 var(--sp-1) var(--latebg);
+}
+
+.pm-step[data-mark="late"] .pm-step-name {
+  color: var(--late);
+}
+
+/* ---------- where tramp looked ---------- */
+.pm-look,
+.pm-details {
+  flex: none;
+}
+
+.pm-look-row {
+  display: grid;
+  grid-template-columns: var(--sp-5) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: center;
+  min-height: var(--h-row);
+  padding: 0 var(--sp-6);
+}
+
+.pm-look-row > .tk-icon {
+  color: var(--fa);
+}
+
+.pm-look-text b,
+.pm-look-text small {
+  display: block;
+}
+
+.pm-look-text b {
+  font-weight: var(--weight-medium);
+}
+
+.pm-look-text small {
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- the document card ---------- */
+.pm-doc {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pm-file {
+  display: none;
+}
+
+.pm-drop {
+  margin: var(--sp-5) var(--sp-6) var(--sp-1);
+  flex: 1;
+  min-height: calc(var(--h-bar) * 3);
+  border: var(--stroke-ring) dashed var(--line2);
+  border-radius: var(--r-l);
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  padding: var(--sp-6);
+  font: inherit;
+  color: var(--tx);
+  text-align: center;
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease-settle), border-color var(--dur-fast) var(--ease-settle);
+}
+
+.pm-drop:hover,
+.pm-drop[data-over] {
+  background: var(--hover);
+  border-color: var(--fa);
+}
+
+.pm-drop:disabled {
+  cursor: progress;
+}
+
+.pm-drop-mark {
+  width: var(--h-tap);
+  height: var(--h-tap);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: var(--sp-2);
+  background: var(--chip);
+  color: var(--mu);
+}
+
+.pm-drop b {
+  font-weight: var(--weight-medium);
+}
+
+.pm-drop span {
+  color: var(--mu);
+}
+
+.pm-doc-error {
+  padding: var(--sp-3) var(--sp-6) 0;
+}
+
+.pm-four {
+  padding: var(--sp-3) var(--sp-6) var(--sp-2);
+}
+
+.pm-four-lab {
+  margin: 0 0 var(--sp-1);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-medium);
+  color: var(--mu);
+}
+
+.pm-four ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pm-four-row {
+  display: grid;
+  grid-template-columns: var(--sp-4) minmax(0, 1fr) auto;
+  gap: var(--sp-3);
+  align-items: center;
+  min-height: var(--h-m);
+}
+
+.pm-four-row i {
+  width: var(--sp-3-5);
+  height: var(--sp-3-5);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+}
+
+.pm-four-row span {
+  color: var(--mu);
+}
+
+.pm-four-row b {
+  font-weight: var(--weight-medium);
+  text-align: right;
+}
+
+.pm-photo {
+  margin: 0;
+  border-top: var(--stroke-hair) solid var(--line);
+  display: grid;
+  grid-template-columns: var(--sp-5) minmax(0, 1fr);
+  gap: var(--sp-3);
+  align-items: center;
+  min-height: var(--h-foot);
+  padding: var(--sp-2) var(--sp-6);
+}
+
+.pm-photo .tk-icon {
+  color: var(--fa);
+}
+
+.pm-photo small {
+  margin-left: var(--sp-2);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+.pm-doc-matched {
+  display: grid;
+  grid-template-columns: var(--sp-5) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: center;
+  min-height: var(--h-row);
+  padding: 0 var(--sp-6);
+}
+
+.pm-doc-matched b,
+.pm-doc-matched small {
+  display: block;
+}
+
+.pm-doc-matched small {
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+/* ---------- narrow windows: one column, the steps under the amount ---------- */
+@media (max-width: 760px) {
+  /* the kit's page head keeps one line at every width: on this screen it stacks, the actions under the title */
+  .pm > .tk-pagehead {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--sp-4);
+  }
+
+  .pm > .tk-pagehead .tk-crumb,
+  .pm > .tk-pagehead .tk-meta {
+    flex-wrap: wrap;
+  }
+
+  .pm > .tk-pagehead .tk-pagehead-actions {
+    flex-wrap: wrap;
+  }
+
+  .pm-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pm-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-5);
+  }
+
+  .pm-steps {
+    justify-content: space-between;
+  }
+
+  .pm-step {
+    flex: 1;
+    width: auto;
+  }
+
+  .pm-drop {
+    min-height: calc(var(--h-bar) * 2);
+  }
+
+  .pm-four-row b {
+    overflow-wrap: anywhere;
+  }
+}

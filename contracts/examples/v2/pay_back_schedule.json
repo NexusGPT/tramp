@@ -1,0 +1,9 @@
+{
+  "id": "pbs_demo065f2f",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "templatePayBackId": "ref_demo01",
+  "rhythm": "weekdays",
+  "nextDate": "2026-11-17",
+  "active": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "acl_demo49a42d",
+  "organisationId": "org_demo01",
+  "accrualId": "acr_demo01",
+  "subjectType": "movement",
+  "subjectId": "ref_demo01",
+  "included": false,
+  "leftOutReason": "Example",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "coding": "Example",
+  "liabilityAccount": "Example",
+  "source": "rule"
+}

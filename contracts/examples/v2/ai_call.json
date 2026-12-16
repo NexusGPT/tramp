@@ -1,0 +1,19 @@
+{
+  "id": "aicl_demofd4a4c",
+  "organisationId": "org_demo01",
+  "helperId": "hlp_demo01",
+  "purpose": "Example",
+  "route": "Example",
+  "model": "Example",
+  "promptVersion": "Example",
+  "inputSha256": "Example",
+  "inputTokens": 1,
+  "outputTokens": 1,
+  "cost": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "outcome": "Example",
+  "startedAt": "2026-11-17T09:12:00+01:00",
+  "endedAt": "2026-11-17T09:12:00+01:00"
+}

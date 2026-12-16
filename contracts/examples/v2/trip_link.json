@@ -1,0 +1,18 @@
+{
+  "id": "tlk_demoa65690",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "tripId": "trp_demo01",
+  "subjectType": "movement",
+  "subjectId": "mv_demo01",
+  "segmentId": "tseg_demo01",
+  "category": "rail",
+  "categorySource": "rule",
+  "linkedBy": "rule",
+  "linkReason": "Example",
+  "excludedFromPerDiem": false,
+  "personalPart": {
+    "cents": 0,
+    "currency": "EUR"
+  }
+}

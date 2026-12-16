@@ -1,0 +1,14 @@
+{
+  "id": "ina_demo965710",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "purpose": "bills",
+  "address": "person@example.test",
+  "connectionId": "con_demo01",
+  "route": "alias",
+  "routeValue": "Example",
+  "state": "waiting_first_mail",
+  "lastSeenAt": "2026-11-17T09:12:00+01:00",
+  "createdBy": "per_demo01",
+  "firstSeenAt": "2026-11-17T09:12:00+01:00"
+}

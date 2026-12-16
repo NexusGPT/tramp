@@ -1,0 +1,101 @@
+{
+  "billId": "bill_eb5521000",
+  "entity": {
+    "id": "ent_aurore01",
+    "name": "Centre Aurore"
+  },
+  "supplier": {
+    "id": "sup_elecbenel",
+    "name": "Elec Benelux Energie NV"
+  },
+  "number": "EB-5521",
+  "amount": {
+    "cents": 109218,
+    "currency": "EUR"
+  },
+  "vat": {
+    "cents": 18955,
+    "currency": "EUR"
+  },
+  "issuedOn": "2026-11-15",
+  "dueOn": "2026-12-15",
+  "iban": "BE62 5100 0754 7060",
+  "lastPaidIban": "BE62 5100 0754 7060",
+  "reference": "+++090/1122/33417+++",
+  "file": {
+    "url": "https://tramp.example/files/bill_eb5521000?sig=example",
+    "expiresAt": "2026-11-17T10:12:00+01:00",
+    "fileName": "EB-5521.pdf",
+    "contentType": "application/pdf"
+  },
+  "source": "mailbox",
+  "stage": "to_pay",
+  "addedBy": null,
+  "warnings": [],
+  "approval": {
+    "mode": "two_steps",
+    "stepsTotal": 2,
+    "currentStep": null,
+    "steps": [
+      {
+        "step": 1,
+        "rule": "Centre manager",
+        "expected": {
+          "id": "per_camille1",
+          "name": "Camille Lefèvre",
+          "initials": "CL"
+        },
+        "verdict": "approved",
+        "by": {
+          "id": "per_camille1",
+          "name": "Camille Lefèvre",
+          "initials": "CL"
+        },
+        "at": "2026-11-16T10:02:00+01:00"
+      },
+      {
+        "step": 2,
+        "rule": "Parent finance · bills of €500 and more",
+        "expected": {
+          "id": "per_marc0001",
+          "name": "Marc Dumont-Vanderstraeten",
+          "initials": "MD"
+        },
+        "verdict": "approved",
+        "by": {
+          "id": "per_marc0001",
+          "name": "Marc Dumont-Vanderstraeten",
+          "initials": "MD"
+        },
+        "at": "2026-11-16T17:31:00+01:00"
+      }
+    ],
+    "youMayApprove": false,
+    "whyNotYou": "already_approved"
+  },
+  "payment": {
+    "from": {
+      "entityName": "Centre Aurore",
+      "account": {
+        "label": "BNP 2204",
+        "maskedIban": "BE12 •••• 2204",
+        "bankName": "BNP Paribas Fortis"
+      }
+    },
+    "to": {
+      "supplierName": "Elec Benelux Energie NV",
+      "iban": "BE62 5100 0754 7060"
+    },
+    "reference": "+++090/1122/33417+++",
+    "amount": {
+      "cents": 109218,
+      "currency": "EUR"
+    },
+    "balanceAfter": {
+      "cents": 1840755,
+      "currency": "EUR"
+    }
+  },
+  "paymentOrder": null,
+  "currency": "EUR"
+}

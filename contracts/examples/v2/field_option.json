@@ -1,0 +1,13 @@
+{
+  "id": "afo_demo6f226c",
+  "organisationId": "org_demo01",
+  "fieldId": "af_demo01",
+  "code": "Example",
+  "name": "Example",
+  "description": "Example",
+  "visible": false,
+  "externalRef": "ext-demo-01",
+  "entityIds": [
+    "ent_demo01"
+  ]
+}

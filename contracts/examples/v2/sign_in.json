@@ -1,0 +1,16 @@
+{
+  "id": "sgi_demo74ac48",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "method": "email_code",
+  "secondStep": "none",
+  "ip": "192.0.2.10",
+  "place": "Brussels, Belgium",
+  "network": "Example ISP",
+  "device": "Chrome on Mac",
+  "deviceHash": "hash-demo",
+  "newDevice": false,
+  "result": "ok",
+  "at": "2026-11-17T09:12:00+01:00",
+  "alertSentAt": "2026-11-17T09:12:00+01:00"
+}

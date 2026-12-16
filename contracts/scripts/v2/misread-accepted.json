@@ -1,0 +1,20 @@
+{
+ "accounting_field.aiEligible": "'yes, no' lists the two values of a boolean, not optionality",
+ "accounting_field.splittable": "'yes, no': the values of a boolean",
+ "field_option.visible": "'yes, no': the values of a boolean",
+ "coding_value.outsideFilter": "'yes or no': the values of a boolean",
+ "accounting_settings.aiMayMarkReady": "'yes, no': the values of a boolean",
+ "accounting_settings.spenderSplits": "'yes, no': the values of a boolean",
+ "coding_rule.markReady": "'yes, no': the values of a boolean",
+ "sync_setting.accounts": "a real field (jsonb of named account ids); the word only looks like prose",
+ "ask_turn.links": "a real field (the record ids an answer names)",
+ "ask_turn.citedCells": "a list of objects is stored as jsonb; the record keeps its shape",
+ "supplier_change.fields": "a list of {field, old, new} objects is jsonb; the record keeps its shape",
+ "approval_policy.entityId": "'yes for entity; null for a named policy': required only for one kind, so nullable",
+ "cash_category.fromFieldOptionIds": "'optional' means the list may be empty; it is never null",
+ "share.subjectId": "an id whose words name its subject types; the type sits in subject_type",
+ "capture.subjectId": "an id whose words name its subject types; the type sits in subject_type",
+ "scheduled_export.reportId": "svc-reports: report_id is an optional rpt_ id; dataset holds the other case",
+ "intake_mail.outcome": "lead's ruling of round 2: null means received, not processed yet; the intake job sets it",
+ "coding_value.setBy": "accounting-coding.md: null for rule and AI values (a misread fixed in round 2)"
+}

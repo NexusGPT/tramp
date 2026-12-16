@@ -1,0 +1,35 @@
+{
+  "id": "bst_demo17736c",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "bankAccountIban": "BE00 1234 5678 9012",
+  "periodFrom": "2026-11-17",
+  "periodTo": "2026-11-17",
+  "source": "bank_link",
+  "opening": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "closing": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "totalIn": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "totalOut": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "check": "balanced",
+  "gap": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "documentId": "doc_demo01",
+  "readConfidence": 0.97
+}

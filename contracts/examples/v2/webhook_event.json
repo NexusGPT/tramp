@@ -1,0 +1,9 @@
+{
+  "id": "whe_demod9ab72",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "type": "bill.approved",
+  "object": {},
+  "eventLogId": "evt_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

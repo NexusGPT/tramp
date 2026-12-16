@@ -1,0 +1,13 @@
+{
+  "id": "idp_demo26d6e1",
+  "organisationId": "org_demo01",
+  "kind": "saml",
+  "preset": "entra",
+  "name": "Example",
+  "metadataUrl": "https://example.test/item",
+  "metadataFileKey": "Example",
+  "idpEntityId": "https://idp.example.test/saml/metadata",
+  "certificateSha256": "Example",
+  "state": "active",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

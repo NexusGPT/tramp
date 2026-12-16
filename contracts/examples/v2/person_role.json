@@ -1,0 +1,8 @@
+{
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "roleId": "rol_demo01",
+  "entityIds": [
+    "ent_demo01"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "agid_demo02a726",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "role": "Example",
+  "clientId": "ext-demo-01",
+  "secretSha256": "Example",
+  "state": "active",
+  "spendLimitId": "lim_demo01",
+  "approverPersonId": "per_demo01",
+  "allowedSupplierIds": [
+    "example"
+  ],
+  "createdBy": "per_demo01",
+  "lastCallAt": "2026-11-17T09:12:00+01:00"
+}

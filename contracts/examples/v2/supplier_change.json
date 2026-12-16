@@ -1,0 +1,16 @@
+{
+  "id": "sch_demod76b44",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "kind": "create",
+  "fields": [
+    {
+      "field": "iban",
+      "old": "BE00 1111 2222 3333",
+      "new": "BE00 4444 5555 6666"
+    }
+  ],
+  "source": "person",
+  "requestedBy": "per_demo01",
+  "state": "pending"
+}

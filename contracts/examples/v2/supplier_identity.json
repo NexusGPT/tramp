@@ -1,0 +1,12 @@
+{
+  "id": "sid_demo276875",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "legalName": "Example",
+  "country": "Example",
+  "vatNumber": "Example",
+  "address": {},
+  "ibans": [
+    "BE00 1234 5678 9012"
+  ]
+}

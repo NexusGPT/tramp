@@ -1,0 +1,11 @@
+{
+  "id": "att_demo0ff96f",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "kind": "employee",
+  "company": "Example",
+  "email": "person@example.test",
+  "personId": "per_demo01",
+  "healthcareProfessional": false
+}

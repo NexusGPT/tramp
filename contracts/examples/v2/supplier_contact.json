@@ -1,0 +1,12 @@
+{
+  "id": "spc_demoe930cd",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "name": "Example",
+  "email": "person@example.test",
+  "phone": "Example",
+  "isDefault": false,
+  "source": "person",
+  "learnedFromId": "ref_demo01",
+  "confirmed": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "sdu_demoe3d878",
+  "organisationId": "org_demo01",
+  "firstSupplierId": "sup_demo01",
+  "secondSupplierId": "sup_demo01",
+  "reasons": [
+    "vat_number"
+  ],
+  "confidence": 1,
+  "state": "open"
+}

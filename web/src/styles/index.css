@@ -1,0 +1,6 @@
+/* tramp web kit · the one stylesheet the app imports first (layers 1 and 2).
+   Layer 3, each component's own block, comes with the component (components/<Name>/<Name>.css);
+   its state and responsive rules sit at the end of that same file. */
+@import "./tokens.css";
+@import "./fonts.css";
+@import "./primitives.css";

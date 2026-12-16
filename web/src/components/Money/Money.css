@@ -1,0 +1,42 @@
+/* tramp web kit · Money (look-base.css .amt, .amt .c, .amt.l, .amt.xl · look-ramp.css .fig) */
+.tk-money {
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--track-amount);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.tk-money-minor {
+  font-size: var(--text-s);
+  font-weight: var(--weight-medium);
+  color: var(--mu);
+  letter-spacing: 0;
+}
+
+.tk-money[data-size="l"] {
+  font-size: var(--text-xl);
+  line-height: var(--line-xl);
+}
+
+.tk-money[data-size="l"] .tk-money-minor {
+  font-size: var(--text-m);
+}
+
+.tk-money[data-size="xl"] {
+  font-size: var(--text-xxl);
+  line-height: var(--line-xxl);
+}
+
+.tk-money[data-size="xl"] .tk-money-minor {
+  font-size: var(--text-l);
+}
+
+.tk-money[data-tone="late"],
+.tk-money[data-tone="late"] .tk-money-minor {
+  color: var(--late);
+}
+
+.tk-money[data-tone="muted"] {
+  color: var(--mu);
+  font-weight: var(--weight-medium);
+}

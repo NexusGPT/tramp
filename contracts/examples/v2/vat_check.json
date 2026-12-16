@@ -1,0 +1,19 @@
+{
+  "id": "vck_democ7b660",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "documentId": "doc_demo01",
+  "country": "Example",
+  "rules": {},
+  "vat": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "recoverable": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "source": "rule",
+  "confidence": 1,
+  "decidedBy": "per_demo01"
+}

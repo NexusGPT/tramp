@@ -1,0 +1,11 @@
+{
+  "id": "ksp_demoe98249",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "memberPersonIds": [
+    "per_demo01"
+  ],
+  "documentIds": [
+    "doc_demo01"
+  ]
+}

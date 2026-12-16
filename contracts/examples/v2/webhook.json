@@ -1,0 +1,15 @@
+{
+  "id": "whk_demo8fd5ad",
+  "organisationId": "org_demo01",
+  "appId": "dap_demo01",
+  "endpointUrl": "https://example.test/item",
+  "eventTypes": [
+    "example"
+  ],
+  "extraHeaders": {},
+  "secretEncrypted": "ciphertext-demo",
+  "state": "pending_verification",
+  "challengeSha256": "Example",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00"
+}

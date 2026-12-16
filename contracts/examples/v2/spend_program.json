@@ -1,0 +1,25 @@
+{
+  "id": "prg_demo3b25a9",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "description": "Example",
+  "groupId": "pgg_demo01",
+  "kind": "standard",
+  "approvalOnly": "Example",
+  "amountMode": "fixed",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "interval": "Example",
+  "rollover": "Example",
+  "issuance": "requestable",
+  "eligibility": {},
+  "defaultCoding": "Example",
+  "autoReady": false,
+  "reviewerIds": [
+    "ref_demo01"
+  ],
+  "approvalPolicyId": "apol_demo01",
+  "state": "draft"
+}

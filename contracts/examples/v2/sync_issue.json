@@ -1,0 +1,10 @@
+{
+  "id": "psi_democ76ca9",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "personId": "per_demo01",
+  "cause": "self_manager",
+  "detail": "Example",
+  "openedAt": "2026-11-17T09:12:00+01:00",
+  "closedAt": "2026-11-17T09:12:00+01:00"
+}

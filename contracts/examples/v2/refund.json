@@ -1,0 +1,16 @@
+{
+  "id": "rfd_demob51118",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "fromType": "credit_note",
+  "fromId": "ref_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "date": "2026-11-17",
+  "method": "record_only",
+  "payeeIban": "BE00 1234 5678 9012",
+  "paymentOrderId": "po_demo01",
+  "syncState": "Example"
+}

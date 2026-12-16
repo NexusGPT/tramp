@@ -1,0 +1,113 @@
+import { CAMILLE } from "../group.js";
+import { BILL, MV, OI, P, SUP, V2ID } from "./ids.js";
+import { atStep, missing, seed, v1, walk, type Need } from "./needs.js";
+
+/** "needs first" of ACC-3, SYNC-2, CLOSE-1, BILL-1, SUP-1, PUR-2, INV-2, APR-1, SEC-1, DEV-1, NOTE-1, AI-3,
+ * SHEET-1, ENT-2 and EXT-1 (docs/JOURNEYS.md version 2). */
+export const NEEDS_BOOKS: Need[] = [
+  walk("ACC-3.1", "the Garage Nordique pair", "v1 J1 walked first (Match and close)"),
+  walk("ACC-3.1", "the AI value", "the coding job after the match (ACC-41)"),
+  seed("ACC-3.1", "an AI key (ai_setting, AI-1.1)", "ai_setting", "aset_demogroup"),
+  walk("ACC-3.3", "the Lumen line", "ACC-3.2"),
+  seed("ACC-3.3", "the chart: ledger account field (SYNC-1.3)", "accounting_field", V2ID.ledgerField),
+  seed("ACC-3.3", "the chart's 6120 field_option (SYNC-1.3)", "field_option", "afo_led6120"),
+  walk("ACC-3.4", "coding_feedback", "ACC-3.3"),
+
+  missing("SYNC-2.1", "Odoo connection of Aurore (SYNC-1.2)", "connection_accounting", "con_odooaur1"),
+  missing("SYNC-2.1", "Odoo connection of Lumen (SYNC-1.2)", "connection_accounting", "con_odoolum1"),
+  seed("SYNC-2.1", "a ready coding of October (ACC-1.3); the base holds 20", "coding", "cod_dt20261008"),
+  atStep("SYNC-2.1", "the ready items that make 41 (step.ts SYNC-2; its check counts them)", "coding", "cod_sync2x001"),
+  seed("SYNC-2.1", "person Nadia", "person", P.nadia),
+  missing("SYNC-2.1", "Nadia's built-in bookkeeper role", "person_role", "prl_nadia01"),
+  seed("SYNC-2.2", "sync_setting rows (SYNC-1.5)", "sync_setting", "sset_aurcard01"),
+  seed("SYNC-2.5", "the chart: account 611000", "field_option", "afo_led611000"),
+  seed("SYNC-2.5", "the chart: account 612000, archived", "field_option", "afo_led612000"),
+  walk("SYNC-2.6", "the new account", "SYNC-2.5"),
+
+  seed("CLOSE-1.1", "Lumen's October close_period, closed 6 Nov", "close_period", V2ID.closeLumOct),
+  seed("CLOSE-1.1", "Aurore's October close_period", "close_period", V2ID.closeAurOct),
+  seed("CLOSE-1.2", "bank_statement of Aurore's October, account …2204", "bank_statement", V2ID.statementAurOct),
+  atStep("CLOSE-1.2", "Aurore's October: 43 more matched payments, 58 in all (step.ts CLOSE-1 counts 57 of 58)", "movement", "mv_acl202610f000"),
+  atStep("CLOSE-1.2", "Cabinet Alpha matched, so Garage Nordique is the 1 left", "pair", "pair_ca20261029c"),
+  seed("CLOSE-1.2", "the accrual draft", "accrual", V2ID.accrualAurOct),
+  seed("CLOSE-1.2", "close_task Payroll check, approved", "close_task", "ctk_aur10payr"),
+  seed("CLOSE-1.2", "close_task VAT check, approved", "close_task", "ctk_aur10vat0"),
+  v1("CLOSE-1.3", "the Garage Nordique open item (v1 J1)", "open_item", "oi_gn20261017"),
+  walk("CLOSE-1.4", "the photo", "v1 J1 step 2"),
+  seed("CLOSE-1.5", "Camille's task Petty cash count", "close_task", "ctk_aur10petty"),
+  seed("CLOSE-1.5", "Camille's task Review accruals", "close_task", "ctk_aur10accr"),
+  walk("CLOSE-1.7", "accruals synced and reconciliation matched", "CLOSE-2.3 and CLOSE-3.4"),
+
+  seed("BILL-1.1", "intake_address factures-aurore@ (EXT-2.1)", "intake_address", "ina_aurbills1"),
+  v1("BILL-1.1", "Aurore's mailbox connection", "connection", "con_auroremail"),
+  walk("BILL-1.2", "the draft", "BILL-1.1"),
+  missing("BILL-1.3", "supplier_owner of Delvaux = Marc", "supplier_owner", "sow_delvaux01"),
+  seed("BILL-1.3", "an AI key (ai_setting, AI-1.1)", "ai_setting", "aset_demogroup"),
+  walk("BILL-1.4", "the flow", "BILL-1.3"),
+
+  v1("SUP-1.1", "the Delvaux bill (v1 J3)", "bill", "bill_dt2026118"),
+  seed("SUP-1.1", "supplier_change sch_dtiban01", "supplier_change", V2ID.delvauxChange),
+  seed("SUP-1.1", "Delvaux's known account BE71 0961 2345 6760", "supplier_bank_account", V2ID.delvauxOldAccount),
+  seed("SUP-1.1", "Delvaux's new account BE34 0019 9471 8821, pending", "supplier_bank_account", V2ID.delvauxNewAccount),
+  walk("SUP-1.4", "the order", "SUP-1.3"),
+
+  atStep("PUR-2.1", "purchase_order LUM-PO-0007 (PUR-1.3)", "purchase_order", V2ID.poLumen7),
+  atStep("PUR-2.1", "bill bill_hygiena01 (the mail read)", "bill", BILL.hygiena),
+  atStep("PUR-2.1", "supplier Hygiena Pro", "supplier", SUP.hygiena),
+  seed("PUR-2.1", "person Julie", "person", P.julie),
+  atStep("PUR-2.2", "the PO line, 40 boxes (PUR-1.3)", "purchase_order_line", V2ID.poLumen7Line),
+  walk("PUR-2.3", "the receipt", "PUR-2.2"),
+
+  seed("INV-2.1", "invoice AUR-2026-0038 (INV-1.3)", "invoice", V2ID.invoice38),
+  seed("INV-2.1", "customer Atelier Verhaegen", "customer", V2ID.customerVerhaegen),
+  seed("INV-2.1", "its contact Sofie Verhaegen", "customer_contact", "cuc_verhsofie1"),
+  atStep("INV-2.1", "the €605.00 movement with reference 202600380011", "movement", MV.verhaegen),
+  atStep("INV-2.2", "the €1,210.00 movement", "movement", MV.dufour),
+  seed("INV-2.3", "invoice AUR-2026-0031 (INV-1.3)", "invoice", V2ID.invoice31),
+  seed("INV-2.3", "customer Cabinet Dufour", "customer", V2ID.customerDufour),
+  walk("INV-2.4", "the applications", "INV-2.1 and INV-2.3"),
+
+  v1("APR-1.1", "the Delvaux bill (v1 J3)", "bill", "bill_dt2026118"),
+  seed("APR-1.1", "its approval flow, step 1 of 2", "approval_flow", V2ID.delvauxFlow),
+  seed("APR-1.1", "Camille's task", "approval_task", V2ID.delvauxTask1),
+  seed("APR-1.2", "the 'New bank account' flag", "bill_alert", V2ID.delvauxAlert),
+  walk("APR-1.3", "task 2", "APR-1.2"),
+
+  seed("SEC-1.2", "department Operations", "department", V2ID.depOperations),
+  seed("SEC-1.2", "location Aurore site", "location", V2ID.locAuroreSite),
+  seed("SEC-1.3", "the organisation's security_setting", "security_setting", "secs_demogroup"),
+  walk("SEC-1.3", "the invite", "SEC-1.2 (walk SEC-1 on a seed made with --leave-out per_ines01)"),
+  walk("SEC-1.5", "reports_to Camille and the pay-back", "SEC-1.2 and PAY-1.2"),
+
+  v1("DEV-1.5", "the October movements: Garage Nordique", "movement", "mv_gn20261017"),
+  walk("DEV-1.5", "the token", "DEV-1.4"),
+  v1("DEV-1.6", "the Delvaux bill (v1 J3)", "bill", "bill_dt2026118"),
+
+  missing("NOTE-1.1", "Slack connection (NOTE-4.1)", "connection_chat", "con_slackaur1"),
+  missing("NOTE-1.1", "her Slack user (NOTE-4.2)", "slack_user", CAMILLE),
+  seed("NOTE-1.1", "her preference: Slack on (NOTE-3.2)", "notice_preference", "npf_camslack1"),
+  seed("NOTE-1.1", "her preference: push on (NOTE-3.2)", "notice_preference", "npf_campush1"),
+  v1("NOTE-1.1", "the Garage Nordique open item (v1 J1)", "open_item", "oi_gn20261017"),
+  walk("NOTE-1.2", "the message", "NOTE-1.1"),
+
+  seed("AI-3.1", "an AI key (ai_setting, AI-1.1)", "ai_setting", "aset_demogroup"),
+  v1("AI-3.1", "the mailbox connection", "connection", "con_auroremail"),
+  walk("AI-3.2", "the draft", "AI-3.1"),
+
+  v1("SHEET-1.2", "the Garage Nordique movement (v1 J1)", "movement", "mv_gn20261017"),
+  seed("SHEET-1.3", "an AI key (ai_setting, AI-1.1)", "ai_setting", "aset_demogroup"),
+  v1("SHEET-1.4", "the Delvaux bill (v1 J3)", "bill", "bill_dt2026118"),
+  v1("SHEET-1.6", "the open item (v1 J1)", "open_item", "oi_gn20261017"),
+
+  atStep("ENT-2.1", "Cloudline's movement €222.38 of 3 Nov", "movement", MV.cloudline),
+  atStep("ENT-2.1", "its open item", "open_item", OI.cloudline),
+  atStep("ENT-2.1", "supplier Cloudline Software Inc.", "supplier", SUP.cloudline),
+  missing("ENT-2.1", "its original amount $240.00 (ENT-21)", "movement_original_amount", MV.cloudline),
+  seed("ENT-2.3", "the rate of 3 Nov: USD 1.0792 per euro", "fx_rate", V2ID.fxUsd1103),
+  walk("ENT-2.2", "the movement", "ENT-2.1"),
+
+  seed("EXT-1.1", "her install cli_camchrome", "client_install", "cli_camchrome"),
+  atStep("EXT-1.1", "mv_bolaur1112 (bank read)", "movement", MV.bol),
+  atStep("EXT-1.1", "its open item, waiting", "open_item", OI.bol),
+  walk("EXT-1.2", "the PDF", "EXT-1.1"),
+];

@@ -1,0 +1,10 @@
+{
+  "id": "rq_demo15320a",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "expenseId": "exp_demo01",
+  "kind": "receipt",
+  "state": "missing",
+  "ruleId": "pr_demo01",
+  "dismissedBy": "per_demo01"
+}

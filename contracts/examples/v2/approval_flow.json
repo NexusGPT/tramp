@@ -1,0 +1,20 @@
+{
+  "id": "aflw_demoe7a17a",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectType": "Example",
+  "subjectId": "ref_demo01",
+  "policyVersionId": "apv_demo01",
+  "round": 1,
+  "state": "pending",
+  "mode": "team",
+  "requesterId": "ref_demo01",
+  "creatorId": "ref_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "budgetSnapshot": {},
+  "submittedAt": "2026-11-17T09:12:00+01:00",
+  "decidedAt": "2026-11-17T09:12:00+01:00"
+}

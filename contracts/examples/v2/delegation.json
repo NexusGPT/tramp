@@ -1,0 +1,12 @@
+{
+  "id": "dlg_demo1797e6",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "delegateId": "per_demo01",
+  "startsOn": "2026-11-17",
+  "endsOn": "2026-11-17",
+  "source": "person",
+  "state": "scheduled",
+  "setBy": "per_demo01",
+  "followCalendar": false
+}

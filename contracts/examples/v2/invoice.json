@@ -1,0 +1,55 @@
+{
+  "id": "inv_demobaeba7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "contactId": "cuc_demo01",
+  "number": "Example",
+  "seriesId": "ivs_demo01",
+  "poNumber": "Example",
+  "termsDays": 30,
+  "invoiceDate": "2026-11-17",
+  "dueDate": "2026-11-17",
+  "currency": "EUR",
+  "subtotal": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "vatTotal": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "total": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "openAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "state": "draft",
+  "structuredReference": "Example",
+  "paymentMethods": [
+    "transfer"
+  ],
+  "cc": [
+    "example"
+  ],
+  "memo": "Example",
+  "footer": "Example",
+  "sentMessageId": "ref_demo01",
+  "sentAt": "2026-11-17T09:12:00+01:00",
+  "sentBy": "per_demo01",
+  "remindersPaused": false,
+  "source": "form",
+  "sourceDocumentIds": [
+    "doc_demo01"
+  ],
+  "billingScheduleId": "bsc_demo01",
+  "pdfFileKey": "Example",
+  "ublFileKey": "Example",
+  "paymentLinkTokenSha256": "Example",
+  "createdBy": "per_demo01",
+  "syncState": "not_ready",
+  "syncError": null
+}

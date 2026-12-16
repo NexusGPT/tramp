@@ -1,0 +1,13 @@
+{
+  "id": "ffl_demob8ca9c",
+  "organisationId": "org_demo01",
+  "formId": "ref_demo01",
+  "supplierId": "sup_demo01",
+  "kind": "fees",
+  "kindSource": "rule",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "copySentAt": "2026-11-17T09:12:00+01:00"
+}

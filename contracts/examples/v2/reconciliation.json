@@ -1,0 +1,15 @@
+{
+  "id": "rcn_demo4f7525",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "month": "2026-11",
+  "bankAccountIban": "BE00 1234 5678 9012",
+  "ledgerAccount": "Example",
+  "tramp": {
+    "cents": 25000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "refreshedAt": "2026-11-17T09:12:00+01:00",
+  "refreshedBy": "per_demo01"
+}

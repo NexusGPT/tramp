@@ -1,0 +1,53 @@
+{
+  "movementId": "mv_gn20261017",
+  "entity": {
+    "id": "ent_aurore01",
+    "name": "Centre Aurore"
+  },
+  "date": "2026-10-17",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "direction": "out",
+  "counterparty": "Garage Nordique",
+  "counterpartyIban": "BE55 0000 0000 4404",
+  "reference": "GN-0937",
+  "account": {
+    "label": "BNP 2204",
+    "maskedIban": "BE12 •••• 2204",
+    "bankName": "BNP Paribas Fortis"
+  },
+  "state": "late",
+  "supplier": {
+    "id": "sup_garagenord",
+    "name": "Garage Nordique",
+    "email": "invoices@garagenordique.test"
+  },
+  "chase": {
+    "state": "late",
+    "daysSincePayment": 31,
+    "handOverOn": "2026-11-20",
+    "daysLeftBeforeHandOver": 3,
+    "handOverTo": {
+      "id": "per_marc0001",
+      "name": "Marc Dumont-Vanderstraeten",
+      "initials": "MD"
+    },
+    "askedDate": "2026-10-17",
+    "remindersSent": 3
+  },
+  "expected": {
+    "supplier": "Garage Nordique",
+    "amount": {
+      "cents": 173140,
+      "currency": "EUR"
+    },
+    "paidOn": "2026-10-17",
+    "reference": "GN-0937",
+    "accountLabel": "BNP 2204"
+  },
+  "candidates": [],
+  "matchedDocument": null,
+  "reason": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": "cpy_demofb1290",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "movementId": "mv_demo01",
+  "source": "bank_feed",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "receivedOn": "2026-11-17",
+  "unapplied": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "payerName": "Example",
+  "payerIban": "BE00 1234 5678 9012",
+  "reference": "Example",
+  "structuredReference": "Example",
+  "state": "unapplied",
+  "skipReason": "return",
+  "stripePaymentId": "ref_demo01"
+}

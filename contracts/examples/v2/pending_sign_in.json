@@ -1,0 +1,14 @@
+{
+  "organisationId": "org_demo01",
+  "tokenSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "personId": "per_demo01",
+  "method": "email_code",
+  "deviceHash": "hash-demo",
+  "device": "Chrome on Mac",
+  "ip": "192.0.2.10",
+  "expiresAt": "2026-11-17T09:22:00+01:00",
+  "wrongCodes": 0,
+  "lockedUntil": "2026-11-17T09:27:00+01:00",
+  "codeSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "codeExpiresAt": "2026-11-17T09:22:00+01:00"
+}

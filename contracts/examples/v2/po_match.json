@@ -1,0 +1,16 @@
+{
+  "id": "pom_demo88c2b8",
+  "organisationId": "org_demo01",
+  "poId": "ref_demo01",
+  "subjectType": "bill",
+  "subjectId": "ref_demo01",
+  "poLineId": "pul_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "source": "rule",
+  "reason": "PO number on the bill",
+  "state": "proposed",
+  "decidedBy": "per_demo01"
+}

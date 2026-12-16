@@ -1,0 +1,11 @@
+{
+  "id": "cuc_demo62571b",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "email": "person@example.test",
+  "firstName": "Example",
+  "lastName": "Example",
+  "phone": "Example",
+  "isPrimary": false
+}

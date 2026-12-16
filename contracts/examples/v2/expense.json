@@ -1,0 +1,18 @@
+{
+  "id": "exp_demo3a85e3",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "movementId": "mv_demo01",
+  "spenderPersonId": "per_demo01",
+  "bankCardId": "bc_demo01",
+  "spendLimitId": "lim_demo01",
+  "budgetLineId": "bdl_demo01",
+  "memo": "Example",
+  "memoSource": "person",
+  "state": "to_complete",
+  "verdict": "ok",
+  "clearedByAi": false,
+  "submittedAt": "2026-11-17T09:12:00+01:00",
+  "syncedAt": "2026-11-17T09:12:00+01:00",
+  "changedAfterSync": false
+}

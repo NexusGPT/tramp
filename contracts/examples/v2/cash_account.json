@@ -1,0 +1,27 @@
+{
+  "id": "cac_demo7fd6c5",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "bankAccountIban": "BE00 1234 5678 9012",
+  "connectionId": "con_demo01",
+  "fundsKinds": [
+    "bill"
+  ],
+  "billStages": [
+    "to_pay"
+  ],
+  "floor": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "alertUnder": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "alertOver": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "forecastAlertOn": false,
+  "leftOutOfTotal": false
+}

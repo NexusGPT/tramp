@@ -1,0 +1,17 @@
+{
+  "id": "aset_demobbd7d0",
+  "organisationId": "org_demo01",
+  "route": "Example",
+  "provider": "Example",
+  "model": "Example",
+  "taskModels": {},
+  "keyCiphertext": "Example",
+  "keyHint": "Example",
+  "keyState": "Example",
+  "keyCheckedAt": "2026-11-17T09:12:00+01:00",
+  "platformTaskId": "ext-demo-01",
+  "monthlyCap": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

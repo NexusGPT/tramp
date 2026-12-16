@@ -1,0 +1,21 @@
+{
+  "id": "rpy_demo8bb8e5",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "originType": "pay_back",
+  "originId": "ref_demo01",
+  "personId": "per_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "reason": "Example",
+  "state": "requested",
+  "structuredReference": "Example",
+  "toIban": "BE00 1234 5678 9012",
+  "movementIds": [
+    "mv_demo01"
+  ],
+  "attempts": 1,
+  "syncState": "Example"
+}

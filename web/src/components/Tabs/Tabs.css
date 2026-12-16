@@ -1,0 +1,77 @@
+/* tramp web kit · Tabs (look-ramp.css .ut · hand.css .hand .ut a i) */
+.tk-tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  border-bottom: var(--stroke-hair) solid var(--line);
+  flex: none;
+}
+
+.tk-tabs[data-space="inset"] {
+  padding: 0 var(--sp-6);
+}
+
+.tk-tabs-list {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  min-width: 0;
+}
+
+.tk-tab {
+  position: relative;
+  height: var(--h-foot);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--mu);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease-settle);
+}
+
+.tk-tab:hover {
+  color: var(--tx);
+}
+
+.tk-tab[aria-selected="true"] {
+  color: var(--tx);
+  font-weight: var(--weight-medium);
+}
+
+.tk-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--stroke-hair) * -1);
+  height: var(--stroke-focus);
+  border-radius: var(--r-pill);
+  background: var(--tx);
+}
+
+.tk-tab:focus-visible {
+  outline-offset: calc(var(--stroke-focus) * -1);
+  border-radius: var(--r-s);
+}
+
+.tk-tab-count {
+  font-style: normal;
+  min-width: var(--sp-5);
+  height: var(--sp-5);
+  padding: 0 var(--sp-1-5);
+  border-radius: var(--r-pill);
+  display: grid;
+  place-items: center;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-regular);
+  background: var(--chip);
+  color: var(--mu);
+}
+
+.tk-tabs-end {
+  margin-left: auto;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}

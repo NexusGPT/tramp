@@ -1,0 +1,17 @@
+{
+  "id": "ctl_demo1f83bf",
+  "organisationId": "org_demo01",
+  "contractId": "ctr_demo01",
+  "product": "Example",
+  "quantity": "Example",
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "discount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "termMonths": 1,
+  "unit": "seat"
+}

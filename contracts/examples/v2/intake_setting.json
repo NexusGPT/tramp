@@ -1,0 +1,11 @@
+{
+  "organisationId": "org_demo01",
+  "senderFilter": "known",
+  "attachmentFilter": "invoice_like",
+  "recipientFilter": "Example",
+  "maskFiltered": false,
+  "signature": "mailbox",
+  "portalInvoicesOn": false,
+  "autoSubmitImports": false,
+  "autoSubmit": "off"
+}

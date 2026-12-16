@@ -1,0 +1,20 @@
+{
+  "id": "af_demo92fa03",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "ledger_account",
+  "origin": "accounting_software",
+  "externalRef": "ext-demo-01",
+  "name": "Example",
+  "displayName": "Example",
+  "helperText": "Example",
+  "type": "single_select",
+  "state": "active",
+  "aiEligible": false,
+  "position": 1,
+  "guidance": "Example",
+  "defaultOptionId": "afo_demo01",
+  "splittable": false,
+  "appears": "Example",
+  "lockedUntilFieldId": "af_demo01"
+}

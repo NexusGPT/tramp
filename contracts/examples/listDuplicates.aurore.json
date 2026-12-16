@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "dup_lp20261112",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_lumprint1",
+        "name": "Lumiere Print BV"
+      },
+      "amount": {
+        "cents": 188101,
+        "currency": "EUR"
+      },
+      "timesPaid": 2,
+      "daysApart": 2,
+      "payments": [
+        {
+          "movementId": "mv_lp20261110",
+          "date": "2026-11-10",
+          "time": "09:14",
+          "accountLabel": "BNP 2204",
+          "documentLabel": "Invoice LP-4471",
+          "matched": true
+        },
+        {
+          "movementId": "mv_lp20261112",
+          "date": "2026-11-12",
+          "time": "16:40",
+          "accountLabel": "BNP 2204",
+          "documentLabel": null,
+          "matched": false
+        }
+      ],
+      "sharedFields": [
+        "supplier",
+        "amount",
+        "reference"
+      ],
+      "verdict": null,
+      "refundToAsk": false
+    }
+  ]
+}

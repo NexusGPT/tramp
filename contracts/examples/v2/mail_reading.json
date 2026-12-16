@@ -1,0 +1,13 @@
+{
+  "id": "mrd_demo146520",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "reach": "entity_mailbox",
+  "personId": "per_demo01",
+  "excludeInternal": false,
+  "excludeSubjectWords": [
+    "example"
+  ],
+  "backfillDays": 1,
+  "backfilledAt": "2026-11-17T09:12:00+01:00"
+}

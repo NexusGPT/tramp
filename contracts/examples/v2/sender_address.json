@@ -1,0 +1,9 @@
+{
+  "id": "sad_demo8eb36b",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "email": "person@example.test",
+  "codeSha256": "Example",
+  "codeExpiresAt": "2026-11-17T09:12:00+01:00",
+  "verifiedAt": "2026-11-17T09:12:00+01:00"
+}

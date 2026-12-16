@@ -1,0 +1,16 @@
+{
+  "id": "ctf_demo5858fa",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "fromIban": "BE00 1234 5678 9012",
+  "toIban": "BE00 1234 5678 9012",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "reference": "Example",
+  "cashAlertId": "cal_demo01",
+  "state": "waiting_approval",
+  "createdBy": "per_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

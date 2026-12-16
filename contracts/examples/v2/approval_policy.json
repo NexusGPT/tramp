@@ -1,0 +1,11 @@
+{
+  "id": "apol_demo320d18",
+  "organisationId": "org_demo01",
+  "purpose": "entity",
+  "entityId": "ent_demo01",
+  "subjectType": "Example",
+  "name": "Example",
+  "currentVersionId": "apv_demo01",
+  "isDefault": false,
+  "createdBy": "per_demo01"
+}

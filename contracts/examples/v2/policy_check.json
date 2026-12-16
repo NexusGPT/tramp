@@ -1,0 +1,15 @@
+{
+  "id": "pc_demo0d090e",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectType": "expense",
+  "subjectId": "ref_demo01",
+  "source": "rule",
+  "proposalId": "prop_demo01",
+  "verdict": "Example",
+  "reason": "Example",
+  "citedPassageId": "ppa_demo01",
+  "areas": {},
+  "overruledBy": "per_demo01",
+  "overruleReason": "Example"
+}

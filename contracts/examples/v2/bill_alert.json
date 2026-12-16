@@ -1,0 +1,11 @@
+{
+  "id": "bla_demoa66db3",
+  "organisationId": "org_demo01",
+  "billId": "bill_demo01",
+  "kind": "new_bank_account",
+  "severity": "yellow",
+  "detail": "Example",
+  "dismissedBy": "per_demo01",
+  "dismissedAt": "2026-11-17T09:12:00+01:00",
+  "dismissReason": "Example"
+}

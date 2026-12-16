@@ -1,0 +1,24 @@
+[
+  {
+    "id": "0b7c0d8e-0000-4000-8000-00000000a204",
+    "account": "BE12345678902204",
+    "currency": "EUR",
+    "validUntil": "2027-02-10T00:00:00Z",
+    "countryId": "BE",
+    "name": "Compte à vue",
+    "ownerName": "TEST Centre Aurore",
+    "description": "Compte à vue professionnel",
+    "cashAccountType": "CACC",
+    "cashAccountTypeRaw": "CACC",
+    "product": "Business Account",
+    "balance": 18407.55,
+    "companyName": "TEST Centre Aurore",
+    "bankName": "BNP Paribas Fortis",
+    "bic": "GEBABEBB",
+    "dateCreated": "2026-11-12T09:00:00Z",
+    "countryName": "Belgium",
+    "executionId": null,
+    "connectorId": 1,
+    "orderBy": 1
+  }
+]

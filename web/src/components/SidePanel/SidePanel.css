@@ -1,0 +1,77 @@
+/* tramp web kit · SideLayout and SidePanel (hand.css .g2, .g2>.col, .sidec, .sidec.linked, .hl2) */
+.tk-sidelayout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--tk-side-w);
+  gap: var(--sp-6);
+}
+
+.tk-sidelayout-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  min-width: 0;
+  min-height: 0;
+}
+
+.tk-side {
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  min-height: 0;
+  min-width: 0;
+  align-self: start;
+  background: var(--card);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sh2);
+  transition: box-shadow var(--dur-fast) var(--ease-settle);
+}
+
+.tk-side[data-stretch] {
+  align-self: stretch;
+  overflow: auto;
+}
+
+.tk-side[data-linked] {
+  box-shadow: var(--sh2), inset 0 0 0 var(--stroke-ring) var(--line2);
+}
+
+.tk-side-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.tk-side-titles {
+  min-width: 0;
+}
+
+.tk-side-title {
+  font-size: var(--text-l);
+  line-height: var(--line-l);
+  font-weight: var(--weight-medium);
+}
+
+.tk-side-sub {
+  color: var(--mu);
+  margin-top: var(--sp-1);
+}
+
+.tk-side-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-3);
+  margin-top: auto;
+}
+
+.tk-side-actions[data-layout="column"] {
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.tk-side-actions[data-layout="column"] > .tk-btn {
+  width: 100%;
+}

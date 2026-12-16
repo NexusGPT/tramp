@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+*.log
+data/*.db
+_captures/
+.playwright-mcp/
+ios/**/xcuserdata/
+ios/**/DerivedData/
+.DS_Store
+ios/Tramp.xcodeproj/
+server/data/
+ios/build/
+journeys/.last-pass

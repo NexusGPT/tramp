@@ -1,0 +1,20 @@
+{
+  "id": "wbt_demo98a0e8",
+  "organisationId": "org_demo01",
+  "workbookId": "wb_demo01",
+  "personId": "per_demo01",
+  "mode": "plan",
+  "request": "Build a 13-week cash forecast for Aurore",
+  "baseVersionId": "wbv_demo01",
+  "plan": {},
+  "steps": {},
+  "sent": {
+    "provider": "anthropic",
+    "cells": 120
+  },
+  "state": "running",
+  "resultVersionId": "wbv_demo01",
+  "confidence": 0.9,
+  "startedAt": "2026-11-17T09:12:00+01:00",
+  "endedAt": "2026-11-17T09:12:00+01:00"
+}

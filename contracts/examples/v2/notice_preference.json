@@ -1,0 +1,10 @@
+{
+  "id": "npf_demo7920d4",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "group": "Example",
+  "channel": "push",
+  "on": false,
+  "rhythm": "immediate",
+  "updatedAt": "2026-11-17T09:12:00+01:00"
+}

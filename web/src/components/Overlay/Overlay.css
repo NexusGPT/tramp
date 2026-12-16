@@ -1,0 +1,133 @@
+/* tramp web kit · Dialog and Drawer (rough.css .scrim, .dlg · look-ramp.css .scrim2, .drawer, .dh2, .bd, .df · hand.css .drawer.wide).
+   Popups darken and blur everything behind them. The blur is written unprefixed only: a build that keeps
+   one of two equal declarations keeps the -webkit- one, which Chromium no longer reads (measured 15 Dec). */
+.tk-dialog,
+.tk-drawer {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  color: var(--tx);
+  overflow: visible;
+}
+
+.tk-dialog::backdrop {
+  background: var(--scrim-dialog);
+  backdrop-filter: blur(var(--scrim-dialog-blur));
+  animation: tk-fade-in var(--dur-m) var(--ease-settle);
+}
+
+.tk-drawer::backdrop {
+  background: var(--scrim-drawer);
+  backdrop-filter: blur(var(--scrim-drawer-blur));
+  animation: tk-fade-in var(--dur-m) var(--ease-settle);
+}
+
+.tk-overlay-title {
+  font-size: var(--text-l);
+  line-height: var(--line-l);
+  font-weight: var(--weight-medium);
+}
+
+.tk-overlay-desc {
+  color: var(--mu);
+  margin-top: var(--sp-1);
+}
+
+/* ---------- the dialog: a centred box ---------- */
+.tk-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: var(--w-dialog);
+  height: fit-content;
+  max-height: calc(100vh - var(--sp-12));
+}
+
+.tk-dialog-box {
+  max-height: calc(100vh - var(--sp-12));
+  overflow: auto;
+  border-radius: var(--r-xl);
+  background: var(--card);
+  box-shadow: var(--sh4);
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  animation: tk-rise-in var(--dur-m) var(--ease-settle);
+}
+
+.tk-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-3);
+  margin-top: auto;
+}
+
+/* ---------- the drawer: a panel at the right ---------- */
+.tk-drawer {
+  position: fixed;
+  inset: var(--sp-4) var(--sp-4) var(--sp-4) auto;
+  width: var(--w-drawer);
+  height: auto;
+}
+
+.tk-drawer[data-width="wide"] {
+  width: var(--w-drawer-wide);
+}
+
+.tk-drawer-box {
+  height: 100%;
+  border-radius: var(--r-xl);
+  background: var(--card);
+  box-shadow: var(--sh4);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: tk-slide-in var(--dur-m) var(--ease-settle);
+}
+
+.tk-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-5) var(--sp-6) var(--sp-2);
+  flex: none;
+}
+
+.tk-drawer[data-width="wide"] .tk-drawer-head {
+  padding: var(--sp-6) var(--sp-6) var(--sp-4);
+}
+
+.tk-drawer-titles {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.tk-drawer-text {
+  min-width: 0;
+}
+
+.tk-drawer-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--sp-2) var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.tk-drawer-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-4) var(--sp-6);
+  border-top: var(--stroke-hair) solid var(--line);
+  flex: none;
+}

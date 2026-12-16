@@ -1,0 +1,53 @@
+{
+  "person": {
+    "id": "per_solo0001",
+    "name": "Inès Martin",
+    "initials": "IM",
+    "email": "ines@solo-example.test"
+  },
+  "access": {
+    "role": "finance_lead",
+    "scope": {
+      "kind": "organisation"
+    }
+  },
+  "organisation": {
+    "id": "org_solo00001",
+    "name": "Atelier Martin",
+    "entityWord": {
+      "singular": "Company",
+      "plural": "Companies"
+    }
+  },
+  "entitiesInScope": [
+    {
+      "id": "ent_solo00001",
+      "name": "Atelier Martin"
+    }
+  ],
+  "loneMode": true,
+  "groupShown": false,
+  "entityCount": 1,
+  "rights": {
+    "read": true,
+    "export_month": true,
+    "add_document": true,
+    "set_reason": true,
+    "decide_reason": true,
+    "confirm_pair": true,
+    "send_request": true,
+    "decide_duplicate": true,
+    "add_bill": true,
+    "correct_bill": true,
+    "approve_bill": true,
+    "pay_bill": true,
+    "change_rules": true,
+    "invite_person": true,
+    "remove_person": true,
+    "add_entity": true,
+    "update_organisation": true,
+    "manage_connection": true,
+    "register_device": true
+  },
+  "dataMode": "photos_and_files_only"
+}

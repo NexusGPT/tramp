@@ -1,0 +1,23 @@
+{
+  "id": "ins_demof67b30",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "duplicate_subscription",
+  "supplierIds": [
+    "sup_demo01"
+  ],
+  "movementIds": [
+    "mv_demo01"
+  ],
+  "duplicateId": "dup_demo01",
+  "yearlySaving": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "state": "new",
+  "decidedBy": "per_demo01",
+  "decidedAt": "2026-11-17T09:12:00+01:00",
+  "dismissReason": "Example",
+  "foundForWeek": "2026-W47",
+  "key": "Example"
+}

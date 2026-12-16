@@ -1,0 +1,24 @@
+{
+  "id": "aik_demodf0d43",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "externalId": "ext-demo-01",
+  "name": "Example",
+  "keyHint": "Example",
+  "workspace": "Example",
+  "providerState": "Example",
+  "ownerPersonId": "per_demo01",
+  "ownerSource": "Example",
+  "entityId": "ent_demo01",
+  "departmentId": "dep_demo01",
+  "project": "Example",
+  "labels": [
+    "example"
+  ],
+  "excludedFromPersonLimit": false,
+  "autoLock": false,
+  "lockedByTrampAt": "2026-11-17T09:12:00+01:00",
+  "providerCreatedAt": "2026-11-17T09:12:00+01:00",
+  "providerLastUsedAt": "2026-11-17T09:12:00+01:00",
+  "syncedAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,42 @@
+{
+  "_note": "Shape recorded from the platform's microsoft_outlook-find-email answer on 14 Dec 2026 (search 'from:<domain>', select id,receivedDateTime,hasAttachments,subject,from). Every value is invented: no real mailbox, sender or message.",
+  "success": true,
+  "toolId": "0a67475b-3ff5-5d03-99d0-7c0b5a242e09",
+  "action": "microsoft_outlook-find-email",
+  "result": {
+    "emails": [
+      {
+        "@odata.etag": "W/\"CQAAABYAAAAinventedetag0001\"",
+        "id": "AAMkAGinventedmessage0001garagenordique",
+        "receivedDateTime": "2026-11-16T08:05:12Z",
+        "hasAttachments": true,
+        "subject": "Facture F-2026-1042 Garage Nordique",
+        "from": { "emailAddress": { "name": "Garage Nordique", "address": "invoices@garagenordique.test" } }
+      },
+      {
+        "@odata.etag": "W/\"CQAAABYAAAAinventedetag0002\"",
+        "id": "AAMkAGinventedmessage0002garagenordique",
+        "receivedDateTime": "2026-11-02T23:30:00Z",
+        "hasAttachments": false,
+        "subject": "Rappel entretien",
+        "from": { "emailAddress": { "name": "Garage Nordique Atelier", "address": "atelier@mail.garagenordique.test" } }
+      },
+      {
+        "@odata.etag": "W/\"CQAAABYAAAAinventedetag0003\"",
+        "id": "AAMkAGinventedmessage0003lookalike",
+        "receivedDateTime": "2026-11-10T10:00:00Z",
+        "hasAttachments": true,
+        "subject": "Facture urgente",
+        "from": { "emailAddress": { "name": "Garage Nordique", "address": "billing@notgaragenordique.test" } }
+      },
+      {
+        "@odata.etag": "W/\"CQAAABYAAAAinventedetag0004\"",
+        "id": "AAMkAGinventedmessage0004old",
+        "receivedDateTime": "2026-09-30T07:00:00Z",
+        "hasAttachments": true,
+        "subject": "Facture F-2026-0870 Garage Nordique",
+        "from": { "emailAddress": { "name": "Garage Nordique", "address": "invoices@garagenordique.test" } }
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "document": {
+    "id": "doc_gnphoto001",
+    "source": "photo",
+    "file": {
+      "url": "https://tramp.example/files/doc_gnphoto001?sig=example",
+      "expiresAt": "2026-11-17T10:12:00+01:00",
+      "fileName": "inv-a.jpg",
+      "contentType": "image/jpeg"
+    },
+    "supplier": "Garage Nordique",
+    "invoiceNumber": "GN-0937",
+    "total": {
+      "cents": 173140,
+      "currency": "EUR"
+    },
+    "date": "2026-10-15",
+    "reference": "GN-0937",
+    "addedBy": {
+      "id": "per_camille1",
+      "name": "Camille Lefèvre",
+      "initials": "CL"
+    }
+  },
+  "check": {
+    "verdict": "match",
+    "equalCount": 4,
+    "differs": [],
+    "details": {
+      "supplier": {
+        "onDocument": "Garage Nordique",
+        "onPayment": "Garage Nordique",
+        "equal": true
+      },
+      "total": {
+        "onDocument": {
+          "cents": 173140,
+          "currency": "EUR"
+        },
+        "onPayment": {
+          "cents": 173140,
+          "currency": "EUR"
+        },
+        "equal": true
+      },
+      "date": {
+        "onDocument": "2026-10-15",
+        "onPayment": "2026-10-17",
+        "equal": true
+      },
+      "reference": {
+        "onDocument": "GN-0937",
+        "onPayment": "GN-0937",
+        "equal": true
+      }
+    }
+  }
+}

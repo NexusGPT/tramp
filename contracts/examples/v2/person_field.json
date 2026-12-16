@@ -1,0 +1,11 @@
+{
+  "id": "pfld_demo9959db",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "kind": "choice",
+  "choices": [
+    "example"
+  ],
+  "description": "Example",
+  "scimAttribute": "Example"
+}

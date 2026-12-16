@@ -1,0 +1,11 @@
+{
+  "id": "cpk_demo09ebc7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "closePeriodId": "clp_demo01",
+  "month": "2026-11",
+  "fileKey": "Example",
+  "contents": "month_zip",
+  "builtAt": "2026-11-17T09:12:00+01:00",
+  "builtBy": "per_demo01"
+}

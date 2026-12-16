@@ -1,0 +1,11 @@
+{
+  "id": "ccat_demoaff471",
+  "organisationId": "org_demo01",
+  "ownedHere": "Example",
+  "name": "Example",
+  "direction": "in",
+  "archivedAt": "2026-11-17T09:12:00+01:00",
+  "fromFieldOptionIds": [
+    "afo_demo01"
+  ]
+}

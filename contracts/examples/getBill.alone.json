@@ -1,0 +1,65 @@
+{
+  "billId": "bill_solo00001",
+  "entity": {
+    "id": "ent_solo00001",
+    "name": "Atelier Martin"
+  },
+  "supplier": {
+    "id": "sup_delvaux01",
+    "name": "Delvaux Transport & Logistique BVBA"
+  },
+  "number": "DT-2026-118",
+  "amount": {
+    "cents": 163346,
+    "currency": "EUR"
+  },
+  "vat": {
+    "cents": 28349,
+    "currency": "EUR"
+  },
+  "issuedOn": "2026-11-12",
+  "dueOn": "2026-12-12",
+  "iban": "BE34 0019 9471 8821",
+  "lastPaidIban": "BE71 0961 2345 6760",
+  "reference": "+++118/2026/11845+++",
+  "file": {
+    "url": "https://tramp.example/files/bill_dt2026118?sig=example",
+    "expiresAt": "2026-11-17T10:12:00+01:00",
+    "fileName": "DT-2026-118.pdf",
+    "contentType": "application/pdf"
+  },
+  "source": "photo",
+  "stage": "to_approve",
+  "addedBy": {
+    "id": "per_solo0001",
+    "name": "Inès Martin",
+    "initials": "IM"
+  },
+  "warnings": [
+    "new_bank_account"
+  ],
+  "approval": {
+    "mode": "alone",
+    "stepsTotal": 1,
+    "currentStep": 1,
+    "steps": [
+      {
+        "step": 1,
+        "rule": "You approve alone",
+        "expected": {
+          "id": "per_solo0001",
+          "name": "Inès Martin",
+          "initials": "IM"
+        },
+        "verdict": null,
+        "by": null,
+        "at": null
+      }
+    ],
+    "youMayApprove": true,
+    "whyNotYou": null
+  },
+  "payment": null,
+  "paymentOrder": null,
+  "currency": "EUR"
+}

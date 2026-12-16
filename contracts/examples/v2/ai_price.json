@@ -1,0 +1,25 @@
+{
+  "id": "aip_demoab6917",
+  "organisationId": "org_demo01",
+  "provider": "Example",
+  "model": "Example",
+  "inputPerMillion": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "cachedInputPerMillion": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "outputPerMillion": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "perWebSearch": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "validFrom": "2026-11-17",
+  "validTo": "2026-11-17",
+  "sourceNote": "Example"
+}

@@ -1,0 +1,22 @@
+{
+  "paymentOrder": {
+    "id": "po_eb5521000",
+    "billId": "bill_eb5521000",
+    "fromIban": "BE12 3456 7890 2204",
+    "toIban": "BE62 5100 0754 7060",
+    "reference": "+++090/1122/33417+++",
+    "amount": {
+      "cents": 109218,
+      "currency": "EUR"
+    },
+    "state": "handed_to_bank_app",
+    "bankLink": "https://bank.example/approve/abc123",
+    "movementId": null,
+    "createdBy": "per_camille1",
+    "createdAt": "2026-11-17T10:05:00+01:00"
+  },
+  "handOff": {
+    "kind": "bank_link",
+    "url": "https://bank.example/approve/abc123"
+  }
+}

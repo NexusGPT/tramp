@@ -1,0 +1,61 @@
+{
+  "id": "lim_demo7a365a",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "ownerId": "per_demo01",
+  "purpose": "Example",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "interval": "daily",
+  "oneTimeIncrease": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "countsPayBacks": false,
+  "countsBank": false,
+  "bankCardIds": [
+    "example"
+  ],
+  "bankAccountIbans": [
+    "BE00 1234 5678 9012"
+  ],
+  "shared": false,
+  "allowedCategories": [
+    "example"
+  ],
+  "blockedCategories": [
+    "example"
+  ],
+  "allowedSupplierIds": [
+    "example"
+  ],
+  "blockedSupplierIds": [
+    "example"
+  ],
+  "perPaymentMax": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "startDate": "2026-11-17",
+  "lockDate": "2026-11-17",
+  "autoArchiveDate": "2026-11-17",
+  "alertTolerancePercent": 1,
+  "approvalPolicyId": "apol_demo01",
+  "memo": "Example",
+  "defaultCoding": "Example",
+  "programId": "prg_demo01",
+  "keepsOwnSettings": false,
+  "rollover": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "alertPercents": "Example",
+  "alertRecipients": [],
+  "aiCheckExempt": false,
+  "state": "active",
+  "archivedBy": "per_demo01",
+  "terminatedBy": "per_demo01",
+  "oneTimeIncreaseEndsOn": "2026-11-30"
+}

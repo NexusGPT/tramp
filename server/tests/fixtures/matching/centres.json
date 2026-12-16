@@ -1,0 +1,45 @@
+{
+  "note": "Invented data. IBANs are made up and have no valid check digits.",
+  "centres": [
+    {
+      "companyId": "CO-100",
+      "name": "Centre Aurore",
+      "accounts": [
+        {
+          "bankAccountId": "BA-100",
+          "iban": "BE99000000000100"
+        },
+        {
+          "bankAccountId": "BA-101",
+          "iban": "BE99000000000101"
+        }
+      ]
+    },
+    {
+      "companyId": "CO-200",
+      "name": "Centre Boreal",
+      "accounts": [
+        {
+          "bankAccountId": "BA-200",
+          "iban": "BE99000000000200"
+        },
+        {
+          "bankAccountId": "BA-201",
+          "iban": "BE99000000000201"
+        }
+      ]
+    }
+  ],
+  "feeCodes": [
+    {
+      "domain": "ACMT",
+      "family": "MDOP",
+      "subFamily": "CHRG"
+    },
+    {
+      "domain": "PMNT",
+      "family": "CCRD",
+      "subFamily": "CHRG"
+    }
+  ]
+}

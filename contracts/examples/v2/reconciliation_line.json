@@ -1,0 +1,20 @@
+{
+  "id": "rcnl_democcb168",
+  "organisationId": "org_demo01",
+  "reconciliationId": "rcn_demo01",
+  "status": "match",
+  "movementId": "mv_demo01",
+  "ledgerLineRef": "Example",
+  "amountTramp": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "amountBooks": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "dateTramp": "2026-11-17",
+  "dateBooks": "2026-11-17",
+  "reason": "Example",
+  "matchedBy": "per_demo01"
+}

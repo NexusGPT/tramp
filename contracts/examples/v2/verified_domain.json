@@ -1,0 +1,9 @@
+{
+  "id": "vdm_demo7a9274",
+  "organisationId": "org_demo01",
+  "domain": "example.test",
+  "txtValue": "tramp-verify=demo",
+  "state": "waiting",
+  "verifiedAt": "2026-11-17T09:12:00+01:00",
+  "checkedAt": "2026-11-17T09:12:00+01:00"
+}

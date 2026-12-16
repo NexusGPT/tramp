@@ -1,0 +1,13 @@
+{
+  "id": "wbv_demo7eb11d",
+  "organisationId": "org_demo01",
+  "workbookId": "wb_demo01",
+  "number": 1,
+  "contentKey": {},
+  "source": "person",
+  "turnId": "ref_demo01",
+  "authorId": "ref_demo01",
+  "summary": "Example",
+  "cellCount": 1,
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

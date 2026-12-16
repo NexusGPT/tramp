@@ -1,0 +1,14 @@
+{
+  "id": "pky_demo26bb81",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "credentialId": "Y3JlZGVudGlhbC1kZW1v",
+  "publicKey": "cHVibGljLWtleS1kZW1v",
+  "counter": 0,
+  "transports": [
+    "internal"
+  ],
+  "name": "MacBook Touch ID",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "lastUsedAt": "2026-11-17T09:12:00+01:00"
+}

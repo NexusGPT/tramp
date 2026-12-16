@@ -1,0 +1,70 @@
+# The service container: built, booted with no connector and no platform account, smoke-checked.
+# Also runs the deploy script test (deploy.sh and rollback.sh against a stand-in nexus command).
+# Nothing here reaches the Nexus platform or any host, and no secret is used.
+name: service container
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the image
+        run: docker build --build-arg TRAMP_VERSION="${GITHUB_SHA}" -t tramp:ci .
+
+      - name: Boot with no connector and no platform account
+        run: |
+          docker run -d --name tramp-keyless -p 3000:3000 tramp:ci
+          deploy/smoke.sh http://127.0.0.1:3000 --timeout 90 \
+            --expect-status degraded --expect-data-mode photos_and_files_only \
+            --expect-missing bank,mail,reader --expect-version "${GITHUB_SHA}"
+
+      - name: Positive control (a platform key switches the data mode)
+        run: |
+          docker run -d --name tramp-control -p 3001:3000 -e NEXUS_API_KEY=placeholder-not-a-key tramp:ci
+          deploy/smoke.sh http://127.0.0.1:3001 --timeout 90 --expect-data-mode full
+
+      - name: The image's own health check turns healthy
+        run: |
+          for _ in $(seq 1 30); do
+            state="$(docker inspect -f '{{.State.Health.Status}}' tramp-keyless)"
+            echo "health: $state"
+            [ "$state" = healthy ] && exit 0
+            sleep 3
+          done
+          exit 1
+
+      - name: Stops cleanly on SIGTERM
+        run: |
+          docker stop -t 10 tramp-keyless
+          code="$(docker inspect -f '{{.State.ExitCode}}' tramp-keyless)"
+          echo "exit code after SIGTERM: $code"
+          [ "$code" = 0 ]
+
+      - name: Logs
+        if: always()
+        run: |
+          docker logs tramp-keyless 2>&1 | tail -20
+          docker logs tramp-control 2>&1 | tail -5
+
+  deploy-script:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.18.0
+      - name: Deploy and rollback against a stand-in nexus command
+        run: deploy/replay-dockerfile.sh --port 3311 --clean --then "$GITHUB_WORKSPACE/deploy/test/deploy-fake.sh"

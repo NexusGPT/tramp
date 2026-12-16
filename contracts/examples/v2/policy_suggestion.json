@@ -1,0 +1,11 @@
+{
+  "id": "aps_demob64a28",
+  "organisationId": "org_demo01",
+  "policyId": "ref_demo01",
+  "target": "Example",
+  "before": "Example",
+  "after": "Example",
+  "state": "proposed",
+  "askedBy": "per_demo01",
+  "decidedBy": "per_demo01"
+}

@@ -1,0 +1,281 @@
+/* Check the document (v1, web). Drawn in mockups/journeys/hand-ops.js v1-check-the-document-web; the classes it
+   mirrors: hand.css .bill2 .heroc .prog .t4 .r4 .ci .docw .dtools .dock. Every value is a token. */
+
+.cd-screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.cd-grow {
+  flex: 1;
+}
+
+/* ---------- the hero card: the figure and its three steps ---------- */
+.cd-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sp-8);
+  align-items: center;
+  flex: none;
+}
+.cd-hero-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+}
+.cd-hero-label {
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--mu);
+}
+.cd-steps {
+  display: flex;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cd-step {
+  position: relative;
+  width: calc(var(--sp-12) * 2 + var(--sp-4));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+.cd-step-dot {
+  position: relative;
+  z-index: 1;
+  width: var(--sp-3);
+  height: var(--sp-3);
+  border-radius: var(--r-pill);
+  background: var(--card);
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+}
+.cd-step[data-done] .cd-step-dot {
+  background: var(--tx);
+  box-shadow: none;
+}
+.cd-step + .cd-step::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--sp-1-5) - var(--stroke-hair));
+  left: calc(-50% + var(--sp-2-5));
+  right: calc(50% + var(--sp-2-5));
+  height: var(--stroke-focus);
+  background: var(--line2);
+}
+.cd-step-what {
+  margin-top: var(--sp-2);
+  font-size: var(--text-m);
+  line-height: var(--line-m);
+  font-weight: var(--weight-medium);
+  color: var(--tx);
+}
+
+/* ---------- the four details ---------- */
+.cd-details {
+  overflow: hidden;
+  flex: none;
+}
+.cd-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.cd-table th,
+.cd-table td {
+  padding: 0 var(--sp-4);
+  height: var(--h-row);
+  text-align: left;
+  font-weight: var(--weight-regular);
+  border-top: var(--stroke-hair) solid var(--line);
+  overflow-wrap: anywhere;
+}
+.cd-table thead th {
+  height: var(--h-l);
+  border-top: 0;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+.cd-table thead th + th:not(:last-child) {
+  border-left: var(--stroke-hair) solid var(--line);
+}
+.cd-table thead th:nth-child(1) {
+  width: calc(var(--sp-12) + var(--sp-2));
+}
+.cd-table thead th:nth-child(2) {
+  width: 27%;
+}
+.cd-th {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1-5);
+}
+.cd-th .tk-icon {
+  color: var(--fa);
+}
+.cd-table .cd-cell-label {
+  font-weight: var(--weight-medium);
+}
+.cd-cell-pay {
+  color: var(--mu);
+}
+.cd-mark {
+  width: var(--h-tag);
+  height: var(--h-tag);
+  border-radius: var(--r-pill);
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+  color: var(--mu);
+}
+.cd-mark[data-verdict="match"] {
+  background: var(--ok);
+  color: var(--card);
+  box-shadow: none;
+}
+.cd-mark[data-verdict="differ"] {
+  box-shadow: inset 0 0 0 var(--stroke-focus) var(--waitring);
+  color: var(--wait);
+}
+
+/* ---------- the document, beside ---------- */
+.cd-docpane {
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--r-xl);
+  background: var(--well);
+  box-shadow: var(--sh-well);
+}
+.cd-doctools {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: calc(var(--sp-8) * 2);
+  padding: 0 var(--sp-6);
+}
+/* the drawn tab: the document's name, underlined (hand.css .vr .dtools .tabx.on) */
+.cd-doctab {
+  height: var(--h-s);
+  padding: 0 var(--sp-4);
+  display: flex;
+  align-items: center;
+  font-size: var(--text-m);
+  line-height: var(--line-m);
+  font-weight: var(--weight-medium);
+  color: var(--tx);
+  box-shadow: inset 0 calc(-1 * var(--stroke-focus)) 0 var(--tx);
+}
+.cd-zoom {
+  min-width: var(--h-tap);
+  text-align: center;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+.cd-docview {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 var(--sp-6) var(--sp-6);
+  display: grid;
+  justify-items: center;
+  align-content: start;
+}
+.cd-paper {
+  display: block;
+  max-width: none;
+  height: auto;
+  border-radius: var(--r-xs);
+  background: var(--paper);
+  box-shadow: var(--sh2);
+}
+.cd-pdf {
+  aspect-ratio: 3 / 4;
+}
+
+/* ---------- the dock ---------- */
+.cd-dock {
+  flex: none;
+  min-height: var(--h-bar);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+  border-top: var(--stroke-hair) solid var(--line);
+}
+.cd-dock-note {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  color: var(--mu);
+}
+.cd-dock-error {
+  color: var(--tx);
+}
+.cd-dock-next {
+  color: var(--mu);
+}
+
+/* ---------- narrow or short windows: one column, the page scrolls ---------- */
+@media (max-width: 1100px), (max-height: 720px) {
+  .cd-screen {
+    flex: none;
+  }
+  .cd-screen .tk-sidelayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cd-docpane {
+    height: auto;
+  }
+}
+@media (max-width: 760px) {
+  .cd-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-5);
+  }
+  .cd-step {
+    width: auto;
+    flex: 1;
+  }
+  .cd-table th,
+  .cd-table td {
+    padding: 0 var(--sp-1-5);
+  }
+  .cd-table thead th:nth-child(1) {
+    width: var(--sp-8);
+  }
+  .cd-table thead th:nth-child(2) {
+    width: 30%;
+  }
+  .cd-table td {
+    overflow-wrap: break-word;
+  }
+  .cd-table .cd-cell-label {
+    overflow-wrap: normal;
+  }
+  /* the kit's meta line keeps one line; on a phone its facts wrap instead of being cut */
+  .cd-screen .tk-meta {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+  .cd-dock .tk-btn[data-variant="primary"] {
+    margin-left: auto;
+  }
+}

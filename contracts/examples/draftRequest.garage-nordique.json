@@ -1,0 +1,19 @@
+{
+  "movementId": "mv_gn20261017",
+  "to": "invoices@garagenordique.test",
+  "from": "aurore@centres-example.test",
+  "subject": "Invoice for our payment of €1,731.40",
+  "body": "Hello,\n\nOn 17 October we paid you €1,731.40 with the reference GN-0937. We have not received the invoice for this payment yet.\n\nCould you send it to this address?\n\nKind regards,\nCamille Lefèvre\nCentre Aurore",
+  "attachment": {
+    "fileName": "expected-document.pdf",
+    "pages": 1,
+    "link": {
+      "url": "https://tramp.example/files/pdf_gn20261017?sig=example",
+      "expiresAt": "2026-11-17T10:12:00+01:00",
+      "fileName": "expected-document.pdf",
+      "contentType": "application/pdf"
+    }
+  },
+  "tapToken": "tap_8f3a2c91d0e4b7a6",
+  "tapTokenExpiresAt": "2026-11-17T09:35:00+01:00"
+}

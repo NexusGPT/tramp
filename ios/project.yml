@@ -1,0 +1,69 @@
+# tramp iPhone app. Generate the Xcode project with `xcodegen generate` in this folder (journeys/run.sh does it).
+# Sources are FOLDER GLOBS: a lane adds files inside its own folder and never edits this file
+# (docs/DIGEST.md "Who owns what"). Tramp.xcodeproj is generated, never committed.
+name: Tramp
+options:
+  bundleIdPrefix: org.tramp
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+targets:
+  Tramp:
+    type: application
+    platform: iOS
+    sources:
+      - path: Tramp
+        excludes:
+          - "Info.plist"
+          - "Tramp.entitlements"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.tramp.Tramp
+        INFOPLIST_FILE: Tramp/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Tramp/Tramp.entitlements
+        SUPPORTED_INTERFACE_ORIENTATIONS: UIInterfaceOrientationPortrait
+  TrampTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: TrampTests
+        optional: true
+    dependencies:
+      - target: Tramp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.tramp.TrampTests
+        GENERATE_INFOPLIST_FILE: YES
+  TrampUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: TrampUITests
+    dependencies:
+      - target: Tramp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.tramp.TrampUITests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Tramp
+schemes:
+  Tramp:
+    build:
+      targets:
+        Tramp: all
+        TrampTests: [test]
+        TrampUITests: [test]
+    test:
+      targets:
+        - TrampTests
+        - TrampUITests
+      gatherCoverageData: false

@@ -1,0 +1,14 @@
+{
+  "id": "sba_demo045522",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "iban": "BE00 1234 5678 9012",
+  "holderName": "Example",
+  "bic": "Example",
+  "state": "pending",
+  "source": "bill",
+  "firstPaidOn": "2026-11-17",
+  "lastPaidOn": "2026-11-17",
+  "firstPaidMovementId": "mv_demo01",
+  "holderCheck": "not_checked"
+}

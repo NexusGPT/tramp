@@ -1,0 +1,12 @@
+{
+  "id": "lml_demo9745f7",
+  "organisationId": "org_demo01",
+  "spendLimitId": "lim_demo01",
+  "subjectType": "movement",
+  "subjectId": "ref_demo01",
+  "periodStart": "2026-11-17",
+  "source": "rule",
+  "verdict": "ok",
+  "outOfPolicy": "Example",
+  "setBy": "per_demo01"
+}

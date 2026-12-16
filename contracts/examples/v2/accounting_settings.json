@@ -1,0 +1,14 @@
+{
+  "id": "acs_demo78e178",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "aiMode": "all",
+  "aiFields": "Example",
+  "aiMayMarkReady": false,
+  "materialityThreshold": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "spenderSplits": false,
+  "closeDate": "2026-11-17"
+}

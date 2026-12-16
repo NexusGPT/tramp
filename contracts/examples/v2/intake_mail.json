@@ -1,0 +1,24 @@
+{
+  "id": "iml_demoa29bad",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "intakeAddressId": "ina_demo01",
+  "entityId": "ent_demo01",
+  "purpose": "bills",
+  "address": "person@example.test",
+  "messageId": "ext-demo-01",
+  "inReplyTo": "ext-demo-01",
+  "receivedAt": "2026-11-17T09:12:00+01:00",
+  "sender": "Example",
+  "subject": "Example",
+  "outcome": "drafts",
+  "reason": "Example",
+  "billIds": [
+    "bill_demo01"
+  ],
+  "madeIds": [
+    "ref_demo01"
+  ],
+  "skippedFiles": {},
+  "replyState": "none"
+}

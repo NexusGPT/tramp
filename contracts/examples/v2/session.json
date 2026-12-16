@@ -1,0 +1,10 @@
+{
+  "id": "sess-demo-01",
+  "expiresAt": "2026-11-24T09:12:00+01:00",
+  "token": "token-demo-not-real",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00",
+  "ipAddress": null,
+  "userAgent": "Example/1.0",
+  "userId": "user-demo-01"
+}

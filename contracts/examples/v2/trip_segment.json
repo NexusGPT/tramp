@@ -1,0 +1,23 @@
+{
+  "id": "tseg_demofed560",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "tripId": "trp_demo01",
+  "kind": "flight",
+  "supplierId": "sup_demo01",
+  "bookingReference": "ext-demo-01",
+  "startAt": "2026-11-17T09:12:00+01:00",
+  "endAt": "2026-11-17T09:12:00+01:00",
+  "startPlace": "Example",
+  "endPlace": "Example",
+  "fareClass": "Example",
+  "refundTerms": "refundable",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "bookedOn": "2026-11-17",
+  "documentId": "doc_demo01",
+  "intakeMailId": "iml_demo01",
+  "state": "confirmed"
+}

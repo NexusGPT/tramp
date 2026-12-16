@@ -1,0 +1,15 @@
+{
+  "id": "sset_demoa791c7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectKind": "card_movement",
+  "enabled": false,
+  "entryKind": "journal_entry",
+  "accounts": {},
+  "journalId": "ext-demo-01",
+  "dateUsed": "execution",
+  "syncCurrency": "EUR",
+  "sendFiles": false,
+  "nightly": false,
+  "billsOnApproval": false
+}

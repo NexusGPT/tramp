@@ -1,0 +1,15 @@
+{
+  "id": "aisv_demob29a35",
+  "organisationId": "org_demo01",
+  "subjectType": "Example",
+  "subjectId": "ref_demo01",
+  "costLast30Days": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "state": "Example",
+  "decidedBy": "per_demo01",
+  "decidedAt": "2026-11-17T09:12:00+01:00",
+  "reason": "Example",
+  "rule": "unused_key_30_days"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hlp_demof28b8f",
+  "organisationId": "org_demo01",
+  "kind": "Example",
+  "name": "Example",
+  "on": false,
+  "decideAlone": false,
+  "conditions": {},
+  "visibility": "Example",
+  "instructions": "Example",
+  "tasks": {},
+  "outputFields": {},
+  "sharedWith": {},
+  "entityId": "ent_demo01"
+}

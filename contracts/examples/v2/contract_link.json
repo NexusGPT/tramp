@@ -1,0 +1,13 @@
+{
+  "id": "clk_demod60621",
+  "organisationId": "org_demo01",
+  "contractId": "ctr_demo01",
+  "subjectType": "bill",
+  "subjectId": "ref_demo01",
+  "source": "rule",
+  "state": "proposed",
+  "overbilled": {
+    "cents": 173140,
+    "currency": "EUR"
+  }
+}

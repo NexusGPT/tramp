@@ -1,0 +1,13 @@
+{
+  "id": "cli_demo28788c",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "kind": "extension",
+  "browser": "chrome",
+  "version": "1.0.0",
+  "managed": false,
+  "fetchReceipts": false,
+  "recordSites": false,
+  "lastSeenAt": "2026-11-17T09:12:00+01:00",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

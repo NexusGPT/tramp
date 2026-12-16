@@ -1,0 +1,10 @@
+{
+  "id": "tsk_demo34dd5a",
+  "organisationId": "org_demo01",
+  "kind": "invite_people",
+  "state": "queued",
+  "createdByToken": "dtk_demo01",
+  "rows": {},
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "endedAt": "2026-11-17T09:12:00+01:00"
+}

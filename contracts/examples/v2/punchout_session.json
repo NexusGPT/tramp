@@ -1,0 +1,12 @@
+{
+  "id": "pch_demofc883d",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "catalogId": "cat_demo01",
+  "personId": "per_demo01",
+  "state": "open",
+  "requestId": "prq_demo01",
+  "expiresAt": "2026-11-17T10:12:00+01:00",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "returnedAt": "2026-11-17T09:42:00+01:00"
+}

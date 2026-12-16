@@ -1,0 +1,14 @@
+{
+  "id": "invk_demo98f2d4",
+  "organisationId": "org_demo01",
+  "tokenSha256": "Example",
+  "roleId": "rol_demo01",
+  "departmentId": "dep_demo01",
+  "locationId": "loc_demo01",
+  "reportsTo": "Example",
+  "entityIds": [
+    "ent_demo01"
+  ],
+  "state": "active",
+  "createdBy": "per_demo01"
+}

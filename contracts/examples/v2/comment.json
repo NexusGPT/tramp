@@ -1,0 +1,22 @@
+{
+  "id": "cmt_demo118a99",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectId": "ref_demo01",
+  "authorKind": "person",
+  "authorId": "per_demo01",
+  "portalPersonId": "ptp_demo01",
+  "authorGrantId": "ref_demo01",
+  "text": "Example",
+  "format": "plain",
+  "source": "web",
+  "mentions": [
+    "per_demo01"
+  ],
+  "documentIds": [
+    "doc_demo01"
+  ],
+  "editedAt": "2026-11-17T09:12:00+01:00",
+  "deletedAt": "2026-11-17T09:12:00+01:00",
+  "subjectType": "expense"
+}

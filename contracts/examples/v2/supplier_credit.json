@@ -1,0 +1,18 @@
+{
+  "id": "scn_demof27e6d",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "number": "Example",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "amountLeft": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "issuedOn": "2026-11-17",
+  "documentId": "doc_demo01",
+  "origin": "hand",
+  "state": "draft"
+}

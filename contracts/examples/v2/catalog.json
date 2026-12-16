@@ -1,0 +1,12 @@
+{
+  "id": "cat_demo41daba",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "supplierId": "sup_demo01",
+  "spendProgramId": "prg_demo01",
+  "entityIds": [
+    "ent_demo01"
+  ],
+  "punchout": false,
+  "punchoutConnection": "Example"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "prop_demoe2c08c",
+  "organisationId": "org_demo01",
+  "subjectType": "Example",
+  "subjectId": "ext-demo-01",
+  "helperId": "hlp_demo01",
+  "callId": "aicl_demo01",
+  "kind": "Example",
+  "value": {},
+  "reason": "Example",
+  "confidence": 1,
+  "fields": [
+    {
+      "name": "total",
+      "value": {
+        "cents": 173140,
+        "currency": "EUR"
+      },
+      "confidence": 97
+    }
+  ],
+  "sources": {},
+  "policyVersion": 1,
+  "state": "Example",
+  "decidedBy": "per_demo01",
+  "decidedAt": "2026-11-17T09:12:00+01:00",
+  "decisionNote": "Example",
+  "feedback": "Example",
+  "entityId": "ent_demo01",
+  "approvalTaskId": "atsk_demo01"
+}

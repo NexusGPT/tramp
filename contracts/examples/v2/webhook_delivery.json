@@ -1,0 +1,12 @@
+{
+  "id": "whd_demo6743a1",
+  "organisationId": "org_demo01",
+  "webhookId": "whk_demo01",
+  "eventId": "whe_demo01",
+  "attempt": 1,
+  "sentAt": "2026-11-17T09:12:00+01:00",
+  "statusCode": 200,
+  "durationMs": 120,
+  "outcome": "ok",
+  "nextAt": "2026-11-17T09:12:00+01:00"
+}

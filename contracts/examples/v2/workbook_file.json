@@ -1,0 +1,15 @@
+{
+  "id": "wbf_demodbd346",
+  "organisationId": "org_demo01",
+  "workbookId": "wb_demo01",
+  "entityId": "ent_demo01",
+  "fileKey": "Example",
+  "fileName": "Example",
+  "contentType": "Example",
+  "sizeBytes": "Example",
+  "kind": "pdf",
+  "documentId": "doc_demo01",
+  "readState": "not_read",
+  "readTables": {},
+  "bankAccountIban": "BE00 1234 5678 9012"
+}

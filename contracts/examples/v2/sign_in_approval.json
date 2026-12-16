@@ -1,0 +1,17 @@
+{
+  "id": "sap_demo6b5178",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "signInId": "sgi_demo01",
+  "requestingApp": "web",
+  "numberShown": 1,
+  "choices": [
+    12,
+    47,
+    83
+  ],
+  "state": "waiting",
+  "expiresAt": "2026-11-17T09:12:00+01:00",
+  "answeredAt": "2026-11-17T09:12:00+01:00",
+  "answeredDeviceId": "ref_demo01"
+}

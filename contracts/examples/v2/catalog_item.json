@@ -1,0 +1,13 @@
+{
+  "id": "cti_demob75f66",
+  "organisationId": "org_demo01",
+  "catalogId": "cat_demo01",
+  "name": "Example",
+  "unit": "Example",
+  "unitPrice": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "pictureDocumentId": "doc_demo01",
+  "active": "Example"
+}

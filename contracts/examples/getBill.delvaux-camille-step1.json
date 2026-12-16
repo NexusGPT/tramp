@@ -1,0 +1,84 @@
+{
+  "billId": "bill_dt2026118",
+  "entity": {
+    "id": "ent_aurore01",
+    "name": "Centre Aurore"
+  },
+  "supplier": {
+    "id": "sup_delvaux01",
+    "name": "Delvaux Transport & Logistique BVBA"
+  },
+  "number": "DT-2026-118",
+  "amount": {
+    "cents": 163346,
+    "currency": "EUR"
+  },
+  "vat": {
+    "cents": 28349,
+    "currency": "EUR"
+  },
+  "issuedOn": "2026-11-12",
+  "dueOn": "2026-12-12",
+  "iban": "BE34 0019 9471 8821",
+  "lastPaidIban": "BE71 0961 2345 6760",
+  "reference": "+++118/2026/11845+++",
+  "file": {
+    "url": "https://tramp.example/files/bill_dt2026118?sig=example",
+    "expiresAt": "2026-11-17T10:12:00+01:00",
+    "fileName": "DT-2026-118.pdf",
+    "contentType": "application/pdf"
+  },
+  "source": "mailbox",
+  "stage": "to_approve",
+  "addedBy": null,
+  "warnings": [
+    "new_bank_account"
+  ],
+  "approval": {
+    "mode": "two_steps",
+    "stepsTotal": 2,
+    "currentStep": 1,
+    "steps": [
+      {
+        "step": 1,
+        "rule": "Centre manager",
+        "expected": {
+          "id": "per_camille1",
+          "name": "Camille Lefèvre",
+          "initials": "CL"
+        },
+        "verdict": null,
+        "by": null,
+        "at": null
+      },
+      {
+        "step": 2,
+        "rule": "Parent finance · bills of €500 and more",
+        "expected": {
+          "id": "per_marc0001",
+          "name": "Marc Dumont-Vanderstraeten",
+          "initials": "MD"
+        },
+        "verdict": null,
+        "by": null,
+        "at": null
+      }
+    ],
+    "youMayApprove": true,
+    "whyNotYou": null
+  },
+  "payment": null,
+  "paymentOrder": null,
+  "alerts": [
+    {
+      "id": "bla_dt2026118",
+      "kind": "new_bank_account",
+      "severity": "red",
+      "detail": "BE34 0019 9471 8821 was never paid. Last paid: BE71 0961 2345 6760.",
+      "dismissedBy": null,
+      "dismissedAt": null,
+      "dismissReason": null
+    }
+  ],
+  "currency": "EUR"
+}

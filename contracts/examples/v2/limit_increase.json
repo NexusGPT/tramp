@@ -1,0 +1,13 @@
+{
+  "id": "lmc_demo15bd53",
+  "organisationId": "org_demo01",
+  "spendLimitId": "lim_demo01",
+  "requestedBy": "per_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "reason": "Example",
+  "periodEnd": "2026-11-17",
+  "state": "waiting"
+}

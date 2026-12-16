@@ -1,0 +1,14 @@
+{
+  "id": "sce_demobc4d3a",
+  "organisationId": "org_demo01",
+  "scheduleId": "scd_demo01",
+  "month": "2026-11",
+  "kind": "regular",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "state": "planned",
+  "entryRef": "ext-demo-01",
+  "error": "Example"
+}

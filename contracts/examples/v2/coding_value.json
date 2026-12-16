@@ -1,0 +1,20 @@
+{
+  "id": "cv_demo42d12d",
+  "organisationId": "org_demo01",
+  "codingId": "cod_demo01",
+  "fieldId": "af_demo01",
+  "optionId": "afo_demo01",
+  "text": "Example",
+  "flag": "Example",
+  "date": "2026-11-17",
+  "source": "person",
+  "confidence": 1,
+  "reason": "Example",
+  "readFrom": "Example",
+  "ruleId": "cr_demo01",
+  "setBy": "per_demo01",
+  "setAt": "2026-11-17T09:12:00+01:00",
+  "aiOptionId": "afo_demo01",
+  "proposalId": "prop_demo01",
+  "outsideFilter": false
+}

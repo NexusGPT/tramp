@@ -1,0 +1,11 @@
+{
+  "id": "rbs_demo329aec",
+  "organisationId": "org_demo01",
+  "template": {},
+  "frequency": "weekly",
+  "ends": "after_count",
+  "approveEach": false,
+  "nextPaymentDate": "2026-11-17",
+  "createdBy": "per_demo01",
+  "active": true
+}

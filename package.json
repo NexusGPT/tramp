@@ -1,0 +1,19 @@
+{
+  "name": "tramp",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "contracts",
+    "server",
+    "web",
+    "desktop/windows",
+    "extension"
+  ],
+  "scripts": {
+    "journeys": "bash journeys/run.sh",
+    "test": "npm --workspace server run test",
+    "typecheck": "npm --workspace contracts run typecheck && npm --workspace server run typecheck && npm --workspace web run typecheck",
+    "openapi": "npm --workspace contracts run openapi",
+    "web": "npm --workspace web run dev"
+  }
+}

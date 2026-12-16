@@ -1,0 +1,88 @@
+/* tramp web kit · EmptyState, ErrorState, Skeleton (hand.css .empt, .errc · rough.css .empty) */
+.tk-empty {
+  flex: 1;
+  padding: var(--sp-10);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--sp-2);
+}
+
+.tk-empty[data-size="inline"] {
+  padding: var(--sp-6);
+}
+
+.tk-empty-title {
+  font-size: var(--text-l);
+  line-height: var(--line-l);
+  font-weight: var(--weight-medium);
+}
+
+.tk-empty-text {
+  color: var(--mu);
+  max-width: var(--w-text);
+}
+
+.tk-empty-action {
+  margin-top: var(--sp-4);
+  display: flex;
+  gap: var(--sp-3);
+}
+
+.tk-error {
+  display: grid;
+  grid-template-columns: var(--h-m) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: center;
+  padding: var(--sp-4) var(--sp-6);
+  border-radius: var(--r-xl);
+  background: var(--latebg);
+  color: var(--late);
+  flex: none;
+}
+
+.tk-error[data-retry] {
+  grid-template-columns: var(--h-m) minmax(0, 1fr) auto;
+}
+
+.tk-error-mark {
+  width: var(--h-m);
+  height: var(--h-m);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--late);
+  color: var(--card);
+}
+
+.tk-error-body {
+  min-width: 0;
+}
+
+.tk-error-title {
+  font-weight: var(--weight-semibold);
+}
+
+.tk-error .tk-btn[data-variant="ghost"] {
+  background: var(--card);
+}
+
+.tk-skel {
+  display: block;
+  height: var(--sp-3);
+  border-radius: var(--r-pill);
+  background: var(--chip);
+  animation: tk-shimmer 1.4s var(--ease-settle) infinite;
+}
+
+.tk-skel[data-kind="block"] {
+  height: var(--sp-5);
+  border-radius: var(--r-s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tk-skel {
+    animation: none;
+  }
+}

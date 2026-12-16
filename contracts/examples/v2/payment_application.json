@@ -1,0 +1,18 @@
+{
+  "id": "cpa_demo19dbe5",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "fromType": "payment",
+  "fromId": "ref_demo01",
+  "invoiceId": "inv_demo01",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "state": "suggested",
+  "rule": "structured reference and amount",
+  "proposedBy": "rule",
+  "confirmedBy": "per_demo01",
+  "removedBy": "per_demo01",
+  "removedAt": "2026-11-17T09:12:00+01:00"
+}

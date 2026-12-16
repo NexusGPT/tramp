@@ -1,0 +1,27 @@
+/* tramp web kit · Icon: lucide at stroke 1.8 (look-base.css .i) */
+.tk-icon {
+  width: var(--sp-5);
+  height: var(--sp-5);
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tk-icon[data-size="s"] {
+  width: var(--sp-4);
+  height: var(--sp-4);
+}
+
+.tk-icon[data-size="xs"] {
+  width: var(--sp-3);
+  height: var(--sp-3);
+}
+
+.tk-mark {
+  display: block;
+  flex: none;
+  fill: currentColor;
+}

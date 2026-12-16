@@ -1,0 +1,13 @@
+{
+  "id": "hrun_demob99cf3",
+  "organisationId": "org_demo01",
+  "helperId": "hlp_demo01",
+  "subjectType": "Example",
+  "subjectId": "ref_demo01",
+  "test": false,
+  "state": "running",
+  "report": "Example",
+  "fieldValues": {},
+  "sentTo": [],
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dcl_demoa635d9",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "expenseId": "exp_demo01",
+  "what": "Example",
+  "purpose": "Example",
+  "whyMissing": "Example",
+  "signedName": "Example",
+  "signedAt": "2026-11-17T09:12:00+01:00",
+  "documentId": "doc_demo01"
+}

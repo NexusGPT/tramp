@@ -1,0 +1,10 @@
+{
+  "id": "txs_demo301c3b",
+  "organisationId": "org_demo01",
+  "country": "Example",
+  "rulesOn": [
+    "example"
+  ],
+  "changedBy": "per_demo01",
+  "appliedTo": "future"
+}

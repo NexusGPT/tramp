@@ -1,0 +1,22 @@
+{
+  "organisationId": "org_demo01",
+  "defaultThresholds": [
+    50,
+    75,
+    100
+  ],
+  "spikeBaselineDays": 28,
+  "spikeMinDays": 7,
+  "spikeMultiple": 3.0,
+  "spikeDepartmentMultiple": 2.0,
+  "spikeMinCost": {
+    "cents": 1000,
+    "currency": "EUR"
+  },
+  "spikeInactiveDays": 15,
+  "briefingDay": "monday",
+  "summarySize": 10,
+  "version": 1,
+  "updatedBy": "per_demo01",
+  "updatedAt": "2026-11-17T09:12:00+01:00"
+}

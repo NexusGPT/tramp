@@ -1,0 +1,14 @@
+{
+  "id": "clp_demoa46eef",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "month": "2026-11",
+  "state": "open",
+  "source": "person",
+  "closedBy": "per_demo01",
+  "closedAt": "2026-11-17T09:12:00+01:00",
+  "closeReason": "Example",
+  "reopenedBy": "per_demo01",
+  "reopenedAt": "2026-11-17T09:12:00+01:00",
+  "reopenReason": "Example"
+}

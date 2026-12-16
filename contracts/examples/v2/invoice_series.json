@@ -1,0 +1,9 @@
+{
+  "id": "ivs_demo32638b",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "invoice",
+  "prefix": "Example",
+  "nextNumber": 1,
+  "startingNumber": 1
+}

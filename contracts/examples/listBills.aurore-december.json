@@ -1,0 +1,125 @@
+{
+  "month": "2026-12",
+  "dueThisMonth": {
+    "count": 4,
+    "total": {
+      "cents": 560690,
+      "currency": "EUR"
+    }
+  },
+  "needsYouCount": 3,
+  "byStage": {
+    "to_check": {
+      "cents": 0,
+      "currency": "EUR"
+    },
+    "to_approve": {
+      "cents": 163346,
+      "currency": "EUR"
+    },
+    "to_pay": {
+      "cents": 358544,
+      "currency": "EUR"
+    },
+    "paid": {
+      "cents": 38800,
+      "currency": "EUR"
+    }
+  },
+  "items": [
+    {
+      "billId": "bill_dt2026118",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_delvaux01",
+        "name": "Delvaux Transport & Logistique BVBA"
+      },
+      "amount": {
+        "cents": 163346,
+        "currency": "EUR"
+      },
+      "dueOn": "2026-12-12",
+      "stage": "to_approve",
+      "step": 1,
+      "stepsTotal": 2,
+      "warnings": [
+        "new_bank_account"
+      ],
+      "paidOn": null,
+      "needsYou": true,
+      "currency": "EUR"
+    },
+    {
+      "billId": "bill_eb5521000",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_elecbenel",
+        "name": "Elec Benelux Energie NV"
+      },
+      "amount": {
+        "cents": 109218,
+        "currency": "EUR"
+      },
+      "dueOn": "2026-12-15",
+      "stage": "to_pay",
+      "step": null,
+      "stepsTotal": 2,
+      "warnings": [],
+      "paidOn": null,
+      "needsYou": true,
+      "currency": "EUR"
+    },
+    {
+      "billId": "bill_bl8802000",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_brasslum1",
+        "name": "Brasserie Lumen & Fils Distribution SRL"
+      },
+      "amount": {
+        "cents": 249326,
+        "currency": "EUR"
+      },
+      "dueOn": "2026-12-20",
+      "stage": "to_pay",
+      "step": null,
+      "stepsTotal": 2,
+      "warnings": [],
+      "paidOn": null,
+      "needsYou": true,
+      "currency": "EUR"
+    },
+    {
+      "billId": "bill_po1180000",
+      "entity": {
+        "id": "ent_aurore01",
+        "name": "Centre Aurore"
+      },
+      "supplier": {
+        "id": "sup_papouest1",
+        "name": "Papeterie Ouest"
+      },
+      "amount": {
+        "cents": 38800,
+        "currency": "EUR"
+      },
+      "dueOn": "2026-11-28",
+      "stage": "paid",
+      "step": null,
+      "stepsTotal": 1,
+      "warnings": [],
+      "paidOn": "2026-11-25",
+      "needsYou": false,
+      "currency": "EUR"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cod_demoab43a7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "subjectType": "movement",
+  "subjectId": "ref_demo01",
+  "state": "to_review",
+  "source": "Example",
+  "confidence": 1,
+  "accountingDate": "2026-11-17",
+  "readyByKind": "rule",
+  "readyBy": "cr_demo01",
+  "readyAt": "2026-11-17T09:12:00+01:00",
+  "syncedAt": "2026-11-17T09:12:00+01:00",
+  "syncedHow": "port",
+  "syncRef": "ext-demo-01",
+  "vatPaid": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "vatRecoverable": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "recoverableShare": 1,
+  "taxCategory": "Example",
+  "version": 1
+}

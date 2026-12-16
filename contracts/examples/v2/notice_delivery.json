@@ -1,0 +1,13 @@
+{
+  "id": "ndl_demobdb9e4",
+  "organisationId": "org_demo01",
+  "noticeId": "ntc_demo01",
+  "channel": "push",
+  "target": "Example",
+  "state": "queued",
+  "attempts": 1,
+  "providerMessageId": "ext-demo-01",
+  "errorCode": "Example",
+  "sentAt": "2026-11-17T09:12:00+01:00",
+  "lastAttemptAt": null
+}

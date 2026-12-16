@@ -1,0 +1,14 @@
+{
+  "id": "ask_demode4af0",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "assistant": "reports",
+  "title": "Example",
+  "channel": "web",
+  "spaceId": "ksp_demo01",
+  "reportId": "rpt_demo01",
+  "subjectType": "Example",
+  "subjectId": "ref_demo01",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "lastTurnAt": "2026-11-17T09:12:00+01:00"
+}

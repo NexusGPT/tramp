@@ -1,0 +1,23 @@
+{
+  "id": "cal_demo5ab25c",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "cashAccountId": "cac_demo01",
+  "kind": "under",
+  "level": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "seen": {
+    "cents": 120000,
+    "currency": "EUR",
+    "sign": "negative"
+  },
+  "weekStartsOn": "2026-11-17",
+  "state": "open",
+  "openedAt": "2026-11-17T09:12:00+01:00",
+  "clearedAt": "2026-11-17T09:12:00+01:00",
+  "noticeIds": [
+    "ntc_demo01"
+  ]
+}

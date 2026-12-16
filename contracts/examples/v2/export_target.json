@@ -1,0 +1,20 @@
+{
+  "id": "xtg_demo3b2bda",
+  "organisationId": "org_demo01",
+  "kind": "sftp",
+  "name": "Example",
+  "host": "Example",
+  "port": 1,
+  "userName": "Example",
+  "folder": "Example",
+  "endpoint": "Example",
+  "region": "Example",
+  "bucket": "Example",
+  "prefix": "Example",
+  "secret": "ciphertext-demo",
+  "hostKeySha256": "Example",
+  "state": "ok",
+  "lastTestedAt": "2026-11-17T09:12:00+01:00",
+  "lastTestResult": "ok",
+  "secretLast4": "AB12"
+}

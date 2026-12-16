@@ -1,0 +1,19 @@
+/* tramp web kit · Avatar (look-base.css .ini · hand.css .ini.n: initials in one grey) */
+.tk-avatar {
+  width: var(--h-m);
+  height: var(--h-m);
+  flex: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-semibold);
+  background: var(--chip);
+  color: var(--mu);
+}
+
+.tk-avatar[data-size="l"] {
+  width: var(--h-tap);
+  height: var(--h-tap);
+}

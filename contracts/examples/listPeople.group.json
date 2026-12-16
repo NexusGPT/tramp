@@ -1,0 +1,84 @@
+{
+  "people": [
+    {
+      "id": "per_camille1",
+      "name": "Camille Lefèvre",
+      "initials": "CL",
+      "email": "camille@centres-example.test",
+      "status": "active",
+      "access": {
+        "role": "member",
+        "scope": {
+          "kind": "entities",
+          "entityIds": [
+            "ent_aurore01"
+          ]
+        }
+      },
+      "jobTitle": "Centre manager"
+    },
+    {
+      "id": "per_marc0001",
+      "name": "Marc Dumont-Vanderstraeten",
+      "initials": "MD",
+      "email": "marc@centres-example.test",
+      "status": "active",
+      "access": {
+        "role": "finance_lead",
+        "scope": {
+          "kind": "organisation"
+        }
+      },
+      "jobTitle": "Parent finance"
+    },
+    {
+      "id": "per_sofia001",
+      "name": "Sofia Peeters",
+      "initials": "SP",
+      "email": "sofia@centres-example.test",
+      "status": "active",
+      "access": {
+        "role": "member",
+        "scope": {
+          "kind": "entities",
+          "entityIds": [
+            "ent_lumen001"
+          ]
+        }
+      },
+      "jobTitle": "Centre manager"
+    },
+    {
+      "id": "per_yann0001",
+      "name": "Yann Claes",
+      "initials": "YC",
+      "email": "yann@centres-example.test",
+      "status": "active",
+      "access": {
+        "role": "member",
+        "scope": {
+          "kind": "entities",
+          "entityIds": [
+            "ent_cobalt01"
+          ]
+        }
+      },
+      "jobTitle": "Centre manager"
+    },
+    {
+      "id": "per_account1",
+      "name": "Accountant",
+      "initials": "AC",
+      "email": "accountant@fiduciaire-example.test",
+      "status": "active",
+      "access": {
+        "role": "accountant",
+        "scope": {
+          "kind": "organisation"
+        }
+      },
+      "jobTitle": "Reads only · month export"
+    }
+  ],
+  "loneMode": false
+}

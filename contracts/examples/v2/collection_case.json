@@ -1,0 +1,14 @@
+{
+  "id": "col_demod535a5",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "customerId": "cus_demo01",
+  "state": "open",
+  "promiseDate": "2026-11-17",
+  "promiseQuote": "Example",
+  "promiseProposalId": "prop_demo01",
+  "disputeNote": "Example",
+  "pausedBy": "person",
+  "nextReminderOn": "2026-11-17",
+  "escalatedTo": "per_demo01"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cin_demob8d4e3",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "cashAccountId": "cac_demo01",
+  "direction": "in",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "onDate": "2026-11-17",
+  "repeat": "none",
+  "repeatUntil": "2026-11-17",
+  "label": "Example",
+  "cashCategoryId": "ccat_demo01",
+  "supplierId": "sup_demo01",
+  "source": "person",
+  "createdBy": "per_demo01",
+  "removedAt": "2026-11-17T09:12:00+01:00",
+  "removedBy": "per_demo01"
+}

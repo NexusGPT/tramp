@@ -1,0 +1,10 @@
+{
+  "id": "mr_demo916dcb",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "personId": "per_demo01",
+  "scope": "supplier",
+  "counterpartyKey": "Example",
+  "bankCardId": "bc_demo01",
+  "text": "Example"
+}

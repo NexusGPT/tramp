@@ -1,0 +1,333 @@
+/* tramp web kit · DataTable (look-ramp.css round 4: .t4, .views, .r4, .gh4, .ft4, .ck · hand.css .t4.fill, .r4.hv) */
+.tk-table {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--card);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sh2);
+}
+
+.tk-table[data-fill] {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ---------- the saved views: underlined, the count of the open one in the dark bubble ---------- */
+.tk-table .tk-tab {
+  height: var(--h-views);
+}
+
+.tk-table .tk-tab[aria-selected="true"] .tk-tab-count {
+  background: var(--sel);
+  color: var(--seltx);
+}
+
+/* "Save as new view" follows the views; a note of the view sits at the far right */
+.tk-table .tk-tabs-end {
+  flex: 1;
+  margin-left: 0;
+}
+
+.tk-views-end {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+}
+
+.tk-views-note {
+  margin-left: auto;
+}
+
+.tk-views-save {
+  position: relative;
+  height: var(--h-views);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--text-m);
+  line-height: var(--line-m);
+  color: var(--mu);
+}
+
+.tk-views-save:hover {
+  color: var(--tx);
+}
+
+/* ---------- the grid of rows ---------- */
+.tk-grid {
+  min-width: 0;
+}
+
+.tk-table[data-fill] .tk-grid {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.tk-row {
+  display: grid;
+  grid-template-columns: var(--tk-cols);
+  align-items: center;
+  min-height: var(--h-row);
+  border-top: var(--stroke-hair) solid var(--line);
+  transition: background var(--dur-fast) var(--ease-settle);
+}
+
+.tk-cell {
+  padding: 0 var(--sp-4);
+  min-width: 0;
+}
+
+.tk-cell[data-align="end"] {
+  text-align: right;
+}
+
+.tk-cell-check,
+.tk-cell-menu {
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.tk-row[data-opens] {
+  cursor: pointer;
+}
+
+.tk-row:not(.tk-row-head):not(.tk-row-group):hover {
+  background: var(--hover);
+}
+
+.tk-row[data-active] {
+  background: var(--hover);
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+}
+
+.tk-row:focus-visible {
+  outline-offset: calc(var(--stroke-focus) * -1);
+}
+
+/* ---------- the head: 40 px, grey, a line between the names ---------- */
+.tk-row-head {
+  min-height: var(--h-l);
+  border-top: 0;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--card);
+}
+
+.tk-row-head .tk-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1-5);
+  height: var(--h-l);
+  border-left: var(--stroke-hair) solid var(--line);
+}
+
+.tk-row-head .tk-cell:first-child,
+.tk-row-head .tk-cell:last-child {
+  border-left: 0;
+}
+
+.tk-row-head .tk-cell-check {
+  justify-content: center;
+  padding: 0;
+}
+
+.tk-row-head .tk-cell[data-align="end"] {
+  justify-content: flex-end;
+}
+
+.tk-row-head .tk-icon {
+  width: var(--sp-3-5);
+  height: var(--sp-3-5);
+  color: var(--fa);
+}
+
+.tk-row-head .tk-cell[data-on] {
+  color: var(--tx);
+  font-weight: var(--weight-medium);
+}
+
+.tk-sort {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1-5);
+  height: 100%;
+}
+
+.tk-sort::after {
+  content: "";
+  position: absolute;
+  inset: calc((var(--h-l) - var(--h-tap)) / 2) 0;
+}
+
+.tk-sort:hover {
+  color: var(--tx);
+}
+
+/* ---------- a group heading ---------- */
+.tk-row-group {
+  min-height: var(--h-l);
+  background: var(--card2);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}
+
+.tk-cell-group {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: 0 var(--sp-6) 0 var(--sp-4);
+}
+
+.tk-group-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1-5);
+  min-height: var(--h-l);
+}
+
+.tk-group-toggle::after {
+  content: "";
+  position: absolute;
+  inset: calc((var(--h-l) - var(--h-tap)) / 2) 0;
+}
+
+.tk-group-toggle .tk-icon {
+  color: var(--fa);
+}
+
+.tk-group-toggle b {
+  color: var(--tx);
+  font-weight: var(--weight-medium);
+  margin-right: var(--sp-2);
+}
+
+.tk-group-total {
+  font-weight: var(--weight-medium);
+  color: var(--mu);
+}
+
+/* ---------- the tick box ---------- */
+.tk-check {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--sp-4);
+  height: var(--sp-4);
+  cursor: pointer;
+}
+
+/* the real box is invisible and 44 px wide, so a click anywhere near the drawn box reaches it */
+.tk-check-input {
+  position: absolute;
+  inset: calc((var(--sp-4) - var(--h-tap)) / 2);
+  width: auto;
+  height: auto;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.tk-check-box {
+  width: var(--sp-4);
+  height: var(--sp-4);
+  border-radius: var(--r-xs);
+  box-shadow: inset 0 0 0 var(--stroke-ring) var(--line2);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.tk-check-input:checked + .tk-check-box,
+.tk-check-input:indeterminate + .tk-check-box {
+  background: var(--tx);
+  color: var(--card);
+  box-shadow: none;
+}
+
+.tk-check-input:focus-visible + .tk-check-box {
+  outline: var(--stroke-focus) solid var(--cy2);
+  outline-offset: var(--stroke-focus);
+}
+
+/* ---------- the body in its states ---------- */
+/* a bar of a right-aligned column sits at the right, as its figure will */
+.tk-cell[data-align="end"] .tk-skel {
+  margin-left: auto;
+}
+
+.tk-body-state {
+  padding: var(--sp-4);
+  border-top: var(--stroke-hair) solid var(--line);
+}
+
+.tk-body[data-busy] {
+  opacity: .55;
+  transition: opacity var(--dur-m) var(--ease-settle);
+}
+
+/* ---------- the foot: the count and the total stay when the rows scroll ---------- */
+.tk-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--h-foot);
+  padding: 0 var(--sp-4) 0 var(--sp-6);
+  border-top: var(--stroke-hair) solid var(--line);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+  flex: none;
+  position: relative;
+  background: var(--card);
+}
+
+.tk-table[data-fill] .tk-foot {
+  box-shadow: var(--sh-pin);
+}
+
+.tk-foot b {
+  color: var(--tx);
+  font-weight: var(--weight-medium);
+}
+
+/* ---------- the name cell: initials, a name that wraps, one grey line ---------- */
+.tk-namecell {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.tk-namecell-text {
+  min-width: 0;
+}
+
+.tk-namecell-name {
+  display: block;
+  font-weight: var(--weight-medium);
+}
+
+.tk-row[data-active] .tk-namecell-name {
+  font-weight: var(--weight-semibold);
+}
+
+.tk-namecell-sub {
+  display: block;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  color: var(--mu);
+}

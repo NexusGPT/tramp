@@ -1,0 +1,23 @@
+{
+  "id": "cus_demob39f00",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "displayName": "Example",
+  "vatNumber": "Example",
+  "companyNumber": "Example",
+  "vatTreatment": "standard",
+  "exemptionReason": "Example",
+  "billingAddress": {},
+  "shippingAddress": {},
+  "language": "fr",
+  "termsDays": 1,
+  "defaultCc": [
+    "example"
+  ],
+  "knownPayerIbans": [
+    "BE00 1234 5678 9012"
+  ],
+  "accountingRef": "Example",
+  "state": "active"
+}

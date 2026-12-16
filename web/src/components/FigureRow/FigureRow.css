@@ -1,0 +1,57 @@
+/* tramp web kit · FigureRow (look-ramp.css .strip, .fig, .pl · look-base.css .lab) */
+.tk-figrow {
+  display: grid;
+  grid-template-columns: var(--tk-fig-cols);
+  flex: none;
+  background: var(--card);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sh2);
+}
+
+.tk-fig {
+  padding: var(--sp-5) var(--sp-8);
+  min-width: 0;
+}
+
+.tk-fig + .tk-fig {
+  border-left: var(--stroke-hair) solid var(--line);
+}
+
+.tk-fig-label {
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--mu);
+}
+
+.tk-fig-value {
+  margin: var(--sp-2) 0 var(--sp-1);
+}
+
+.tk-fig-value > .tk-money[data-size="l"] {
+  display: block;
+}
+
+.tk-fig-note {
+  color: var(--mu);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tk-fig-bar {
+  height: var(--sp-1);
+  border-radius: var(--r-pill);
+  background: var(--chip);
+  overflow: hidden;
+  margin-top: var(--sp-3);
+}
+
+.tk-fig-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, var(--cy2), var(--cy));
+}

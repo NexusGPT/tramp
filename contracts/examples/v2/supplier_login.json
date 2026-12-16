@@ -1,0 +1,9 @@
+{
+  "id": "slg_demo891445",
+  "organisationId": "org_demo01",
+  "supplierId": "sup_demo01",
+  "portalUrl": "https://example.test/item",
+  "username": "Example",
+  "secretRef": "Example",
+  "lastUsedAt": "2026-11-17T09:12:00+01:00"
+}

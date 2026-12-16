@@ -1,0 +1,11 @@
+{
+  "entityId": "ent_aurore01",
+  "approvalThreshold": {
+    "cents": 50000,
+    "currency": "EUR"
+  },
+  "remindEveryDays": 5,
+  "handOverAfterDays": 14,
+  "loneMode": false,
+  "sheetLanguage": "fr"
+}

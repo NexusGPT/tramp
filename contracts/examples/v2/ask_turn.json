@@ -1,0 +1,26 @@
+{
+  "id": "akt_demo8baa5a",
+  "organisationId": "org_demo01",
+  "askThreadId": "ask_demo01",
+  "position": 1,
+  "question": "Example",
+  "answer": "Example",
+  "links": [
+    "mv_demo01"
+  ],
+  "attachments": [
+    "doc_demo01"
+  ],
+  "definition": {},
+  "resultRef": {},
+  "citedCells": [
+    {
+      "sheet": "Burn",
+      "cell": "C14"
+    }
+  ],
+  "cards": {},
+  "proposalId": "prop_demo01",
+  "refusal": "Example",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

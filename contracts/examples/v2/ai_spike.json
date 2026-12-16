@@ -1,0 +1,25 @@
+{
+  "id": "aisp_demof83f94",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "spikeDate": "2026-11-17",
+  "dayCost": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "baseline": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "peerBaseline": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "timesUsual": 0.5,
+  "driverType": "Example",
+  "driverRef": "Example",
+  "answer": "Example",
+  "note": "Example",
+  "answeredAt": "2026-11-17T09:12:00+01:00",
+  "state": "Example"
+}

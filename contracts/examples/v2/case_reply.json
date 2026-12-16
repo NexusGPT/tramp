@@ -1,0 +1,11 @@
+{
+  "id": "crp_demofe5f42",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "caseId": "ref_demo01",
+  "mailMessageId": "ref_demo01",
+  "from": "person@example.test",
+  "receivedAt": "2026-11-17T09:12:00+01:00",
+  "text": "Example",
+  "inReplyTo": "ext-demo-01"
+}

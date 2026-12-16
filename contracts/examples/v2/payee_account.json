@@ -1,0 +1,12 @@
+{
+  "id": "pya_demo96c611",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "personId": "per_demo01",
+  "holderName": "Example",
+  "iban": "BE00 1234 5678 9012",
+  "country": "Example",
+  "currency": "EUR",
+  "check": "typed",
+  "changedAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "tdv_demod870d5",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "deviceHash": "hash-demo",
+  "name": "Chrome on Mac",
+  "trustedUntil": "2026-12-17T09:12:00+01:00",
+  "revokedAt": "2026-11-17T09:12:00+01:00",
+  "createdAt": "2026-11-17T09:12:00+01:00"
+}

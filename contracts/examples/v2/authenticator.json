@@ -1,0 +1,10 @@
+{
+  "id": "tot_demofc5177",
+  "organisationId": "org_demo01",
+  "personId": "per_demo01",
+  "name": "iPhone 1Password",
+  "secretCiphertext": "ciphertext-demo",
+  "secretLast4": "AB12",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "lastUsedAt": "2026-11-17T09:12:00+01:00"
+}

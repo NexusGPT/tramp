@@ -1,0 +1,14 @@
+{
+  "id": "xrn_demo41325d",
+  "organisationId": "org_demo01",
+  "scheduledExportId": "sxp_demo01",
+  "trigger": "schedule",
+  "dueAt": "2026-11-17T09:12:00+01:00",
+  "state": "processing",
+  "startedAt": "2026-11-17T09:12:00+01:00",
+  "completedAt": "2026-11-17T09:12:00+01:00",
+  "rowCount": 1,
+  "fileName": "Example",
+  "fileKey": "Example",
+  "failureReason": "Example"
+}

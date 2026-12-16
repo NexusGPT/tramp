@@ -1,0 +1,14 @@
+{
+  "id": "bud_demo81e4a5",
+  "organisationId": "org_demo01",
+  "name": "Example",
+  "currency": "EUR",
+  "firstMonth": "2026-11",
+  "lastMonth": "2026-11",
+  "interval": "monthly",
+  "levels": {},
+  "state": "draft",
+  "sourceFileKey": "Example",
+  "createdBy": "per_demo01",
+  "activatedBy": "per_demo01"
+}

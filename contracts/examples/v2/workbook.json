@@ -1,0 +1,16 @@
+{
+  "id": "wb_demod08403",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "name": "Example",
+  "ownerId": "per_demo01",
+  "keep": "kept",
+  "sessionId": "ext-demo-01",
+  "currentVersionId": "wbv_demo01",
+  "template": "blank",
+  "lockPersonId": "per_demo01",
+  "lockUntil": "2026-11-17T10:15:00+01:00",
+  "createdAt": "2026-11-17T09:12:00+01:00",
+  "updatedAt": "2026-11-17T09:12:00+01:00",
+  "deletedAt": "2026-11-17T09:12:00+01:00"
+}

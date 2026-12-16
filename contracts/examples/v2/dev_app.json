@@ -1,0 +1,25 @@
+{
+  "id": "dap_demo043bfc",
+  "organisationId": "org_demo01",
+  "builtin": "Example",
+  "name": "Example",
+  "createdBy": "per_demo01",
+  "reach": "Example",
+  "grantTypes": [
+    "example"
+  ],
+  "scopes": [
+    "example"
+  ],
+  "redirectUris": [
+    "example"
+  ],
+  "clientId": "ext-demo-01",
+  "secretSha256": "Example",
+  "secretHint": "Exam",
+  "state": "Example",
+  "approvedBy": "per_demo01",
+  "approvedAt": "2026-11-17T09:12:00+01:00",
+  "termsAcceptedAt": "2026-11-17T09:12:00+01:00",
+  "productionApplication": {}
+}

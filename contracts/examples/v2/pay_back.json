@@ -1,0 +1,33 @@
+{
+  "id": "pb_demoed4335",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "purchase",
+  "state": "draft",
+  "payeePersonId": "per_demo01",
+  "submittedBy": "per_demo01",
+  "merchant": "Example",
+  "amount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "payoutAmount": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "rateId": "fxr_demo01",
+  "purchaseDate": "2026-11-17",
+  "note": "Example",
+  "budgetLineId": "bdl_demo01",
+  "spendLimitId": "lim_demo01",
+  "groupId": "pbg_demo01",
+  "source": "form",
+  "personalBankRef": "Example",
+  "paymentOrderId": "po_demo01",
+  "submittedAt": "2026-11-17T09:12:00+01:00",
+  "approvedAt": "2026-11-17T09:12:00+01:00",
+  "paidAt": "2026-11-17T09:12:00+01:00",
+  "accountingDate": "2026-11-17",
+  "syncState": "not_ready",
+  "batchId": null
+}

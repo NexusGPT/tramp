@@ -1,0 +1,10 @@
+{
+  "id": "hba_demo4c1f2a",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "handbookId": "hb_demo01",
+  "personId": "per_demo01",
+  "signedAt": "2026-11-17T09:12:00+01:00",
+  "remindersSent": 1,
+  "lastRemindedAt": "2026-11-17T09:12:00+01:00"
+}

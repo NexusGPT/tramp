@@ -1,0 +1,31 @@
+{
+  "id": "aiu_democ3eb18",
+  "organisationId": "org_demo01",
+  "connectionId": "con_demo01",
+  "usageDate": "2026-11-17",
+  "aiKeyId": "aik_demo01",
+  "providerUserEmail": "Example",
+  "personId": "per_demo01",
+  "entityId": "ent_demo01",
+  "departmentId": "dep_demo01",
+  "model": "Example",
+  "product": "Example",
+  "configuration": "Example",
+  "inputTokens": 1,
+  "cachedInputTokens": 1,
+  "outputTokens": 1,
+  "webSearchRequests": 1,
+  "cost": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "costSource": "Example",
+  "costReporting": {
+    "cents": 173140,
+    "currency": "EUR"
+  },
+  "fxRateId": "fxr_demo01",
+  "source": "Example",
+  "importRunId": "aiir_demo01",
+  "devTokenId": "dtk_demo01"
+}

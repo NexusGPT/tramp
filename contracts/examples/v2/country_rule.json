@@ -1,0 +1,9 @@
+{
+  "id": "cty_demo6ab693",
+  "organisationId": "org_demo01",
+  "country": "Example",
+  "kilometreTableId": "ref_demo01",
+  "allowanceTableId": "ref_demo01",
+  "vatInvoiceRules": {},
+  "recoverableShare": {}
+}

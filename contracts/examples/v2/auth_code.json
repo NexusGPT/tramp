@@ -1,0 +1,15 @@
+{
+  "organisationId": "org_demo01",
+  "codeSha256": "Example",
+  "appId": "dap_demo01",
+  "personId": "per_demo01",
+  "redirectUri": "https://example.test/callback",
+  "scopes": [
+    "bills.read"
+  ],
+  "access": "read_only",
+  "state": "state-demo",
+  "pkceChallenge": "Example",
+  "expiresAt": "2026-11-17T09:17:00+01:00",
+  "usedAt": "2026-11-17T09:12:00+01:00"
+}

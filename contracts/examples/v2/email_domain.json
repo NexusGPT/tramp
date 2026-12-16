@@ -1,0 +1,9 @@
+{
+  "id": "dom_demod21e3d",
+  "organisationId": "org_demo01",
+  "domain": "Example",
+  "providerId": "idp_demo01",
+  "dnsToken": "Example",
+  "verifiedAt": "2026-11-17T09:12:00+01:00",
+  "lastCheckedAt": "2026-11-17T09:12:00+01:00"
+}

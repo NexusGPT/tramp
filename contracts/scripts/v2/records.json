@@ -1,0 +1,7641 @@
+[
+ {
+  "record": "accounting_field",
+  "holds": "entity, kind (ledger account, VAT code, cost centre, and others), origin, external ref, name, type, state, AI eligible, position, guidance, default option, splittable (accounting-coding.md:284)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `accounting_field`",
+  "cites": [
+   [
+    "accounting-coding",
+    "284"
+   ]
+  ],
+  "agent": "AI calls read it (accounting-coding.md:286)",
+  "table": "`accounting_field`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": "af_",
+  "fields": [
+   {
+    "name": "entity_id",
+    "type": "null = every entity",
+    "req": "",
+    "example": "",
+    "raw": "entity_id (null = every entity)"
+   },
+   {
+    "name": "kind",
+    "type": "`ledger_account`, `vat_code`, `cost_centre`, `department`, `project`, `entity`, `supplier`, `customer`, `billable`, `custom`",
+    "req": "",
+    "example": "",
+    "raw": "kind (`ledger_account`, `vat_code`, `cost_centre`, `department`, `project`, `entity`, `supplier`, `customer`, `billable`, `custom`)"
+   },
+   {
+    "name": "origin",
+    "type": "`accounting_software`, `file`, `tramp_only`",
+    "req": "",
+    "example": "",
+    "raw": "origin (`accounting_software`, `file`, `tramp_only`)"
+   },
+   {
+    "name": "external_ref",
+    "type": "the software's id",
+    "req": "",
+    "example": "",
+    "raw": "external_ref (the software's id)"
+   },
+   {
+    "name": "name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "name"
+   },
+   {
+    "name": "display_name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "display_name"
+   },
+   {
+    "name": "helper_text",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "helper_text"
+   },
+   {
+    "name": "type",
+    "type": "`single_select`, `text`, `flag`, `date`",
+    "req": "",
+    "example": "",
+    "raw": "type (`single_select`, `text`, `flag`, `date`)"
+   },
+   {
+    "name": "state",
+    "type": "`active`, `disabled`, `stopped_syncing`, `deleted`",
+    "req": "",
+    "example": "",
+    "raw": "state (`active`, `disabled`, `stopped_syncing`, `deleted`)"
+   },
+   {
+    "name": "ai_eligible",
+    "type": "yes, no",
+    "req": "",
+    "example": "",
+    "raw": "ai_eligible (yes, no)"
+   },
+   {
+    "name": "position",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "position"
+   },
+   {
+    "name": "guidance",
+    "type": "policy text",
+    "req": "",
+    "example": "",
+    "raw": "guidance (policy text)"
+   },
+   {
+    "name": "default_option_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "default_option_id"
+   },
+   {
+    "name": "splittable",
+    "type": "yes, no",
+    "req": "",
+    "example": "",
+    "raw": "splittable (yes, no)"
+   },
+   {
+    "name": "appears",
+    "type": "per item type: shown, required_to_sync",
+    "req": "",
+    "example": "",
+    "raw": "appears (per item type: shown, required_to_sync)"
+   },
+   {
+    "name": "locked_until_field_id",
+    "type": ". Example: `af_ledger01`",
+    "req": "",
+    "example": "",
+    "raw": "locked_until_field_id. Example: `af_ledger01`"
+   },
+   {
+    "name": "kind",
+    "type": "`ledger_account`",
+    "req": "",
+    "example": "",
+    "raw": "kind `ledger_account`"
+   },
+   {
+    "name": "origin",
+    "type": "`accounting_software`. The ledger account field cannot be disabled or deleted",
+    "req": "",
+    "example": "",
+    "raw": "origin `accounting_software`. The ledger account field cannot be disabled or deleted"
+   }
+  ],
+  "how": "heading-bullet"
+ },
+ {
+  "record": "field_option",
+  "holds": "field, code, name, description, visible, external ref, entities where it may be used (accounting-coding.md:285)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `field_option`",
+  "cites": [
+   [
+    "accounting-coding",
+    "285"
+   ]
+  ],
+  "agent": "AI calls read it (accounting-coding.md:286)",
+  "table": "`field_option`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": null,
+  "fields": [
+   {
+    "name": "field_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "field_id"
+   },
+   {
+    "name": "code",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "code"
+   },
+   {
+    "name": "name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "name"
+   },
+   {
+    "name": "description",
+    "type": "policy text",
+    "req": "",
+    "example": "",
+    "raw": "description (policy text)"
+   },
+   {
+    "name": "visible",
+    "type": "yes, no",
+    "req": "",
+    "example": "",
+    "raw": "visible (yes, no)"
+   },
+   {
+    "name": "external_ref",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "external_ref"
+   },
+   {
+    "name": "entity_ids",
+    "type": "where it may be used . Example: `afo_6120`",
+    "req": "",
+    "example": "",
+    "raw": "entity_ids (where it may be used). Example: `afo_6120`"
+   },
+   {
+    "name": null,
+    "raw": "\"6120 Vehicle maintenance\""
+   }
+  ],
+  "how": "bullet"
+ },
+ {
+  "record": "coding",
+  "holds": "entity, subject, state, source, confidence, accounting date, ready by and at, synced at and how, sync ref, VAT paid and recoverable, tax category, version (accounting-coding.md:243)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `coding`",
+  "cites": [
+   [
+    "accounting-coding",
+    "243"
+   ]
+  ],
+  "agent": "the AI may set values and mark it ready (`ready_by_kind` `ai`, accounting-coding.md:256)",
+  "table": "`coding`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": "cod_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id `cod_`",
+    "req": "yes",
+    "example": "`cod_aurore0117`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`org_demo01`, `ent_aurore01`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "entity_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`org_demo01`, `ent_aurore01`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "subject_type",
+    "type": "`movement`, `movement_line`, `bill_line`, `pay_back_line`, `invoice_line`, `purchase_line`",
+    "req": "yes",
+    "example": "`movement`",
+    "group": "subject_type",
+    "ntype": 1
+   },
+   {
+    "name": "subject_id",
+    "type": "id of that store",
+    "req": "yes",
+    "example": "`mv_garage1017`",
+    "group": "subject_id",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`to_review`, `ready`, `synced` (spine 7)",
+    "req": "yes",
+    "example": "`to_review`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "summary: the weakest source among its values (`ai` < `rule` < `person`)",
+    "req": "yes",
+    "example": "`ai`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "confidence",
+    "type": "0 to 100, the lowest confidence of its AI values; null with no AI value",
+    "req": "no",
+    "example": "72",
+    "group": "confidence",
+    "ntype": 1
+   },
+   {
+    "name": "accounting_date",
+    "type": "date, Brussels",
+    "req": "yes, default the movement or bill date",
+    "example": "`2026-10-17`",
+    "group": "accounting_date",
+    "ntype": 1
+   },
+   {
+    "name": "ready_by_kind",
+    "type": "`person` + `per_` id, `rule` + `cr_` id, or `ai` + null",
+    "req": "when ready",
+    "example": "`rule`, `cr_prolinea01`",
+    "group": "ready_by_kind, ready_by",
+    "ntype": 2
+   },
+   {
+    "name": "ready_by",
+    "type": "`person` + `per_` id, `rule` + `cr_` id, or `ai` + null",
+    "req": "when ready",
+    "example": "`rule`, `cr_prolinea01`",
+    "group": "ready_by_kind, ready_by",
+    "ntype": 2
+   },
+   {
+    "name": "ready_at",
+    "type": "instants",
+    "req": "when reached",
+    "example": "`2026-11-17T09:12:00+01:00`",
+    "group": "ready_at, synced_at",
+    "ntype": 2
+   },
+   {
+    "name": "synced_at",
+    "type": "instants",
+    "req": "when reached",
+    "example": "`2026-11-17T09:12:00+01:00`",
+    "group": "ready_at, synced_at",
+    "ntype": 2
+   },
+   {
+    "name": "synced_how",
+    "type": "`port`, `file`, `marked`",
+    "req": "when synced",
+    "example": "`marked`",
+    "group": "synced_how",
+    "ntype": 1
+   },
+   {
+    "name": "sync_ref",
+    "type": "the booking id the port returns; null for `file` and `marked`",
+    "req": "no",
+    "example": "`odoo:move/48211`",
+    "group": "sync_ref",
+    "ntype": 1
+   },
+   {
+    "name": "vat_paid",
+    "type": "Money",
+    "req": "no",
+    "example": "3005 EUR, 3005 EUR",
+    "group": "vat_paid, vat_recoverable",
+    "ntype": 2
+   },
+   {
+    "name": "vat_recoverable",
+    "type": "Money",
+    "req": "no",
+    "example": "3005 EUR, 3005 EUR",
+    "group": "vat_paid, vat_recoverable",
+    "ntype": 2
+   },
+   {
+    "name": "recoverable_share",
+    "type": "basis points 0 to 10000",
+    "req": "no",
+    "example": "10000",
+    "group": "recoverable_share",
+    "ntype": 1
+   },
+   {
+    "name": "tax_category",
+    "type": "text from the VAT category list",
+    "req": "no",
+    "example": "`business_meals`",
+    "group": "tax_category",
+    "ntype": 1
+   },
+   {
+    "name": "version",
+    "type": "integer, raised on each write (for `conflict`)",
+    "req": "yes",
+    "example": "3",
+    "group": "version",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "coding_value",
+  "holds": "coding, field, option, text, flag, date, source, confidence, reason, read from, rule, set by and at, AI option, proposal (accounting-coding.md:265)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `coding_value`",
+  "cites": [
+   [
+    "accounting-coding",
+    "265"
+   ]
+  ],
+  "agent": "the accounting helper writes values with source `ai` (ai-agents.md:399)",
+  "table": "`coding_value`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": "cv_",
+  "fields": [
+   {
+    "name": "coding_id",
+    "type": "ids",
+    "req": "yes; unique together",
+    "example": "`cod_aurore0117`, `af_ledger01`",
+    "group": "coding_id, field_id",
+    "ntype": 2
+   },
+   {
+    "name": "field_id",
+    "type": "ids",
+    "req": "yes; unique together",
+    "example": "`cod_aurore0117`, `af_ledger01`",
+    "group": "coding_id, field_id",
+    "ntype": 2
+   },
+   {
+    "name": "option_id",
+    "type": "one of them, by the field type",
+    "req": "one",
+    "example": "`afo_6120`",
+    "group": "option_id, text, flag, date",
+    "ntype": 4
+   },
+   {
+    "name": "text",
+    "type": "one of them, by the field type",
+    "req": "one",
+    "example": "`afo_6120`",
+    "group": "option_id, text, flag, date",
+    "ntype": 4
+   },
+   {
+    "name": "flag",
+    "type": "one of them, by the field type",
+    "req": "one",
+    "example": "`afo_6120`",
+    "group": "option_id, text, flag, date",
+    "ntype": 4
+   },
+   {
+    "name": "date",
+    "type": "one of them, by the field type",
+    "req": "one",
+    "example": "`afo_6120`",
+    "group": "option_id, text, flag, date",
+    "ntype": 4
+   },
+   {
+    "name": "source",
+    "type": "`person`, `rule`, `ai`, `default`",
+    "req": "yes",
+    "example": "`ai`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "confidence",
+    "type": "0 to 100, AI only",
+    "req": "AI only",
+    "example": "88",
+    "group": "confidence",
+    "ntype": 1
+   },
+   {
+    "name": "reason",
+    "type": "text shown on hover",
+    "req": "AI and rule",
+    "example": "\"Garage invoices are maintenance (policy, Ledger account)\"",
+    "group": "reason",
+    "ntype": 1
+   },
+   {
+    "name": "read_from",
+    "type": "document id and the quoted text",
+    "req": "AI only",
+    "example": "`doc_inva01`, \"Entretien véhicule\"",
+    "group": "read_from",
+    "ntype": 1
+   },
+   {
+    "name": "rule_id",
+    "type": "`cr_` id",
+    "req": "rule only",
+    "example": "",
+    "group": "rule_id",
+    "ntype": 1
+   },
+   {
+    "name": "set_by",
+    "type": "person id (null for rule and AI), instant",
+    "req": "yes",
+    "example": "",
+    "group": "set_by, set_at",
+    "ntype": 2
+   },
+   {
+    "name": "set_at",
+    "type": "person id (null for rule and AI), instant",
+    "req": "yes",
+    "example": "",
+    "group": "set_by, set_at",
+    "ntype": 2
+   },
+   {
+    "name": "ai_option_id",
+    "type": "the AI's last proposal, kept after an override (for accuracy, ACC-21)",
+    "req": "no",
+    "example": "`afo_6150`",
+    "group": "ai_option_id",
+    "ntype": 1
+   },
+   {
+    "name": "proposal_id",
+    "type": "the `ai_proposal` (`prop_`) of ai-agents.md behind an AI value; it opens the proposal's source and model",
+    "req": "AI only",
+    "example": "`prop_brasserie01`",
+    "group": "proposal_id",
+    "ntype": 1
+   },
+   {
+    "name": "outside_filter",
+    "type": "yes or no (ACC-32)",
+    "req": "yes, default no",
+    "example": "no",
+    "group": "outside_filter",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "coding_feedback",
+  "holds": "coding value, the AI's option, the person's option, note, person, created at (accounting-coding.md:296)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `coding_feedback`",
+  "cites": [
+   [
+    "accounting-coding",
+    "296"
+   ]
+  ],
+  "agent": "read by the AI calls of the same organisation only (accounting-coding.md:296)",
+  "table": "`coding_feedback`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": "cfb_",
+  "fields": [
+   {
+    "name": "coding_value_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "coding_value_id"
+   },
+   {
+    "name": "from_option_id",
+    "type": "the AI's",
+    "req": "",
+    "example": "",
+    "raw": "from_option_id (the AI's)"
+   },
+   {
+    "name": "to_option_id",
+    "type": "the person's",
+    "req": "",
+    "example": "",
+    "raw": "to_option_id (the person's)"
+   },
+   {
+    "name": "note",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "note"
+   },
+   {
+    "name": "person_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "person_id"
+   },
+   {
+    "name": "created_at",
+    "type": ". Read by the AI calls of the same organisation only",
+    "req": "",
+    "example": "",
+    "raw": "created_at. Read by the AI calls of the same organisation only"
+   }
+  ],
+  "how": "bullet"
+ },
+ {
+  "record": "movement_line",
+  "holds": "movement, amount, memo, position (accounting-coding.md:281)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `movement_line`",
+  "cites": [
+   [
+    "accounting-coding",
+    "281"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`movement_line`; no migration yet",
+  "area": "accounting-coding",
+  "prefix": "mvl_",
+  "fields": [
+   {
+    "name": "movement_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "movement_id (yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money in the movement's currency, yes",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money in the movement's currency, yes)"
+   },
+   {
+    "name": "memo",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "memo (text)"
+   },
+   {
+    "name": "position",
+    "type": "integer, yes",
+    "req": "",
+    "example": "",
+    "raw": "position (integer, yes)"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "sync_item",
+  "holds": "subject, writing area, connection, run, operation, state, idempotency key, remote id and link, accounting date, amount, error message, attempts, by, synced at (accounting-sync.md:274)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `sync_item`",
+  "cites": [
+   [
+    "accounting-sync",
+    "274"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`sync_item`; no migration yet",
+  "area": "accounting-sync",
+  "prefix": "syi_",
+  "fields": [
+   {
+    "name": "subject_type",
+    "type": "yes: `card_movement`, `bank_movement`, `bill`, `bill_payment`, `pay_back`, `pay_back_batch`, `repayment`, `card_settlement`, `own_transfer`, `intercompany`, `supplier`, and from month-end close `accrual`, `accrual_reversal`, `schedule_entry`, `bank_line`, `transfer`, `journal_entry`, as month-end-close.md names them",
+    "req": "",
+    "example": "",
+    "raw": "subject_type (yes: `card_movement`, `bank_movement`, `bill`, `bill_payment`, `pay_back`, `pay_back_batch`, `repayment`, `card_settlement`, `own_transfer`, `intercompany`, `supplier`, and from month-end close `accrual`, `accrual_reversal`, `schedule_entry`, `bank_line`, `transfer`, `journal_entry`, as month-end-close.md names them)"
+   },
+   {
+    "name": "subject_id",
+    "type": "yes, `mv_gn1710`",
+    "req": "",
+    "example": "",
+    "raw": "subject_id (yes, `mv_gn1710`)"
+   },
+   {
+    "name": "written_by_area",
+    "type": "`sync`, `close`, …",
+    "req": "",
+    "example": "",
+    "raw": "written_by_area (`sync`, `close`, …)"
+   },
+   {
+    "name": "connection_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "connection_id (yes)"
+   },
+   {
+    "name": "run_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "run_id"
+   },
+   {
+    "name": "operation",
+    "type": "`push`, `reverse`, `delete`",
+    "req": "",
+    "example": "",
+    "raw": "operation (`push`, `reverse`, `delete`)"
+   },
+   {
+    "name": "state",
+    "type": "`queued`, `synced`, `failed`, `exported`, `marked_synced`, `marked_unsynced`, `deleted_in_software`, `skipped`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`queued`, `synced`, `failed`, `exported`, `marked_synced`, `marked_unsynced`, `deleted_in_software`, `skipped`, yes)"
+   },
+   {
+    "name": "idempotency_key",
+    "type": "text, yes",
+    "req": "",
+    "example": "",
+    "raw": "idempotency_key (text, yes)"
+   },
+   {
+    "name": "remote_id",
+    "type": "text, `account.move,8812`",
+    "req": "",
+    "example": "",
+    "raw": "remote_id (text, `account.move,8812`)"
+   },
+   {
+    "name": "remote_link",
+    "type": "URL",
+    "req": "",
+    "example": "",
+    "raw": "remote_link (URL)"
+   },
+   {
+    "name": "accounting_date",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "accounting_date (date, yes)"
+   },
+   {
+    "name": "moved_from_date",
+    "type": "date, SYNC-12",
+    "req": "",
+    "example": "",
+    "raw": "moved_from_date (date, SYNC-12)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes, 173140 EUR",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes, 173140 EUR)"
+   },
+   {
+    "name": "original_amount",
+    "type": "Money) and fx_rate_id (`fxr_`, multi-entity.md",
+    "req": "",
+    "example": "",
+    "raw": "original_amount (Money) and fx_rate_id (`fxr_`, multi-entity.md)"
+   },
+   {
+    "name": "error_message",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "error_message (text)"
+   },
+   {
+    "name": "attempts",
+    "type": "int",
+    "req": "",
+    "example": "",
+    "raw": "attempts (int)"
+   },
+   {
+    "name": "by",
+    "type": "person, null for a job",
+    "req": "",
+    "example": "",
+    "raw": "by (person, null for a job)"
+   },
+   {
+    "name": "synced_at",
+    "type": "instants). Unique (`subject_type`, `subject_id`, `operation`, `connection_id`  while `synced`: one entry per subject",
+    "req": "",
+    "example": "",
+    "raw": "synced_at, read_back_at (instants). Unique (`subject_type`, `subject_id`, `operation`, `connection_id`) while `synced`: one entry per subject"
+   },
+   {
+    "name": "read_back_at",
+    "type": "instants). Unique (`subject_type`, `subject_id`, `operation`, `connection_id`  while `synced`: one entry per subject",
+    "req": "",
+    "example": "",
+    "raw": "synced_at, read_back_at (instants). Unique (`subject_type`, `subject_id`, `operation`, `connection_id`) while `synced`: one entry per subject"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "sync_run",
+  "holds": "connection, entities, trigger, started by, started at, finished at, counts (accounting-sync.md:273)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `sync_run`",
+  "cites": [
+   [
+    "accounting-sync",
+    "273"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`sync_run`; no migration yet",
+  "area": "accounting-sync",
+  "prefix": "syr_",
+  "fields": [
+   {
+    "name": "connection_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "connection_id (yes)"
+   },
+   {
+    "name": "entity_ids",
+    "type": "text[], yes",
+    "req": "",
+    "example": "",
+    "raw": "entity_ids (text[], yes)"
+   },
+   {
+    "name": "trigger",
+    "type": "`button`, `nightly`, `retry`, `interface`, yes",
+    "req": "",
+    "example": "",
+    "raw": "trigger (`button`, `nightly`, `retry`, `interface`, yes)"
+   },
+   {
+    "name": "started_by",
+    "type": "person, null for nightly",
+    "req": "",
+    "example": "",
+    "raw": "started_by (person, null for nightly)"
+   },
+   {
+    "name": "started_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "started_at, finished_at (instants)"
+   },
+   {
+    "name": "finished_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "started_at, finished_at (instants)"
+   },
+   {
+    "name": "counts",
+    "type": "synced, failed, skipped (int)",
+    "req": "",
+    "example": "",
+    "raw": "counts synced, failed, skipped (int)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "sync_setting",
+  "holds": "entity, subject kind, enabled, entry kind, accounts, journal, date used, sync currency, send files, nightly, bills on approval (accounting-sync.md:272)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `sync_setting`",
+  "cites": [
+   [
+    "accounting-sync",
+    "272"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`sync_setting`; no migration yet",
+  "area": "accounting-sync",
+  "prefix": "sset_",
+  "fields": [
+   {
+    "name": "entity_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "entity_id (yes)"
+   },
+   {
+    "name": "subject_kind",
+    "type": "`card_movement`, `bank_movement`, `bill`, `bill_payment`, `pay_back`, `repayment`, `card_settlement`, `own_transfer`, `intercompany`, yes",
+    "req": "",
+    "example": "",
+    "raw": "subject_kind (`card_movement`, `bank_movement`, `bill`, `bill_payment`, `pay_back`, `repayment`, `card_settlement`, `own_transfer`, `intercompany`, yes)"
+   },
+   {
+    "name": "enabled",
+    "type": "bool, yes",
+    "req": "",
+    "example": "",
+    "raw": "enabled (bool, yes)"
+   },
+   {
+    "name": "entry_kind",
+    "type": "`journal_entry`, `expense`, `supplier_bill`, `transfer`",
+    "req": "",
+    "example": "",
+    "raw": "entry_kind (`journal_entry`, `expense`, `supplier_bill`, `transfer`)"
+   },
+   {
+    "name": "accounts",
+    "type": "jsonb of named account ids from the chart, for example `{ \"card\": \"acc…\", \"payable\": \"acc…\" }`",
+    "req": "",
+    "example": "",
+    "raw": "accounts (jsonb of named account ids from the chart, for example `{ \"card\": \"acc…\", \"payable\": \"acc…\" }`)"
+   },
+   {
+    "name": "journal_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "journal_id"
+   },
+   {
+    "name": "date_used",
+    "type": "`execution`, `booking`, yes",
+    "req": "",
+    "example": "",
+    "raw": "date_used (`execution`, `booking`, yes)"
+   },
+   {
+    "name": "sync_currency",
+    "type": "ISO code, yes, `EUR`",
+    "req": "",
+    "example": "",
+    "raw": "sync_currency (ISO code, yes, `EUR`)"
+   },
+   {
+    "name": "send_files",
+    "type": "bool, yes",
+    "req": "",
+    "example": "",
+    "raw": "send_files (bool, yes)"
+   },
+   {
+    "name": "nightly",
+    "type": "bool, yes",
+    "req": "",
+    "example": "",
+    "raw": "nightly (bool, yes)"
+   },
+   {
+    "name": "bills_on_approval",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "bills_on_approval (bool)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "ai_proposal",
+  "holds": "subject, helper, call, kind, value, reason, confidence, fields, sources, policy version, state, decided by and at, decision note, feedback, entity, approval task (ai-agents.md:372)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ai_proposal`",
+  "cites": [
+   [
+    "ai-agents",
+    "372"
+   ]
+  ],
+  "agent": "written by the AI port's callers (ai-agents.md:396)",
+  "table": "`ai_proposal`; no migration yet",
+  "area": "ai-agents",
+  "prefix": "prop_",
+  "fields": [
+   {
+    "name": "subject_type",
+    "type": "text",
+    "req": "yes",
+    "example": "`movement`, `expense`, `pay_back`, `bill`, `bill_line`, `document`, `purchase_request`, `invoice`, `collection_case`, `ask_turn`",
+    "group": "subject_type",
+    "ntype": 1
+   },
+   {
+    "name": "subject_id",
+    "type": "text",
+    "req": "yes",
+    "example": "`mv_garage1017`",
+    "group": "subject_id",
+    "ntype": 1
+   },
+   {
+    "name": "helper_id",
+    "type": "id `hlp_`",
+    "req": "yes",
+    "example": "`hlp_policy01`",
+    "group": "helper_id",
+    "ntype": 1
+   },
+   {
+    "name": "call_id",
+    "type": "id `aicl_`",
+    "req": "yes",
+    "example": "`aicl_7f2k9a`",
+    "group": "call_id",
+    "ntype": 1
+   },
+   {
+    "name": "kind",
+    "type": "text",
+    "req": "yes",
+    "example": "`policy_verdict`, `coding`, `bill_draft`, `risk_flag`, `request_advice`, `review_findings`, `reply_draft`, `promise_to_pay`, `edit_draft`, `answer`, `match_candidate`, `read_values`, `report`",
+    "group": "kind",
+    "ntype": 1
+   },
+   {
+    "name": "value",
+    "type": "jsonb",
+    "req": "yes",
+    "example": "`{ \"verdict\": \"out_of_policy\" }`",
+    "group": "value",
+    "ntype": 1
+   },
+   {
+    "name": "reason",
+    "type": "text",
+    "req": "yes",
+    "example": "\"€212 a night is above the hotel limit.\"",
+    "group": "reason",
+    "ntype": 1
+   },
+   {
+    "name": "confidence",
+    "type": "integer 0 to 100",
+    "req": "yes",
+    "example": "91",
+    "group": "confidence",
+    "ntype": 1
+   },
+   {
+    "name": "fields",
+    "type": "jsonb, for `read_values` and `bill_draft`",
+    "req": "yes for those kinds",
+    "example": "one entry per read field: `{ \"name\": \"total\", \"value\": {\"cents\": 173140, \"currency\": \"EUR\"}, \"confidence\": 97, \"place\": { \"documentId\": \"doc_x\", \"page\": 1, \"box\": [x, y, w, h] }, \"layer\": 1, \"engine\": \"none\" }`; a field under the confidence line goes to the person",
+    "group": "fields",
+    "ntype": 1
+   },
+   {
+    "name": "sources",
+    "type": "jsonb, at least one",
+    "req": "yes",
+    "example": "`[{ \"type\": \"policy_passage\", \"id\": \"<expenses.md passage id>\", \"quote\": \"hotel: at most €180 a night\" }]`, or `{ \"type\": \"document\", \"id\": \"doc_x\", \"page\": 1, \"box\": [x, y, w, h] }`",
+    "group": "sources",
+    "ntype": 1
+   },
+   {
+    "name": "policy_version",
+    "type": "integer",
+    "req": "for `policy_verdict`",
+    "example": "4",
+    "group": "policy_version",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "text",
+    "req": "yes",
+    "example": "`proposed`, `accepted`, `overruled`, `applied_by_rule`, `cleared_by_ai`, `reopened`, `superseded`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "decided_by",
+    "type": "id `per_` or `hlp_`",
+    "req": "no",
+    "example": "`per_marc`",
+    "group": "decided_by",
+    "ntype": 1
+   },
+   {
+    "name": "decided_at",
+    "type": "instant",
+    "req": "no",
+    "example": "",
+    "group": "decided_at",
+    "ntype": 1
+   },
+   {
+    "name": "decision_note",
+    "type": "text",
+    "req": "for `overruled`",
+    "example": "\"Conference rate agreed by Marc.\"",
+    "group": "decision_note",
+    "ntype": 1
+   },
+   {
+    "name": "feedback",
+    "type": "text",
+    "req": "no",
+    "example": "`up`, `down`",
+    "group": "feedback",
+    "ntype": 1
+   },
+   {
+    "name": "entity_id",
+    "type": "id `ent_`",
+    "req": "when the subject has one",
+    "example": "`ent_aurore`",
+    "group": "entity_id",
+    "ntype": 1
+   },
+   {
+    "name": "approval_task_id",
+    "type": "id of approvals.md's `approval_task`",
+    "req": "for `review_findings` and `report` made at an AI review step",
+    "example": "",
+    "group": "approval_task_id",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "ai_import_run",
+  "holds": "connection, from and to date, started and ended at, state, rows written, error code (ai-cost.md:330)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ai_import_run`",
+  "cites": [
+   [
+    "ai-cost",
+    "330"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`ai_import_run`; no migration yet",
+  "area": "ai-cost",
+  "prefix": "aiir_",
+  "fields": [
+   {
+    "name": "connection_id",
+    "type": "id `con_`",
+    "req": "yes",
+    "example": "",
+    "group": "connection_id",
+    "ntype": 1
+   },
+   {
+    "name": "from_date",
+    "type": "date",
+    "req": "yes",
+    "example": "`2026-11-16`, `2026-11-16`",
+    "group": "from_date, to_date",
+    "ntype": 2
+   },
+   {
+    "name": "to_date",
+    "type": "date",
+    "req": "yes",
+    "example": "`2026-11-16`, `2026-11-16`",
+    "group": "from_date, to_date",
+    "ntype": 2
+   },
+   {
+    "name": "started_at",
+    "type": "instant",
+    "req": "yes, no",
+    "example": "",
+    "group": "started_at, ended_at",
+    "ntype": 2
+   },
+   {
+    "name": "ended_at",
+    "type": "instant",
+    "req": "yes, no",
+    "example": "",
+    "group": "started_at, ended_at",
+    "ntype": 2
+   },
+   {
+    "name": "state",
+    "type": "text",
+    "req": "yes",
+    "example": "`running`, `done`, `failed`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "rows_written",
+    "type": "integer",
+    "req": "no",
+    "example": "214",
+    "group": "rows_written",
+    "ntype": 1
+   },
+   {
+    "name": "error_code",
+    "type": "text",
+    "req": "no",
+    "example": "`upstream_down`",
+    "group": "error_code",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "ai_usage",
+  "holds": "connection, usage date, key, provider user, person, entity, department, model, product, tokens, web searches, cost, rate, source, import run, developer token (ai-cost.md:305)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ai_usage`",
+  "cites": [
+   [
+    "ai-cost",
+    "305"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`ai_usage`; no migration yet",
+  "area": "ai-cost",
+  "prefix": "aiu_",
+  "fields": [
+   {
+    "name": "connection_id",
+    "type": "id `con_`",
+    "req": "yes for `provider_import`",
+    "example": "`con_k3anth01`",
+    "group": "connection_id",
+    "ntype": 1
+   },
+   {
+    "name": "usage_date",
+    "type": "date",
+    "req": "yes",
+    "example": "`2026-11-16`",
+    "group": "usage_date",
+    "ntype": 1
+   },
+   {
+    "name": "ai_key_id",
+    "type": "id `aik_`",
+    "req": "no",
+    "example": "`aik_supbot01`",
+    "group": "ai_key_id",
+    "ntype": 1
+   },
+   {
+    "name": "provider_user_email",
+    "type": "text",
+    "req": "no",
+    "example": "\"camille@centre-aurore.example\"",
+    "group": "provider_user_email",
+    "ntype": 1
+   },
+   {
+    "name": "person_id",
+    "type": "id `per_`",
+    "req": "no",
+    "example": "`per_camille` (matched by email)",
+    "group": "person_id",
+    "ntype": 1
+   },
+   {
+    "name": "entity_id",
+    "type": "id `ent_`, `dep_`",
+    "req": "no",
+    "example": "from the key, else from the person's department (security-roles.md)",
+    "group": "entity_id, department_id",
+    "ntype": 2
+   },
+   {
+    "name": "department_id",
+    "type": "id `ent_`, `dep_`",
+    "req": "no",
+    "example": "from the key, else from the person's department (security-roles.md)",
+    "group": "entity_id, department_id",
+    "ntype": 2
+   },
+   {
+    "name": "model",
+    "type": "text",
+    "req": "no",
+    "example": "\"claude-sonnet\"",
+    "group": "model",
+    "ntype": 1
+   },
+   {
+    "name": "product",
+    "type": "text",
+    "req": "no",
+    "example": "`claude_code`, `codex`, `cursor`, `api`",
+    "group": "product",
+    "ntype": 1
+   },
+   {
+    "name": "configuration",
+    "type": "text",
+    "req": "no",
+    "example": "workspace or project of the provider",
+    "group": "configuration",
+    "ntype": 1
+   },
+   {
+    "name": "input_tokens",
+    "type": "bigint",
+    "req": "yes, default 0",
+    "example": "1 204 551",
+    "group": "input_tokens, cached_input_tokens, output_tokens, web_search_requests",
+    "ntype": 4
+   },
+   {
+    "name": "cached_input_tokens",
+    "type": "bigint",
+    "req": "yes, default 0",
+    "example": "1 204 551",
+    "group": "input_tokens, cached_input_tokens, output_tokens, web_search_requests",
+    "ntype": 4
+   },
+   {
+    "name": "output_tokens",
+    "type": "bigint",
+    "req": "yes, default 0",
+    "example": "1 204 551",
+    "group": "input_tokens, cached_input_tokens, output_tokens, web_search_requests",
+    "ntype": 4
+   },
+   {
+    "name": "web_search_requests",
+    "type": "bigint",
+    "req": "yes, default 0",
+    "example": "1 204 551",
+    "group": "input_tokens, cached_input_tokens, output_tokens, web_search_requests",
+    "ntype": 4
+   },
+   {
+    "name": "cost",
+    "type": "Money",
+    "req": "no (AWS rows may hold only cost; some rows only tokens)",
+    "example": "`{ \"cents\": 4820, \"currency\": \"USD\" }`",
+    "group": "cost",
+    "ntype": 1
+   },
+   {
+    "name": "cost_source",
+    "type": "text",
+    "req": "yes",
+    "example": "`provider`, `estimated`, `credit_overage`",
+    "group": "cost_source",
+    "ntype": 1
+   },
+   {
+    "name": "cost_reporting",
+    "type": "Money",
+    "req": "no",
+    "example": "the cost in the organisation's `reporting_currency`",
+    "group": "cost_reporting",
+    "ntype": 1
+   },
+   {
+    "name": "fx_rate_id",
+    "type": "id `fxr_` (`fx_rate` of multi-entity.md)",
+    "req": "no",
+    "example": "the ECB rate of `usage_date` used for `cost_reporting`",
+    "group": "fx_rate_id",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "text",
+    "req": "yes",
+    "example": "`provider_import`, `inbound` (DEV-27, `POST /v1/ai-usage/unified` with scope `ai_usage:write`, developer-platform.md)",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "import_run_id",
+    "type": "id `aiir_`",
+    "req": "yes for `provider_import`",
+    "example": "`aiir_20261117a`",
+    "group": "import_run_id",
+    "ntype": 1
+   },
+   {
+    "name": "dev_token_id",
+    "type": "id `dtk_`",
+    "req": "yes for `inbound`",
+    "example": "the token that posted the row",
+    "group": "dev_token_id",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "ai_reconciliation",
+  "holds": "connection, month, supplier, imported cost, movement, bill, difference, rate, state, reason (ai-cost.md:424)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ai_reconciliation`",
+  "cites": [
+   [
+    "ai-cost",
+    "424"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`ai_reconciliation`; no migration yet",
+  "area": "ai-cost",
+  "prefix": "airc_",
+  "fields": [
+   {
+    "name": "connection_id",
+    "type": "id `con_`",
+    "req": "yes",
+    "example": "",
+    "group": "connection_id",
+    "ntype": 1
+   },
+   {
+    "name": "month",
+    "type": "month",
+    "req": "yes",
+    "example": "`2026-10`",
+    "group": "month",
+    "ntype": 1
+   },
+   {
+    "name": "supplier_id",
+    "type": "id `sup_`",
+    "req": "no",
+    "example": "the provider as a supplier",
+    "group": "supplier_id",
+    "ntype": 1
+   },
+   {
+    "name": "imported_cost",
+    "type": "Money",
+    "req": "yes",
+    "example": "`{ \"cents\": 33810, \"currency\": \"USD\" }`",
+    "group": "imported_cost",
+    "ntype": 1
+   },
+   {
+    "name": "movement_id",
+    "type": "id `mv_`",
+    "req": "no",
+    "example": "the charge on the bank",
+    "group": "movement_id",
+    "ntype": 1
+   },
+   {
+    "name": "bill_id",
+    "type": "id `bill_`",
+    "req": "no",
+    "example": "the provider's invoice as a bill",
+    "group": "bill_id",
+    "ntype": 1
+   },
+   {
+    "name": "difference",
+    "type": "`SignedMoney` (multi-entity.md)",
+    "req": "no",
+    "example": "in the movement's currency",
+    "group": "difference",
+    "ntype": 1
+   },
+   {
+    "name": "fx_rate_id",
+    "type": "id `fxr_` (`fx_rate` of multi-entity.md)",
+    "req": "no",
+    "example": "the ECB rate of the movement's date",
+    "group": "fx_rate_id",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "text",
+    "req": "yes",
+    "example": "`matched`, `gap`, `gap_accepted`, `no_charge`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "reason",
+    "type": "text",
+    "req": "no",
+    "example": "",
+    "group": "reason",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "approval_flow",
+  "holds": "entity, subject, policy version, round, state, requester, creator, amount, budget snapshot, submitted at, decided at (approvals.md:305)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `approval_flow`",
+  "cites": [
+   [
+    "approvals",
+    "305"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`approval_flow`; no migration yet",
+  "area": "approvals",
+  "prefix": "aflw_",
+  "fields": [
+   {
+    "name": "entity_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "entity_id (yes)"
+   },
+   {
+    "name": "subject_type",
+    "type": "yes, `bill`",
+    "req": "",
+    "example": "",
+    "raw": "subject_type (yes, `bill`)"
+   },
+   {
+    "name": "subject_id",
+    "type": "yes, `bill_delvaux01`",
+    "req": "",
+    "example": "",
+    "raw": "subject_id (yes, `bill_delvaux01`)"
+   },
+   {
+    "name": "policy_version_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "policy_version_id (yes)"
+   },
+   {
+    "name": "round",
+    "type": "int, yes, 1, +1 at each restart",
+    "req": "",
+    "example": "",
+    "raw": "round (int, yes, 1, +1 at each restart)"
+   },
+   {
+    "name": "state",
+    "type": "`pending`, `approved`, `rejected`, `changes_requested`, `cancelled`, `reset` (yes)",
+    "req": "",
+    "example": "",
+    "raw": "state `pending`, `approved`, `rejected`, `changes_requested`, `cancelled`, `reset` (yes)"
+   },
+   {
+    "name": "mode",
+    "type": "`team`, `alone`, `blocked_needs_second_finance_lead`, `blocked_needs_approver` (computed at each read, never stored: version 1 rule)",
+    "req": "",
+    "example": "",
+    "raw": "mode `team`, `alone`, `blocked_needs_second_finance_lead`, `blocked_needs_approver` (computed at each read, never stored: version 1 rule)"
+   },
+   {
+    "name": "requester_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "requester_id (yes)"
+   },
+   {
+    "name": "creator_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "creator_id (yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, no",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, no)"
+   },
+   {
+    "name": "budget_snapshot",
+    "type": "jsonb, no: line id, plan, actual, committed, this item, remaining after, taken at; written once at submission from budgets.md, never updated; BUD-15",
+    "req": "",
+    "example": "",
+    "raw": "budget_snapshot (jsonb, no: line id, plan, actual, committed, this item, remaining after, taken at; written once at submission from budgets.md, never updated; BUD-15)"
+   },
+   {
+    "name": "submitted_at",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "submitted_at (yes)"
+   },
+   {
+    "name": "decided_at",
+    "type": "no",
+    "req": "",
+    "example": "",
+    "raw": "decided_at (no)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "budget_snapshot",
+  "holds": "budget line, plan, actual, committed, this item, remaining after, taken at (budgets.md:394; approvals.md:305)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, column `budget_snapshot` of table `approval_flow` (`?` DM-Q1)",
+  "cites": [
+   [
+    "budgets",
+    "394"
+   ],
+   [
+    "approvals",
+    "305"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`approval_flow` (one column); no migration yet",
+  "area": "budgets",
+  "prefix": null,
+  "fields": [],
+  "how": "none"
+ },
+ {
+  "record": "approval_policy",
+  "holds": "purpose, entity, subject type, name, current version, default flag, created by (approvals.md:298)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `approval_policy`",
+  "cites": [
+   [
+    "approvals",
+    "298"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`approval_policy`; no migration yet",
+  "area": "approvals",
+  "prefix": "apol_",
+  "fields": [
+   {
+    "name": "purpose",
+    "type": "`entity` or `named` (yes)",
+    "req": "",
+    "example": "",
+    "raw": "purpose `entity` or `named` (yes)"
+   },
+   {
+    "name": "entity_id",
+    "type": "yes for `entity`, `ent_aurore01`; null for a named policy used across entities",
+    "req": "",
+    "example": "",
+    "raw": "entity_id (yes for `entity`, `ent_aurore01`; null for a named policy used across entities)"
+   },
+   {
+    "name": "subject_type",
+    "type": "text, yes, `bill`",
+    "req": "",
+    "example": "",
+    "raw": "subject_type (text, yes, `bill`)"
+   },
+   {
+    "name": "name",
+    "type": "text, yes, \"Bills Aurore\"",
+    "req": "",
+    "example": "",
+    "raw": "name (text, yes, \"Bills Aurore\")"
+   },
+   {
+    "name": "current_version_id",
+    "type": "`apv_`, no",
+    "req": "",
+    "example": "",
+    "raw": "current_version_id (`apv_`, no)"
+   },
+   {
+    "name": "is_default",
+    "type": "bool, yes",
+    "req": "",
+    "example": "",
+    "raw": "is_default (bool, yes)"
+   },
+   {
+    "name": "created_by",
+    "type": "`per_`, yes",
+    "req": "",
+    "example": "",
+    "raw": "created_by (`per_`, yes)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "approval_task",
+  "holds": "flow, node, position, kind, minimum count, eligible people, owner, deadline, overdue handling, timeout, state, escalation, AI findings (approvals.md:306)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `approval_task`",
+  "cites": [
+   [
+    "approvals",
+    "306"
+   ]
+  ],
+  "agent": "an AI review step writes its findings as `ai_proposal` rows named by the task (ai-agents.md:396)",
+  "table": "`approval_task`; no migration yet",
+  "area": "approvals",
+  "prefix": "atsk_",
+  "fields": [
+   {
+    "name": "flow_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "flow_id (yes)"
+   },
+   {
+    "name": "node_id",
+    "type": "text, yes",
+    "req": "",
+    "example": "",
+    "raw": "node_id (text, yes)"
+   },
+   {
+    "name": "position",
+    "type": "int, yes, 2",
+    "req": "",
+    "example": "",
+    "raw": "position (int, yes, 2)"
+   },
+   {
+    "name": "kind",
+    "type": "yes, `require_any`",
+    "req": "",
+    "example": "",
+    "raw": "kind (yes, `require_any`)"
+   },
+   {
+    "name": "min_count",
+    "type": "int, no",
+    "req": "",
+    "example": "",
+    "raw": "min_count (int, no)"
+   },
+   {
+    "name": "eligible_ids",
+    "type": "`per_`[], yes: fixed at opening, creator and requester removed",
+    "req": "",
+    "example": "",
+    "raw": "eligible_ids (`per_`[], yes: fixed at opening, creator and requester removed)"
+   },
+   {
+    "name": "owner_id",
+    "type": "no: random or chosen",
+    "req": "",
+    "example": "",
+    "raw": "owner_id (no: random or chosen)"
+   },
+   {
+    "name": "deadline",
+    "type": "date, no, 2026-11-19: opening date + the step's `deadline_days`, Brussels calendar",
+    "req": "",
+    "example": "",
+    "raw": "deadline (date, no, 2026-11-19: opening date + the step's `deadline_days`, Brussels calendar)"
+   },
+   {
+    "name": "on_overdue",
+    "type": "`nothing`, `remind`, `escalate` (no)",
+    "req": "",
+    "example": "",
+    "raw": "on_overdue `nothing`, `remind`, `escalate` (no)"
+   },
+   {
+    "name": "overdue",
+    "type": "computed at each read, never stored: state `waiting` and today after deadline",
+    "req": "",
+    "example": "",
+    "raw": "overdue (computed at each read, never stored: state `waiting` and today after deadline)"
+   },
+   {
+    "name": "overdue_handled_at",
+    "type": "instant, no: the job's mark, so it acts once",
+    "req": "",
+    "example": "",
+    "raw": "overdue_handled_at (instant, no: the job's mark, so it acts once)"
+   },
+   {
+    "name": "timeout_at",
+    "type": "date, no",
+    "req": "",
+    "example": "",
+    "raw": "timeout_at (date, no)"
+   },
+   {
+    "name": "state",
+    "type": "`waiting`, `approved`, `rejected`, `skipped`, `timed_out`, `reset` (yes)",
+    "req": "",
+    "example": "",
+    "raw": "state `waiting`, `approved`, `rejected`, `skipped`, `timed_out`, `reset` (yes)"
+   },
+   {
+    "name": "escalated_at",
+    "type": "instant, no",
+    "req": "",
+    "example": "",
+    "raw": "escalated_at (instant, no)"
+   },
+   {
+    "name": "waits_for",
+    "type": "text, no; `wait` step only: the event name the subject type declares, `supplier_form_answered`",
+    "req": "",
+    "example": "",
+    "raw": "waits_for (text, no; `wait` step only: the event name the subject type declares, `supplier_form_answered`)"
+   },
+   {
+    "name": "ai_findings",
+    "type": "jsonb, no; AI review step only: list of {finding text, verdict `approve`, `review` or `reject`, sources [{kind `policy_passage`, `document`, `purchase_order`, `contract`, `budget_line`, id, quoted text}]}, model, read at; written once by the AI port, procurement.md C9",
+    "req": "",
+    "example": "",
+    "raw": "ai_findings (jsonb, no; AI review step only: list of {finding text, verdict `approve`, `review` or `reject`, sources [{kind `policy_passage`, `document`, `purchase_order`, `contract`, `budget_line`, id, quoted text}]}, model, read at; written once by the AI port, procurement.md C9)"
+   },
+   {
+    "name": "outside",
+    "type": "status, status_detail, url, recipients, is_error (no; `external` step only)",
+    "req": "",
+    "example": "",
+    "raw": "outside status, status_detail, url, recipients, is_error (no; `external` step only)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "bill_alert",
+  "holds": "bill, kind, severity, detail, dismissed by, dismissed at, dismiss reason (bill-pay.md:408)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `bill_alert`",
+  "cites": [
+   [
+    "bill-pay",
+    "408"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`bill_alert`; no migration yet",
+  "area": "bill-pay",
+  "prefix": "bla_",
+  "fields": [
+   {
+    "name": "bill_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "bill_id (yes)"
+   },
+   {
+    "name": "kind",
+    "type": "`new_bank_account`, `unusual_amount`, `name_mismatch`, `repeated_bill`, `same_number`, yes",
+    "req": "",
+    "example": "",
+    "raw": "kind (`new_bank_account`, `unusual_amount`, `name_mismatch`, `repeated_bill`, `same_number`, yes)"
+   },
+   {
+    "name": "severity",
+    "type": "`yellow`, `red`, yes",
+    "req": "",
+    "example": "",
+    "raw": "severity (`yellow`, `red`, yes)"
+   },
+   {
+    "name": "detail",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "detail (text)"
+   },
+   {
+    "name": "dismissed_by",
+    "type": "required for red",
+    "req": "",
+    "example": "",
+    "raw": "dismissed_by, dismissed_at, dismiss_reason (required for red)"
+   },
+   {
+    "name": "dismissed_at",
+    "type": "required for red",
+    "req": "",
+    "example": "",
+    "raw": "dismissed_by, dismissed_at, dismiss_reason (required for red)"
+   },
+   {
+    "name": "dismiss_reason",
+    "type": "required for red",
+    "req": "",
+    "example": "",
+    "raw": "dismissed_by, dismissed_at, dismiss_reason (required for red)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "bill_line",
+  "holds": "bill, position, kind, description, amount, VAT, item name, quantity, PO line, retainage, split template, schedule (bill-pay.md:400)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `bill_line`",
+  "cites": [
+   [
+    "bill-pay",
+    "400"
+   ]
+  ],
+  "agent": "the AI writes lines (bill-pay.md:400)",
+  "table": "`bill_line`; no migration yet",
+  "area": "bill-pay",
+  "prefix": "bln_",
+  "fields": [
+   {
+    "name": "bill_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "bill_id (yes)"
+   },
+   {
+    "name": "position",
+    "type": "int, yes",
+    "req": "",
+    "example": "",
+    "raw": "position (int, yes)"
+   },
+   {
+    "name": "kind",
+    "type": "`expense`, `item`, yes",
+    "req": "",
+    "example": "",
+    "raw": "kind (`expense`, `item`, yes)"
+   },
+   {
+    "name": "description",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "description"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes, 50000 EUR",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes, 50000 EUR)"
+   },
+   {
+    "name": "vat_amount",
+    "type": "Money",
+    "req": "",
+    "example": "",
+    "raw": "vat_amount (Money)"
+   },
+   {
+    "name": "item_name",
+    "type": "int, thousandths), unit_price (Money  for kind item",
+    "req": "",
+    "example": "",
+    "raw": "item_name, quantity_milli (int, thousandths), unit_price (Money) for kind item"
+   },
+   {
+    "name": "quantity_milli",
+    "type": "int, thousandths), unit_price (Money  for kind item",
+    "req": "",
+    "example": "",
+    "raw": "item_name, quantity_milli (int, thousandths), unit_price (Money) for kind item"
+   },
+   {
+    "name": "po_line_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "po_line_id"
+   },
+   {
+    "name": "retainage_percent_bp",
+    "type": "int, basis points, 500 = 5%",
+    "req": "",
+    "example": "",
+    "raw": "retainage_percent_bp (int, basis points, 500 = 5%)"
+   },
+   {
+    "name": "retainage",
+    "type": "Money, computed",
+    "req": "",
+    "example": "",
+    "raw": "retainage (Money, computed)"
+   },
+   {
+    "name": "split_template_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "split_template_id"
+   },
+   {
+    "name": "schedule_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "schedule_id"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "budget_line",
+  "holds": "budget, parent line, path, other flag, entity, supplier, plan (budgets.md:313)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `budget_line`",
+  "cites": [
+   [
+    "budgets",
+    "313"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`budget_line`; no migration yet",
+  "area": "budgets",
+  "prefix": "bdl_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`bdl_aur6130`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "budget_id",
+    "type": "`bud_`",
+    "req": "yes",
+    "example": "`bud_2026ops`",
+    "group": "budget_id",
+    "ntype": 1
+   },
+   {
+    "name": "parent_line_id",
+    "type": "`bdl_`",
+    "req": "no",
+    "example": "`bdl_auropsx`",
+    "group": "parent_line_id",
+    "ntype": 1
+   },
+   {
+    "name": "path",
+    "type": "list of {level position, value}",
+    "req": "yes",
+    "example": "`[{0,\"ent_aurore\"},{1,\"Operations\"},{2,\"6130\"}]`",
+    "group": "path",
+    "ntype": 1
+   },
+   {
+    "name": "is_other",
+    "type": "bool",
+    "req": "yes",
+    "example": "`false`",
+    "group": "is_other",
+    "ntype": 1
+   },
+   {
+    "name": "entity_id",
+    "type": "`ent_`",
+    "req": "when an entity level exists",
+    "example": "`ent_aurore`",
+    "group": "entity_id",
+    "ntype": 1
+   },
+   {
+    "name": "supplier_id",
+    "type": "`sup_`",
+    "req": "when a supplier level exists",
+    "example": "`sup_delvaux`",
+    "group": "supplier_id",
+    "ntype": 1
+   },
+   {
+    "name": "plan",
+    "type": "list of {period `YYYY-MM` (first month of the period), Money}",
+    "req": "yes",
+    "example": "`[{\"2026-11\", 200000 EUR}]`",
+    "group": "plan",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "budget_link",
+  "holds": "budget, subject, budget line, source, budget only, set by (budgets.md:329)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `budget_link`",
+  "cites": [
+   [
+    "budgets",
+    "329"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`budget_link`; no migration yet",
+  "area": "budgets",
+  "prefix": "bdk_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`bdk_8f2a11`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "budget_id",
+    "type": "`bud_`",
+    "req": "yes",
+    "example": "`bud_2026ops`",
+    "group": "budget_id",
+    "ntype": 1
+   },
+   {
+    "name": "subject_type",
+    "type": "`movement`, `movement_line` (accounting-coding.md, a split movement), `bill_line`, `pay_back`, `purchase_request`",
+    "req": "yes",
+    "example": "`bill_line`",
+    "group": "subject_type",
+    "ntype": 1
+   },
+   {
+    "name": "subject_id",
+    "type": "id of that store",
+    "req": "yes",
+    "example": "`bill_delvaux:1` `[proposed: a bill line is addressed as bill id and line number]`",
+    "group": "subject_id",
+    "ntype": 1
+   },
+   {
+    "name": "budget_line_id",
+    "type": "`bdl_`",
+    "req": "yes",
+    "example": "`bdl_aur6130`",
+    "group": "budget_line_id",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "`match`, `other_row`, `person`",
+    "req": "yes",
+    "example": "`match`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "budget_only",
+    "type": "bool",
+    "req": "yes",
+    "example": "`false`",
+    "group": "budget_only",
+    "ntype": 1
+   },
+   {
+    "name": "set_by",
+    "type": "`per_` id",
+    "req": "when source is `person`",
+    "example": "`per_marc01`",
+    "group": "set_by",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "threshold_notice",
+  "holds": "subject (budget owner or spend limit), period start, percent, notice (budgets.md:391)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `threshold_notice`",
+  "cites": [
+   [
+    "budgets",
+    "391"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`threshold_notice`; no migration yet",
+  "area": "budgets",
+  "prefix": "thn_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: id"
+   },
+   {
+    "name": "subject_type",
+    "type": "`budget_owner` or `spend_limit` (yes)",
+    "req": "",
+    "example": "",
+    "raw": "subject_type `budget_owner` or `spend_limit` (yes)"
+   },
+   {
+    "name": "subject_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "subject_id (yes)"
+   },
+   {
+    "name": "period_start",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "period_start (date, yes)"
+   },
+   {
+    "name": "percent",
+    "type": "int, yes",
+    "req": "",
+    "example": "",
+    "raw": "percent (int, yes)"
+   },
+   {
+    "name": "notice_id",
+    "type": "the spine's `notice`, yes). Unique (subject_type, subject_id, period_start, percent : a job run twice sends nothing new",
+    "req": "",
+    "example": "",
+    "raw": "notice_id (the spine's `notice`, yes). Unique (subject_type, subject_id, period_start, percent): a job run twice sends nothing new"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "cash_forecast",
+  "holds": "entity, cash account, computed at, start balance, start read at, weeks, lines, settings hash (cash-forecast.md:232)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `cash_forecast`",
+  "cites": [
+   [
+    "cash-forecast",
+    "232"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`cash_forecast`; no migration yet",
+  "area": "cash-forecast",
+  "prefix": "cfc_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`cfc_aur20261117a`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, cash_account_id",
+    "ntype": 3
+   },
+   {
+    "name": "entity_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, cash_account_id",
+    "ntype": 3
+   },
+   {
+    "name": "cash_account_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, cash_account_id",
+    "ntype": 3
+   },
+   {
+    "name": "computed_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "2026-11-17T09:15:00+01:00",
+    "group": "computed_at",
+    "ntype": 1
+   },
+   {
+    "name": "start_balance",
+    "type": "Money, instant",
+    "req": "yes",
+    "example": "€18,420.55",
+    "group": "start_balance, start_read_at",
+    "ntype": 2
+   },
+   {
+    "name": "start_read_at",
+    "type": "Money, instant",
+    "req": "yes",
+    "example": "€18,420.55",
+    "group": "start_balance, start_read_at",
+    "ntype": 2
+   },
+   {
+    "name": "weeks",
+    "type": "jsonb: 13 × { starts_on, ends_on, opening, money_in, money_out, closing, lines[] }",
+    "req": "yes",
+    "example": "",
+    "group": "weeks",
+    "ntype": 1
+   },
+   {
+    "name": "lines[]",
+    "type": "{ kind (`bill`, `payment_order`, `pay_back`, `invoice`, `cash_input`, `detected`), record_id, on_date, amount, direction }",
+    "req": "yes",
+    "example": "`{bill, bill_delvaux…, 2026-11-25, €1,633.46, out}`",
+    "group": "lines[]",
+    "ntype": 1
+   },
+   {
+    "name": "settings_hash",
+    "type": "text",
+    "req": "yes",
+    "example": "the hash of funds kinds, bill stages and inputs used",
+    "group": "settings_hash",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "cash_transfer",
+  "holds": "target entity, from IBAN, to IBAN, amount, reference, cash alert, state, created by (cash-forecast.md:262)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `cash_transfer`",
+  "cites": [
+   [
+    "cash-forecast",
+    "262"
+   ]
+  ],
+  "agent": "no AI may approve it (cash-forecast.md:275)",
+  "table": "`cash_transfer`; no migration yet",
+  "area": "cash-forecast",
+  "prefix": "ctf_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ctf_aur20261117`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id (of the target)",
+    "ntype": 2
+   },
+   {
+    "name": "entity_id (of the target)",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id (of the target)",
+    "ntype": 2
+   },
+   {
+    "name": "from_iban",
+    "type": "text",
+    "req": "yes; both are linked accounts of this organisation; different",
+    "example": "Lumen 5530 → Aurore 2204",
+    "group": "from_iban, to_iban",
+    "ntype": 2
+   },
+   {
+    "name": "to_iban",
+    "type": "text",
+    "req": "yes; both are linked accounts of this organisation; different",
+    "example": "Lumen 5530 → Aurore 2204",
+    "group": "from_iban, to_iban",
+    "ntype": 2
+   },
+   {
+    "name": "amount",
+    "type": "Money",
+    "req": "yes, more than 0",
+    "example": "€4,379.45",
+    "group": "amount",
+    "ntype": 1
+   },
+   {
+    "name": "reference",
+    "type": "text ≤ 140",
+    "req": "no",
+    "example": "Top-up week 23 Nov",
+    "group": "reference",
+    "ntype": 1
+   },
+   {
+    "name": "cash_alert_id",
+    "type": "id `cal_`",
+    "req": "no",
+    "example": "",
+    "group": "cash_alert_id",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`waiting_approval`, `approved`, `handed_to_bank_app`, `seen_on_bank`, `payment_failed`, `rejected`, `cancelled`",
+    "req": "yes",
+    "example": "",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "created_by",
+    "type": "id `per_`",
+    "req": "yes",
+    "example": "",
+    "group": "created_by",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "ask_thread",
+  "holds": "person, assistant, created at, last turn at (dashboards.md:379); title, channel, space, subject (ai-agents.md:421)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ask_thread`",
+  "cites": [
+   [
+    "dashboards",
+    "379"
+   ],
+   [
+    "ai-agents",
+    "421"
+   ]
+  ],
+  "agent": "the AI helpers write the thread's fields (ai-agents.md:421)",
+  "table": "`ask_thread`; no migration yet",
+  "area": "dashboards",
+  "prefix": "ask_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ask_q1w2e3`",
+    "group": "id, organisation_id, person_id",
+    "ntype": 3
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ask_q1w2e3`",
+    "group": "id, organisation_id, person_id",
+    "ntype": 3
+   },
+   {
+    "name": "person_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ask_q1w2e3`",
+    "group": "id, organisation_id, person_id",
+    "ntype": 3
+   },
+   {
+    "name": "assistant",
+    "type": "`reports`, `ask`, `policy`, `travel`, `search`, `sheets`",
+    "req": "yes",
+    "example": "`reports`",
+    "group": "assistant",
+    "ntype": 1
+   },
+   {
+    "name": "title",
+    "type": "text",
+    "req": "yes",
+    "example": "\"Software suppliers of Aurore\"",
+    "group": "title",
+    "ntype": 1
+   },
+   {
+    "name": "channel",
+    "type": "`web`, `iphone`, `slack`, `teams`",
+    "req": "yes",
+    "example": "`web`",
+    "group": "channel",
+    "ntype": 1
+   },
+   {
+    "name": "space_id",
+    "type": "`ksp_` (ai-agents.md `knowledge_space`)",
+    "req": "no",
+    "example": "",
+    "group": "space_id",
+    "ntype": 1
+   },
+   {
+    "name": "report_id",
+    "type": "`rpt_` the thread started from",
+    "req": "no",
+    "example": "",
+    "group": "report_id",
+    "ntype": 1
+   },
+   {
+    "name": "subject_type",
+    "type": "the item the thread is about: a `trip` (travel.md) or a `workbook` (sheets.md, in place of a `workbook_id` field)",
+    "req": "no",
+    "example": "`trip`, `trp_…`",
+    "group": "subject_type, subject_id",
+    "ntype": 2
+   },
+   {
+    "name": "subject_id",
+    "type": "the item the thread is about: a `trip` (travel.md) or a `workbook` (sheets.md, in place of a `workbook_id` field)",
+    "req": "no",
+    "example": "`trip`, `trp_…`",
+    "group": "subject_type, subject_id",
+    "ntype": 2
+   },
+   {
+    "name": "created_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "",
+    "group": "created_at, last_turn_at",
+    "ntype": 2
+   },
+   {
+    "name": "last_turn_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "",
+    "group": "created_at, last_turn_at",
+    "ntype": 2
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "ask_turn",
+  "holds": "thread, position, question (dashboards.md:387); answer, links, cards, proposal, refusal (ai-agents.md:421)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `ask_turn`",
+  "cites": [
+   [
+    "dashboards",
+    "387"
+   ],
+   [
+    "ai-agents",
+    "421"
+   ]
+  ],
+  "agent": "the AI helpers write the answer (ai-agents.md:421)",
+  "table": "`ask_turn`; no migration yet",
+  "area": "dashboards",
+  "prefix": "akt_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id, id, integer",
+    "req": "yes",
+    "example": "",
+    "group": "id, ask_thread_id, position",
+    "ntype": 3
+   },
+   {
+    "name": "ask_thread_id",
+    "type": "id, id, integer",
+    "req": "yes",
+    "example": "",
+    "group": "id, ask_thread_id, position",
+    "ntype": 3
+   },
+   {
+    "name": "position",
+    "type": "id, id, integer",
+    "req": "yes",
+    "example": "",
+    "group": "id, ask_thread_id, position",
+    "ntype": 3
+   },
+   {
+    "name": "question",
+    "type": "text",
+    "req": "yes",
+    "example": "\"Top suppliers in Aurore last quarter\"",
+    "group": "question",
+    "ntype": 1
+   },
+   {
+    "name": "answer",
+    "type": "text, null while running or when refused",
+    "req": "no",
+    "example": "\"Figma and Canva, €87.00 a month together\"",
+    "group": "answer",
+    "ntype": 1
+   },
+   {
+    "name": "links",
+    "type": "record ids the answer names (`mv_`, `bill_`, `trp_`…)",
+    "req": "no",
+    "example": "",
+    "group": "links",
+    "ntype": 1
+   },
+   {
+    "name": "attachments",
+    "type": "`doc_`[]: files kept with the thread",
+    "req": "no",
+    "example": "",
+    "group": "attachments",
+    "ntype": 1
+   },
+   {
+    "name": "definition",
+    "type": "jsonb `ReportDefinition` (reports assistant), null otherwise",
+    "req": "no",
+    "example": "",
+    "group": "definition",
+    "ntype": 1
+   },
+   {
+    "name": "result_ref",
+    "type": "jsonb: tables and chart of the answer",
+    "req": "no",
+    "example": "",
+    "group": "result_ref",
+    "ntype": 1
+   },
+   {
+    "name": "cited_cells",
+    "type": "jsonb: the sheet cells each number of the answer cites (sheets assistant)",
+    "req": "no",
+    "example": "`[{\"sheet\":\"Burn\",\"cell\":\"C14\"}]`",
+    "group": "cited_cells",
+    "ntype": 1
+   },
+   {
+    "name": "cards",
+    "type": "jsonb: action and draft cards, each with its exact request and state `offered`, `done`, `dismissed`",
+    "req": "no",
+    "example": "",
+    "group": "cards",
+    "ntype": 1
+   },
+   {
+    "name": "proposal_id",
+    "type": "the `ai_proposal` of ai-agents.md holding model, confidence (0 to 100) and sources",
+    "req": "when AI answered",
+    "example": "",
+    "group": "proposal_id",
+    "ntype": 1
+   },
+   {
+    "name": "refusal",
+    "type": "text",
+    "req": "no",
+    "example": "",
+    "group": "refusal",
+    "ntype": 1
+   },
+   {
+    "name": "created_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "",
+    "group": "created_at",
+    "ntype": 1
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "dashboard",
+  "holds": "name, kind, built-in key, owner, layout, created and updated at, version (dashboards.md:330)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `dashboard`",
+  "cites": [
+   [
+    "dashboards",
+    "330"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`dashboard`; no migration yet",
+  "area": "dashboards",
+  "prefix": "dsh_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`dsh_monthclose1`",
+    "group": "id, organisation_id",
+    "ntype": 2
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`dsh_monthclose1`",
+    "group": "id, organisation_id",
+    "ntype": 2
+   },
+   {
+    "name": "name",
+    "type": "text, 1 to 80",
+    "req": "yes",
+    "example": "\"Monthly close\"",
+    "group": "name",
+    "ntype": 1
+   },
+   {
+    "name": "kind",
+    "type": "`custom` or `built_in`",
+    "req": "yes",
+    "example": "`custom`",
+    "group": "kind",
+    "ntype": 1
+   },
+   {
+    "name": "built_in_key",
+    "type": "text, null for custom",
+    "req": "no",
+    "example": "`documents_matching`",
+    "group": "built_in_key",
+    "ntype": 1
+   },
+   {
+    "name": "owner_person_id",
+    "type": "`per_`",
+    "req": "yes for custom",
+    "example": "`per_marc01`",
+    "group": "owner_person_id",
+    "ntype": 1
+   },
+   {
+    "name": "layout",
+    "type": "jsonb: report ids with position and size",
+    "req": "yes",
+    "example": "`[{\"reportId\":\"rpt_…\",\"x\":0,\"y\":0,\"w\":6,\"h\":4}]`",
+    "group": "layout",
+    "ntype": 1
+   },
+   {
+    "name": "created_at",
+    "type": "instant, instant, integer",
+    "req": "yes",
+    "example": "`2026-11-17T09:00:00+01:00`, 3",
+    "group": "created_at, updated_at, version",
+    "ntype": 3
+   },
+   {
+    "name": "updated_at",
+    "type": "instant, instant, integer",
+    "req": "yes",
+    "example": "`2026-11-17T09:00:00+01:00`, 3",
+    "group": "created_at, updated_at, version",
+    "ntype": 3
+   },
+   {
+    "name": "version",
+    "type": "instant, instant, integer",
+    "req": "yes",
+    "example": "`2026-11-17T09:00:00+01:00`, 3",
+    "group": "created_at, updated_at, version",
+    "ntype": 3
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "report",
+  "holds": "dashboard, title, definition, origin, created by, created and updated at, version (dashboards.md:337)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `report`",
+  "cites": [
+   [
+    "dashboards",
+    "337"
+   ]
+  ],
+  "agent": "the AI may make a report (`origin` `ai`, dashboards.md:340)",
+  "table": "`report`; no migration yet",
+  "area": "dashboards",
+  "prefix": "rpt_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`rpt_spendbyctr1`",
+    "group": "id, organisation_id, dashboard_id",
+    "ntype": 3
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`rpt_spendbyctr1`",
+    "group": "id, organisation_id, dashboard_id",
+    "ntype": 3
+   },
+   {
+    "name": "dashboard_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`rpt_spendbyctr1`",
+    "group": "id, organisation_id, dashboard_id",
+    "ntype": 3
+   },
+   {
+    "name": "title",
+    "type": "text, 1 to 80",
+    "req": "yes",
+    "example": "\"Spend by centre\"",
+    "group": "title",
+    "ntype": 1
+   },
+   {
+    "name": "definition",
+    "type": "jsonb `ReportDefinition` (below)",
+    "req": "yes",
+    "example": "",
+    "group": "definition",
+    "ntype": 1
+   },
+   {
+    "name": "origin",
+    "type": "`person`, `template`, `ai`, `copy`",
+    "req": "yes",
+    "example": "`ai`",
+    "group": "origin",
+    "ntype": 1
+   },
+   {
+    "name": "created_by",
+    "type": "`per_`, instant, instant, integer",
+    "req": "yes",
+    "example": "",
+    "group": "created_by, created_at, updated_at, version",
+    "ntype": 4
+   },
+   {
+    "name": "created_at",
+    "type": "`per_`, instant, instant, integer",
+    "req": "yes",
+    "example": "",
+    "group": "created_by, created_at, updated_at, version",
+    "ntype": 4
+   },
+   {
+    "name": "updated_at",
+    "type": "`per_`, instant, instant, integer",
+    "req": "yes",
+    "example": "",
+    "group": "created_by, created_at, updated_at, version",
+    "ntype": 4
+   },
+   {
+    "name": "version",
+    "type": "`per_`, instant, instant, integer",
+    "req": "yes",
+    "example": "",
+    "group": "created_by, created_at, updated_at, version",
+    "ntype": 4
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "dev_app",
+  "holds": "builtin flag, name, maker, reach, grant types, scopes, redirect URIs, client id, secret hash and hint, state, approval, terms accepted (developer-platform.md:214)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `dev_app`",
+  "cites": [
+   [
+    "developer-platform",
+    "214"
+   ]
+  ],
+  "agent": "an agent is not a `dev_app`; it is `agent_identity` of ai-agents.md (developer-platform.md:234)",
+  "table": "`dev_app`; no migration yet",
+  "area": "developer-platform",
+  "prefix": "dap_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`dap_k3v9q2m1`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_aurore01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "builtin",
+    "type": "`mcp` \\",
+    "req": "`cli` \\",
+    "example": "null",
+    "group": "builtin",
+    "ntype": 1
+   },
+   {
+    "name": "name",
+    "type": "text",
+    "req": "yes",
+    "example": "`Lumen payroll bridge`",
+    "group": "name",
+    "ntype": 1
+   },
+   {
+    "name": "created_by",
+    "type": "person id",
+    "req": "yes",
+    "example": "`per_marc0001`",
+    "group": "created_by",
+    "ntype": 1
+   },
+   {
+    "name": "reach",
+    "type": "`organisation` \\",
+    "req": "`person`",
+    "example": "yes",
+    "group": "reach",
+    "ntype": 1
+   },
+   {
+    "name": "grant_types",
+    "type": "text[] of `client_credentials`, `authorization_code`, `jwt_bearer`",
+    "req": "yes",
+    "example": "`{client_credentials}`",
+    "group": "grant_types",
+    "ntype": 1
+   },
+   {
+    "name": "scopes",
+    "type": "text[] (section 7.3)",
+    "req": "yes",
+    "example": "`{bills:read,movements:read}`",
+    "group": "scopes",
+    "ntype": 1
+   },
+   {
+    "name": "redirect_uris",
+    "type": "text[]",
+    "req": "with authorization code",
+    "example": "`{https://bridge.lumen.example/cb}`",
+    "group": "redirect_uris",
+    "ntype": 1
+   },
+   {
+    "name": "client_id",
+    "type": "text, unique",
+    "req": "yes",
+    "example": "`tramp_cli_7f2a9c`",
+    "group": "client_id",
+    "ntype": 1
+   },
+   {
+    "name": "secret_sha256",
+    "type": "text",
+    "req": "yes",
+    "example": "(hash)",
+    "group": "secret_sha256",
+    "ntype": 1
+   },
+   {
+    "name": "secret_hint",
+    "type": "text, 4 characters",
+    "req": "yes",
+    "example": "`7Q2c`",
+    "group": "secret_hint",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`draft` \\",
+    "req": "`waiting_approval` \\",
+    "example": "`active` \\",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "approved_by",
+    "type": "person id, instant",
+    "req": "when approved",
+    "example": "`per_marc0001`",
+    "group": "approved_by, approved_at",
+    "ntype": 2
+   },
+   {
+    "name": "approved_at",
+    "type": "person id, instant",
+    "req": "when approved",
+    "example": "`per_marc0001`",
+    "group": "approved_by, approved_at",
+    "ntype": 2
+   },
+   {
+    "name": "terms_accepted_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "`2026-11-17T09:12:00+01:00`",
+    "group": "terms_accepted_at",
+    "ntype": 1
+   },
+   {
+    "name": "production_application",
+    "type": "jsonb (state, answers)",
+    "req": "sandbox copy only",
+    "example": "`{ \"state\": \"submitted\" }`",
+    "group": "production_application",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "dev_token",
+  "holds": "app, agent, link, acts as, kind, prefix, token hash, scopes, read only, parent refresh, expires at, revoked at, last used at (developer-platform.md:236)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `dev_token`",
+  "cites": [
+   [
+    "developer-platform",
+    "236"
+   ]
+  ],
+  "agent": "the one store of agent tokens too (developer-platform.md:253)",
+  "table": "`dev_token`; no migration yet",
+  "area": "developer-platform",
+  "prefix": "dtk_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`dtk_p8x2l0aa`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_aurore01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "app_id",
+    "type": "`dap_` id",
+    "req": "yes, unless agent_id",
+    "example": "`dap_k3v9q2m1`",
+    "group": "app_id",
+    "ntype": 1
+   },
+   {
+    "name": "agent_id",
+    "type": "`agid_` id (ai-agents.md)",
+    "req": "for an agent's token",
+    "example": "`agid_bills01`",
+    "group": "agent_id",
+    "ntype": 1
+   },
+   {
+    "name": "link_id",
+    "type": "`atl_` id (ai-agents.md `ai_tool_link`)",
+    "req": "for a person's token",
+    "example": "`atl_c7m2r9`",
+    "group": "link_id",
+    "ntype": 1
+   },
+   {
+    "name": "acts_as",
+    "type": "person id",
+    "req": "yes, unless agent_id (the app's creator for client credentials)",
+    "example": "`per_marc0001`",
+    "group": "acts_as",
+    "ntype": 1
+   },
+   {
+    "name": "kind",
+    "type": "`access` \\",
+    "req": "`refresh`",
+    "example": "yes",
+    "group": "kind",
+    "ntype": 1
+   },
+   {
+    "name": "prefix",
+    "type": "text",
+    "req": "yes",
+    "example": "`tramp_org_tok_`",
+    "group": "prefix",
+    "ntype": 1
+   },
+   {
+    "name": "token_sha256",
+    "type": "text, unique",
+    "req": "yes",
+    "example": "(hash)",
+    "group": "token_sha256",
+    "ntype": 1
+   },
+   {
+    "name": "scopes",
+    "type": "text[]",
+    "req": "yes",
+    "example": "`{bills:read}`",
+    "group": "scopes",
+    "ntype": 1
+   },
+   {
+    "name": "read_only",
+    "type": "bool",
+    "req": "yes",
+    "example": "`false`",
+    "group": "read_only",
+    "ntype": 1
+   },
+   {
+    "name": "parent_refresh_id",
+    "type": "`dtk_` id",
+    "req": "for an access token made by refresh",
+    "example": "`dtk_r1…`",
+    "group": "parent_refresh_id",
+    "ntype": 1
+   },
+   {
+    "name": "expires_at",
+    "type": "instant",
+    "req": "expires_at yes",
+    "example": "`2026-11-27T09:12:00+01:00`",
+    "group": "expires_at, revoked_at, last_used_at",
+    "ntype": 3
+   },
+   {
+    "name": "revoked_at",
+    "type": "instant",
+    "req": "expires_at yes",
+    "example": "`2026-11-27T09:12:00+01:00`",
+    "group": "expires_at, revoked_at, last_used_at",
+    "ntype": 3
+   },
+   {
+    "name": "last_used_at",
+    "type": "instant",
+    "req": "expires_at yes",
+    "example": "`2026-11-27T09:12:00+01:00`",
+    "group": "expires_at, revoked_at, last_used_at",
+    "ntype": 3
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "attendee",
+  "holds": "name, kind, company, email, person, healthcare professional (expenses.md:340)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `attendee`",
+  "cites": [
+   [
+    "expenses",
+    "340"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`attendee`; no migration yet",
+  "area": "expenses",
+  "prefix": "att_",
+  "fields": [
+   {
+    "name": "name",
+    "type": "text req \"Sophie Leroy\"",
+    "req": "",
+    "example": "",
+    "raw": "`name` text req \"Sophie Leroy\""
+   },
+   {
+    "name": "kind",
+    "type": "enum `employee`, `client`, `supplier`, `other` `[proposed]`",
+    "req": "",
+    "example": "",
+    "raw": "`kind` enum `employee`, `client`, `supplier`, `other` `[proposed]`"
+   },
+   {
+    "name": "company",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`company` text opt"
+   },
+   {
+    "name": "email",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`email` text opt"
+   },
+   {
+    "name": "person_id",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`person_id` id opt"
+   },
+   {
+    "name": "healthcare_professional",
+    "type": "bool (for the transparency export, EXP-61)",
+    "req": "",
+    "example": "",
+    "raw": "`healthcare_professional` bool (for the transparency export, EXP-61)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "expense",
+  "holds": "movement, spender, card, spend limit, budget line, memo, memo source, state, verdict, cleared by AI, submitted at, synced at (expenses.md:332)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `expense`",
+  "cites": [
+   [
+    "expenses",
+    "332"
+   ]
+  ],
+  "agent": "`cleared_by_ai` marks an expense the AI cleared (expenses.md:332)",
+  "table": "`expense`; no migration yet",
+  "area": "expenses",
+  "prefix": "exp_",
+  "fields": [
+   {
+    "name": "movement_id",
+    "type": "id req, unique",
+    "req": "",
+    "example": "",
+    "raw": "`movement_id` id req, unique"
+   },
+   {
+    "name": "spender_person_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`spender_person_id` id req"
+   },
+   {
+    "name": "bank_card_id",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`bank_card_id` id opt"
+   },
+   {
+    "name": "spend_limit_id",
+    "type": "id opt (budgets.md)",
+    "req": "",
+    "example": "",
+    "raw": "`spend_limit_id` id opt (budgets.md)"
+   },
+   {
+    "name": "budget_line_id",
+    "type": "id opt (budgets.md)",
+    "req": "",
+    "example": "",
+    "raw": "`budget_line_id` id opt (budgets.md)"
+   },
+   {
+    "name": "memo",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`memo` text opt"
+   },
+   {
+    "name": "memo_source",
+    "type": "enum `person`/`rule`/`ai`/`recurring`",
+    "req": "",
+    "example": "",
+    "raw": "`memo_source` enum `person`/`rule`/`ai`/`recurring`"
+   },
+   {
+    "name": "state",
+    "type": "enum `to_complete`, `submitted`, `approved`, `changes_requested`, `repayment_requested`, `rejected`, `closed`",
+    "req": "",
+    "example": "",
+    "raw": "`state` enum `to_complete`, `submitted`, `approved`, `changes_requested`, `repayment_requested`, `rejected`, `closed`"
+   },
+   {
+    "name": "verdict",
+    "type": "enum `ok`/`needs_review`/`out_of_policy` opt",
+    "req": "",
+    "example": "",
+    "raw": "`verdict` enum `ok`/`needs_review`/`out_of_policy` opt"
+   },
+   {
+    "name": "cleared_by_ai",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "`cleared_by_ai` bool"
+   },
+   {
+    "name": "submitted_at",
+    "type": "instant",
+    "req": "",
+    "example": "",
+    "raw": "`submitted_at` instant"
+   },
+   {
+    "name": "synced_at",
+    "type": "instant opt",
+    "req": "",
+    "example": "",
+    "raw": "`synced_at` instant opt"
+   },
+   {
+    "name": "changed_after_sync",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "`changed_after_sync` bool"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "memo_rule",
+  "holds": "person, scope, counterparty key, card, text (expenses.md:339)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `memo_rule`",
+  "cites": [
+   [
+    "expenses",
+    "339"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`memo_rule`; no migration yet",
+  "area": "expenses",
+  "prefix": "mr_",
+  "fields": [
+   {
+    "name": "person_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`person_id` id req"
+   },
+   {
+    "name": "scope",
+    "type": "enum `supplier`, `card`, `supplier_and_card`",
+    "req": "",
+    "example": "",
+    "raw": "`scope` enum `supplier`, `card`, `supplier_and_card`"
+   },
+   {
+    "name": "counterparty_key",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`counterparty_key` text opt"
+   },
+   {
+    "name": "bank_card_id",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`bank_card_id` id opt"
+   },
+   {
+    "name": "text",
+    "type": "text req",
+    "req": "",
+    "example": "",
+    "raw": "`text` text req"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "policy_check",
+  "holds": "subject, source, proposal, verdict, reason, cited passage, areas, overruled by, overrule reason (expenses.md:338)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `policy_check`",
+  "cites": [
+   [
+    "expenses",
+    "338"
+   ]
+  ],
+  "agent": "the AI port writes verdicts with source `ai` (expenses.md:338; ai-agents.md:403)",
+  "table": "`policy_check`; no migration yet",
+  "area": "expenses",
+  "prefix": "pc_",
+  "fields": [
+   {
+    "name": "subject_type",
+    "type": "enum `expense`, `pay_back`, `purchase_request`, `trip_segment`",
+    "req": "",
+    "example": "",
+    "raw": "`subject_type` enum `expense`, `pay_back`, `purchase_request`, `trip_segment`"
+   },
+   {
+    "name": "subject_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`subject_id` id req"
+   },
+   {
+    "name": "source",
+    "type": "enum `rule`/`ai`",
+    "req": "",
+    "example": "",
+    "raw": "`source` enum `rule`/`ai`"
+   },
+   {
+    "name": "proposal_id",
+    "type": "id opt (`ai_proposal` of ai-agents.md, which holds the AI's confidence, model and source)",
+    "req": "",
+    "example": "",
+    "raw": "`proposal_id` id opt (`ai_proposal` of ai-agents.md, which holds the AI's confidence, model and source)"
+   },
+   {
+    "name": "verdict",
+    "type": "enum",
+    "req": "",
+    "example": "",
+    "raw": "`verdict` enum"
+   },
+   {
+    "name": "reason",
+    "type": "text req",
+    "req": "",
+    "example": "",
+    "raw": "`reason` text req"
+   },
+   {
+    "name": "cited_passage_id",
+    "type": "id opt (`ppa_`)",
+    "req": "",
+    "example": "",
+    "raw": "`cited_passage_id` id opt (`ppa_`)"
+   },
+   {
+    "name": "areas",
+    "type": "json (four areas, each green/grey/red)",
+    "req": "",
+    "example": "",
+    "raw": "`areas` json (four areas, each green/grey/red)"
+   },
+   {
+    "name": "overruled_by",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`overruled_by` id opt"
+   },
+   {
+    "name": "overrule_reason",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`overrule_reason` text opt"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "policy_rule",
+  "holds": "policy version, applies to, kind, sentence, conditions, audience, effect, outcome, person to notify, template, writing area (expenses.md:336)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `policy_rule`",
+  "cites": [
+   [
+    "expenses",
+    "336"
+   ]
+  ],
+  "agent": "the policy checker reads and quotes the rules (ai-agents.md:402)",
+  "table": "`policy_rule`; no migration yet",
+  "area": "expenses",
+  "prefix": "pr_",
+  "fields": [
+   {
+    "name": "policy_version_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`policy_version_id` id req"
+   },
+   {
+    "name": "applies_to",
+    "type": "enum req `expense`, `pay_back`, `trip`, `purchase_request`",
+    "req": "",
+    "example": "",
+    "raw": "`applies_to` enum req `expense`, `pay_back`, `trip`, `purchase_request`"
+   },
+   {
+    "name": "kind",
+    "type": "enum `requirement`, `flag`, `alert`, `limit`, `ai_clear`",
+    "req": "",
+    "example": "",
+    "raw": "`kind` enum `requirement`, `flag`, `alert`, `limit`, `ai_clear`"
+   },
+   {
+    "name": "sentence",
+    "type": "text req \"Receipt needed from €25\"",
+    "req": "",
+    "example": "",
+    "raw": "`sentence` text req \"Receipt needed from €25\""
+   },
+   {
+    "name": "conditions",
+    "type": "json req (AND/OR tree; includes \"on limit X\" `spend_limit_id`, \"from program Y\" `spend_program_id`)",
+    "req": "",
+    "example": "",
+    "raw": "`conditions` json req (AND/OR tree; includes \"on limit X\" `spend_limit_id`, \"from program Y\" `spend_program_id`)"
+   },
+   {
+    "name": "audience",
+    "type": "json opt (people, departments, locations, roles)",
+    "req": "",
+    "example": "",
+    "raw": "`audience` json opt (people, departments, locations, roles)"
+   },
+   {
+    "name": "effect",
+    "type": "json req",
+    "req": "",
+    "example": "",
+    "raw": "`effect` json req"
+   },
+   {
+    "name": "outcome",
+    "type": "enum `out_of_policy`/`needs_review` (flags)",
+    "req": "",
+    "example": "",
+    "raw": "`outcome` enum `out_of_policy`/`needs_review` (flags)"
+   },
+   {
+    "name": "notify_person_id",
+    "type": "id (alerts)",
+    "req": "",
+    "example": "",
+    "raw": "`notify_person_id` id (alerts)"
+   },
+   {
+    "name": "from_template",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "`from_template` bool"
+   },
+   {
+    "name": "changed",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "`changed` bool"
+   },
+   {
+    "name": "written_by_area",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "`written_by_area` text"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "requirement",
+  "holds": "expense, kind, state, rule, dismissed by (expenses.md:334)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `requirement`",
+  "cites": [
+   [
+    "expenses",
+    "334"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`requirement`; no migration yet",
+  "area": "expenses",
+  "prefix": "rq_",
+  "fields": [
+   {
+    "name": "expense_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`expense_id` id req"
+   },
+   {
+    "name": "kind",
+    "type": "enum `receipt`, `memo`, `attendees`, `structured_file`, `field:<name>`",
+    "req": "",
+    "example": "",
+    "raw": "`kind` enum `receipt`, `memo`, `attendees`, `structured_file`, `field:<name>`"
+   },
+   {
+    "name": "state",
+    "type": "enum `missing`, `met`, `dismissed`, `exempted`, `declared`",
+    "req": "",
+    "example": "",
+    "raw": "`state` enum `missing`, `met`, `dismissed`, `exempted`, `declared`"
+   },
+   {
+    "name": "rule_id",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`rule_id` id opt"
+   },
+   {
+    "name": "dismissed_by",
+    "type": "id opt",
+    "req": "",
+    "example": "",
+    "raw": "`dismissed_by` id opt"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "intake_mail",
+  "holds": "connection, intake address, entity, purpose, address, message id, received at, sender, outcome, reason, bills made, files skipped, reply state (extension.md:224)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `intake_mail`",
+  "cites": [
+   [
+    "extension",
+    "224"
+   ]
+  ],
+  "agent": "the invoice helper writes one row per email (ai-agents.md:420)",
+  "table": "`intake_mail`; no migration yet",
+  "area": "extension",
+  "prefix": "iml_",
+  "fields": [
+   {
+    "name": "connection_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`connection_id` id req"
+   },
+   {
+    "name": "intake_address_id",
+    "type": "id req",
+    "req": "",
+    "example": "",
+    "raw": "`intake_address_id` id req"
+   },
+   {
+    "name": "entity_id",
+    "type": "id opt (from the address, or BILL-25's choice for the shared address)",
+    "req": "",
+    "example": "",
+    "raw": "`entity_id` id opt (from the address, or BILL-25's choice for the shared address)"
+   },
+   {
+    "name": "purpose",
+    "type": "enum req (as `intake_address`)",
+    "req": "",
+    "example": "",
+    "raw": "`purpose` enum req (as `intake_address`)"
+   },
+   {
+    "name": "address",
+    "type": "email req (the address it reached)",
+    "req": "",
+    "example": "",
+    "raw": "`address` email req (the address it reached)"
+   },
+   {
+    "name": "message_id",
+    "type": "text req, unique per connection",
+    "req": "",
+    "example": "",
+    "raw": "`message_id` text req, unique per connection"
+   },
+   {
+    "name": "in_reply_to",
+    "type": "text opt",
+    "req": "",
+    "example": "",
+    "raw": "`in_reply_to` text opt"
+   },
+   {
+    "name": "received_at",
+    "type": "instant req",
+    "req": "",
+    "example": "",
+    "raw": "`received_at` instant req"
+   },
+   {
+    "name": "sender",
+    "type": "text req (or `masked`, bill-pay's setting)",
+    "req": "",
+    "example": "",
+    "raw": "`sender`, `subject` text req (or `masked`, bill-pay's setting)"
+   },
+   {
+    "name": "subject",
+    "type": "text req (or `masked`, bill-pay's setting)",
+    "req": "",
+    "example": "",
+    "raw": "`sender`, `subject` text req (or `masked`, bill-pay's setting)"
+   },
+   {
+    "name": "outcome",
+    "type": "enum req `drafts`, `duplicate`, `unreadable`, `filtered`, `split` (bill-pay), `matched`, `refused_unknown_sender`, `refused_not_authenticated`, `no_attachment`, `forwarding_confirmation`, `reply_to_request`, `credit_note`, `supporting_document`, `skipped` (ai-agents.md's invoice helper; a bill made is `drafts`, lead's ruling of round 4)",
+    "req": "",
+    "example": "",
+    "raw": "`outcome` enum req `drafts`, `duplicate`, `unreadable`, `filtered`, `split` (bill-pay), `matched`, `refused_unknown_sender`, `refused_not_authenticated`, `no_attachment`, `forwarding_confirmation`, `reply_to_request`, `credit_note`, `supporting_document`, `skipped` (ai-agents.md's invoice helper; a bill made is `drafts`, lead's ruling of round 4)"
+   },
+   {
+    "name": "reason",
+    "type": "text opt (shown in the log, for example \"reminder of EB-2026-1187, not a new bill\")",
+    "req": "",
+    "example": "",
+    "raw": "`reason` text opt (shown in the log, for example \"reminder of EB-2026-1187, not a new bill\")"
+   },
+   {
+    "name": "bill_ids",
+    "type": "text[]",
+    "req": "",
+    "example": "",
+    "raw": "`bill_ids` text[]"
+   },
+   {
+    "name": "made_ids",
+    "type": "text[] (documents, pay-backs, contracts)",
+    "req": "",
+    "example": "",
+    "raw": "`made_ids` text[] (documents, pay-backs, contracts)"
+   },
+   {
+    "name": "skipped_files",
+    "type": "json (name, why)",
+    "req": "",
+    "example": "",
+    "raw": "`skipped_files` json (name, why)"
+   },
+   {
+    "name": "reply_state",
+    "type": "enum `none`, `sent`, `waiting_tap` (bill-pay)",
+    "req": "",
+    "example": "",
+    "raw": "`reply_state` enum `none`, `sent`, `waiting_tap` (bill-pay)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "accrual",
+  "holds": "entity, month, kind, state, posting date, reversal date, memo, line format, total, entry and reversal refs, prepared by, synced by (month-end-close.md:320)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `accrual`",
+  "cites": [
+   [
+    "month-end-close",
+    "320"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`accrual`; no migration yet",
+  "area": "month-end-close",
+  "prefix": "acr_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`acr_aurore202610b`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "entity_id",
+    "type": "id",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "month",
+    "type": "`YYYY-MM`",
+    "req": "yes; unique (`entity_id`, `month`, `kind`) while state is `synced` or `exported`",
+    "example": "`2026-10`",
+    "group": "month",
+    "ntype": 1
+   },
+   {
+    "name": "kind",
+    "type": "`card`, `bill`, `purchase_order`",
+    "req": "yes",
+    "example": "`bill`",
+    "group": "kind",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`draft`, `synced`, `exported`, `reset`",
+    "req": "yes",
+    "example": "`draft`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "posting_date",
+    "type": "date",
+    "req": "yes",
+    "example": "2026-10-31, 2026-11-01",
+    "group": "posting_date, reversal_date",
+    "ntype": 2
+   },
+   {
+    "name": "reversal_date",
+    "type": "date",
+    "req": "yes",
+    "example": "2026-10-31, 2026-11-01",
+    "group": "posting_date, reversal_date",
+    "ntype": 2
+   },
+   {
+    "name": "memo",
+    "type": "text",
+    "req": "yes",
+    "example": "\"Monthly accrual for 2026-10\"",
+    "group": "memo",
+    "ntype": 1
+   },
+   {
+    "name": "line_format",
+    "type": "`per_item`, `per_account`",
+    "req": "yes",
+    "example": "`per_account`",
+    "group": "line_format",
+    "ntype": 1
+   },
+   {
+    "name": "total",
+    "type": "Money",
+    "req": "yes",
+    "example": "€672.30",
+    "group": "total",
+    "ntype": 1
+   },
+   {
+    "name": "entry_ref",
+    "type": "text",
+    "req": "when synced",
+    "example": "Odoo move ids",
+    "group": "entry_ref, reversal_ref",
+    "ntype": 2
+   },
+   {
+    "name": "reversal_ref",
+    "type": "text",
+    "req": "when synced",
+    "example": "Odoo move ids",
+    "group": "entry_ref, reversal_ref",
+    "ntype": 2
+   },
+   {
+    "name": "prepared_by",
+    "type": "person id",
+    "req": "yes, when synced",
+    "example": "`per_marc…`",
+    "group": "prepared_by, synced_by",
+    "ntype": 2
+   },
+   {
+    "name": "synced_by",
+    "type": "person id",
+    "req": "yes, when synced",
+    "example": "`per_marc…`",
+    "group": "prepared_by, synced_by",
+    "ntype": 2
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "bank_statement",
+  "holds": "entity, bank account, period, source, opening, closing, totals in and out, check, gap, document, read confidence (month-end-close.md:361)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `bank_statement`",
+  "cites": [
+   [
+    "month-end-close",
+    "361"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`bank_statement`; no migration yet",
+  "area": "month-end-close",
+  "prefix": "bst_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`bst_7034202610`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "entity_id",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "bank_account_iban",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "period_from",
+    "type": "date",
+    "req": "yes; unique (`bank_account_iban`, `period_from`, `source`)",
+    "example": "2026-10-01, 2026-10-31",
+    "group": "period_from, period_to",
+    "ntype": 2
+   },
+   {
+    "name": "period_to",
+    "type": "date",
+    "req": "yes; unique (`bank_account_iban`, `period_from`, `source`)",
+    "example": "2026-10-01, 2026-10-31",
+    "group": "period_from, period_to",
+    "ntype": 2
+   },
+   {
+    "name": "source",
+    "type": "`bank_link`, `built`, `upload`",
+    "req": "yes",
+    "example": "`built`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "opening",
+    "type": "`SignedMoney` of multi-entity.md",
+    "req": "yes",
+    "example": "€24,310.00, €21,092.38",
+    "group": "opening, closing",
+    "ntype": 2
+   },
+   {
+    "name": "closing",
+    "type": "`SignedMoney` of multi-entity.md",
+    "req": "yes",
+    "example": "€24,310.00, €21,092.38",
+    "group": "opening, closing",
+    "ntype": 2
+   },
+   {
+    "name": "total_in",
+    "type": "Money",
+    "req": "yes",
+    "example": "€18,200.00, €21,417.62",
+    "group": "total_in, total_out",
+    "ntype": 2
+   },
+   {
+    "name": "total_out",
+    "type": "Money",
+    "req": "yes",
+    "example": "€18,200.00, €21,417.62",
+    "group": "total_in, total_out",
+    "ntype": 2
+   },
+   {
+    "name": "check",
+    "type": "`balanced`, `gap`, `unknown`",
+    "req": "yes",
+    "example": "`balanced`",
+    "group": "check",
+    "ntype": 1
+   },
+   {
+    "name": "gap",
+    "type": "`SignedMoney` of multi-entity.md",
+    "req": "when `gap`",
+    "example": "€3.50",
+    "group": "gap",
+    "ntype": 1
+   },
+   {
+    "name": "document_id",
+    "type": "id `doc_`",
+    "req": "when `upload`, or a PDF from the bank",
+    "example": "",
+    "group": "document_id",
+    "ntype": 1
+   },
+   {
+    "name": "read_confidence",
+    "type": "number 0 to 1",
+    "req": "when `upload`",
+    "example": "0.97",
+    "group": "read_confidence",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "close_package",
+  "holds": "the version 1 month zip plus the accrual, schedule entries, reconciliation report, statement and approved checklist (month-end-close.md:180, CLOSE-46)",
+  "kind": "FILE",
+  "home": "file storage, beside the database",
+  "cites": [
+   [
+    "month-end-close",
+    "180"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "none (a file)",
+  "area": "month-end-close",
+  "prefix": null,
+  "fields": [],
+  "how": "none"
+ },
+ {
+  "record": "close_period",
+  "holds": "entity, month, state, source, closed by and at, close reason, reopened by and at, reopen reason (month-end-close.md:295)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `close_period`",
+  "cites": [
+   [
+    "month-end-close",
+    "295"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`close_period`; no migration yet",
+  "area": "month-end-close",
+  "prefix": "clp_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`clp_aurore202610`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_…`, `ent_aurore…`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "entity_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_…`, `ent_aurore…`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "month",
+    "type": "`YYYY-MM`",
+    "req": "yes; unique (`entity_id`, `month`)",
+    "example": "`2026-10`",
+    "group": "month",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`open`, `closed`, `reopened`",
+    "req": "yes, default `open`",
+    "example": "`closed`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "`person`, `automatic`, `accounting_software`",
+    "req": "yes when closed",
+    "example": "`person`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "closed_by",
+    "type": "person id",
+    "req": "when source is `person`",
+    "example": "`per_marc…`",
+    "group": "closed_by",
+    "ntype": 1
+   },
+   {
+    "name": "closed_at",
+    "type": "instant",
+    "req": "when closed",
+    "example": "`2026-11-06T10:02:00+01:00`",
+    "group": "closed_at",
+    "ntype": 1
+   },
+   {
+    "name": "close_reason",
+    "type": "text",
+    "req": "when closed with readiness not complete",
+    "example": "\"Bank fee statement arrives late\"",
+    "group": "close_reason",
+    "ntype": 1
+   },
+   {
+    "name": "reopened_by",
+    "type": "person id, instant, text",
+    "req": "when reopened",
+    "example": "",
+    "group": "reopened_by, reopened_at, reopen_reason",
+    "ntype": 3
+   },
+   {
+    "name": "reopened_at",
+    "type": "person id, instant, text",
+    "req": "when reopened",
+    "example": "",
+    "group": "reopened_by, reopened_at, reopen_reason",
+    "ntype": 3
+   },
+   {
+    "name": "reopen_reason",
+    "type": "person id, instant, text",
+    "req": "when reopened",
+    "example": "",
+    "group": "reopened_by, reopened_at, reopen_reason",
+    "ntype": 3
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "close_task",
+  "holds": "template, close period, title, group, assignee, approver, due date, state, done by and at, evidence document, note, approved by and at, send back reason (month-end-close.md:386)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `close_task`",
+  "cites": [
+   [
+    "month-end-close",
+    "386"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`close_task`; no migration yet",
+  "area": "month-end-close",
+  "prefix": "doc_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "id"
+   },
+   {
+    "name": "template_id",
+    "type": "nullable for a one-off",
+    "req": "",
+    "example": "",
+    "raw": "template_id (nullable for a one-off)"
+   },
+   {
+    "name": "close_period_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "close_period_id"
+   },
+   {
+    "name": "title",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "title"
+   },
+   {
+    "name": "group",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "group"
+   },
+   {
+    "name": "assignee",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "assignee"
+   },
+   {
+    "name": "approver",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "approver"
+   },
+   {
+    "name": "due_date",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "due_date"
+   },
+   {
+    "name": "state",
+    "type": "`todo`, `done`, `approved`, `sent_back`",
+    "req": "",
+    "example": "",
+    "raw": "state (`todo`, `done`, `approved`, `sent_back`)"
+   },
+   {
+    "name": "done_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "done_by"
+   },
+   {
+    "name": "done_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "done_at"
+   },
+   {
+    "name": "evidence_document_id",
+    "type": "`doc_`",
+    "req": "",
+    "example": "",
+    "raw": "evidence_document_id (`doc_`)"
+   },
+   {
+    "name": "note",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "note"
+   },
+   {
+    "name": "approved_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "approved_by"
+   },
+   {
+    "name": "approved_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "approved_at"
+   },
+   {
+    "name": "send_back_reason",
+    "type": ". Rule: `approved_by` differs from `done_by` unless lone mode (spine 4). Links: `person`",
+    "req": "",
+    "example": "",
+    "raw": "send_back_reason. Rule: `approved_by` differs from `done_by` unless lone mode (spine 4). Links: `person`"
+   },
+   {
+    "name": "document",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`document`"
+   },
+   {
+    "name": "close_period",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`close_period`"
+   }
+  ],
+  "how": "bullet"
+ },
+ {
+  "record": "fx_rate",
+  "holds": "currency, rate date, rate per euro, source, read at (multi-entity.md:290)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `fx_rate` (no organisation, multi-entity.md:301)",
+  "cites": [
+   [
+    "multi-entity",
+    "290"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`fx_rate`; no migration yet",
+  "area": "multi-entity",
+  "prefix": "fxr_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "`fxr_` id",
+    "req": "yes",
+    "example": "`fxr_chf20261113`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "currency",
+    "type": "ISO 4217, not EUR",
+    "req": "yes",
+    "example": "`CHF`",
+    "group": "currency",
+    "ntype": 1
+   },
+   {
+    "name": "rate_date",
+    "type": "date (the ECB publication date)",
+    "req": "yes",
+    "example": "`2026-11-13`",
+    "group": "rate_date",
+    "ntype": 1
+   },
+   {
+    "name": "per_euro",
+    "type": "Rate (`per` = `euro`), millionths, units of the currency for 1 EUR",
+    "req": "yes",
+    "example": "`931200` = 0.9312 (invented for the demo)",
+    "group": "per_euro",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "enum `ecb`",
+    "req": "yes",
+    "example": "`ecb`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "read_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "`2026-11-13T17:05:00+01:00`",
+    "group": "read_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "notice",
+  "holds": "entity, recipient, channel rule, kind, group, subject, facts, link, mandatory flag, dedupe key, sending area, created at, read at (notifications.md:274)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `notice`",
+  "cites": [
+   [
+    "notifications",
+    "274"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`notice`; no migration yet",
+  "area": "notifications",
+  "prefix": "ntc_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ntc_8k2m4q`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_aurore01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "entity_id",
+    "type": "id",
+    "req": "no (organisation-wide kinds)",
+    "example": "`ent_aurore`",
+    "group": "entity_id",
+    "ntype": 1
+   },
+   {
+    "name": "recipient_kind",
+    "type": "`person` or `chat_channel`",
+    "req": "yes",
+    "example": "`person`",
+    "group": "recipient_kind",
+    "ntype": 1
+   },
+   {
+    "name": "recipient_person_id",
+    "type": "id of `person`",
+    "req": "when `person`",
+    "example": "`per_camille`",
+    "group": "recipient_person_id",
+    "ntype": 1
+   },
+   {
+    "name": "recipient_channel_rule_id",
+    "type": "id of `chat_channel_rule`",
+    "req": "when `chat_channel`",
+    "example": "`ccr_finance1`",
+    "group": "recipient_channel_rule_id",
+    "ntype": 1
+   },
+   {
+    "name": "kind",
+    "type": "text, a catalogue kind (rule 7.2)",
+    "req": "yes",
+    "example": "`document_missing`",
+    "group": "kind",
+    "ntype": 1
+   },
+   {
+    "name": "group",
+    "type": "`personal`, `approvals_bills`, `company`, `bank_cash`, `security`",
+    "req": "yes",
+    "example": "`personal`",
+    "group": "group",
+    "ntype": 1
+   },
+   {
+    "name": "subject_type",
+    "type": "`movement`, `document`, `bill`, `supplier`, `approval`, `outside_message`, `ai_spike`, `ai_limit_alert`, `ai_key`, `ai_briefing` (ai-cost.md), `pay_back`, `purchase_request`, `budget_line`, `payment_order`, `comment`, `person`, `none`",
+    "req": "yes",
+    "example": "`movement`",
+    "group": "subject_type",
+    "ntype": 1
+   },
+   {
+    "name": "subject_id",
+    "type": "id",
+    "req": "no",
+    "example": "`mv_garage1017`",
+    "group": "subject_id",
+    "ntype": 1
+   },
+   {
+    "name": "facts",
+    "type": "jsonb: the template's values (supplier, amount Money, date, entity name)",
+    "req": "yes",
+    "example": "`{\"supplier\":\"Garage Nordique\",\"amount\":{\"cents\":173140,\"currency\":\"EUR\"},\"paidOn\":\"2026-10-17\"}`",
+    "group": "facts",
+    "ntype": 1
+   },
+   {
+    "name": "link_path",
+    "type": "text: the item's path in the apps",
+    "req": "yes",
+    "example": "`/movements/mv_garage1017`",
+    "group": "link_path",
+    "ntype": 1
+   },
+   {
+    "name": "link_kind",
+    "type": "`screen` or `file`: what the one signed link of the notice opens",
+    "req": "yes",
+    "example": "`file`",
+    "group": "link_kind",
+    "ntype": 1
+   },
+   {
+    "name": "link_file_key",
+    "type": "text: the file's key in file storage (`documentFileKey`), when `link_kind = file`",
+    "req": "when `file`",
+    "example": "`ent_aurore/rpt_nov26/spend-2026-11.csv`",
+    "group": "link_file_key",
+    "ntype": 1
+   },
+   {
+    "name": "link_expires_at",
+    "type": "instant: `created_at` + `NOTICE_LINK_VALID_DAYS`",
+    "req": "yes",
+    "example": "`2026-11-24T09:00:00+01:00`",
+    "group": "link_expires_at",
+    "ntype": 1
+   },
+   {
+    "name": "mandatory",
+    "type": "bool, copied from the catalogue",
+    "req": "yes",
+    "example": "false",
+    "group": "mandatory",
+    "ntype": 1
+   },
+   {
+    "name": "dedupe_key",
+    "type": "text, unique per organisation",
+    "req": "yes",
+    "example": "`document_missing:mv_garage1017:per_camille:2026-11-17`",
+    "group": "dedupe_key",
+    "ntype": 1
+   },
+   {
+    "name": "sent_by_area",
+    "type": "text: the area code that named it",
+    "req": "yes",
+    "example": "`CHASE`",
+    "group": "sent_by_area",
+    "ntype": 1
+   },
+   {
+    "name": "created_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "`2026-11-17T09:00:00+01:00`",
+    "group": "created_at",
+    "ntype": 1
+   },
+   {
+    "name": "read_at",
+    "type": "instant",
+    "req": "no",
+    "example": "null",
+    "group": "read_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "notice_delivery",
+  "holds": "notice, channel, target, state, attempts, provider message id, error code, sent at (notifications.md:302)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `notice_delivery`",
+  "cites": [
+   [
+    "notifications",
+    "302"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`notice_delivery`; no migration yet",
+  "area": "notifications",
+  "prefix": "ndl_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ndl_3pq9x1`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_aurore01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "notice_id",
+    "type": "id of `notice`",
+    "req": "yes",
+    "example": "`ntc_8k2m4q`",
+    "group": "notice_id",
+    "ntype": 1
+   },
+   {
+    "name": "channel",
+    "type": "`push`, `email`, `slack`, `teams`, `google_chat`",
+    "req": "yes",
+    "example": "`slack`",
+    "group": "channel",
+    "ntype": 1
+   },
+   {
+    "name": "target",
+    "type": "text: device id, email address, Slack user or channel id, Teams conversation id",
+    "req": "yes",
+    "example": "`U04ABC123`",
+    "group": "target",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`queued`, `sent`, `failed`, `skipped_person_off`, `skipped_org_off`, `skipped_no_target`, `held_for_digest`",
+    "req": "yes",
+    "example": "`sent`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "attempts",
+    "type": "int, 0 to 3",
+    "req": "yes",
+    "example": "1",
+    "group": "attempts",
+    "ntype": 1
+   },
+   {
+    "name": "provider_message_id",
+    "type": "text",
+    "req": "no",
+    "example": "`1702807200.000100` (Slack message time stamp)",
+    "group": "provider_message_id",
+    "ntype": 1
+   },
+   {
+    "name": "error_code",
+    "type": "text",
+    "req": "no",
+    "example": "`channel_not_found`",
+    "group": "error_code",
+    "ntype": 1
+   },
+   {
+    "name": "sent_at",
+    "type": "instant",
+    "req": "no",
+    "example": "`2026-11-17T09:00:02+01:00`",
+    "group": "sent_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "notice_preference",
+  "holds": "person, group, channel, on, rhythm, updated at (notifications.md:317)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `notice_preference`",
+  "cites": [
+   [
+    "notifications",
+    "317"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`notice_preference`; no migration yet",
+  "area": "notifications",
+  "prefix": "npf_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`npf_cam_comp_mail`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_aurore01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "person_id",
+    "type": "id of `person`",
+    "req": "yes",
+    "example": "`per_camille`",
+    "group": "person_id",
+    "ntype": 1
+   },
+   {
+    "name": "group",
+    "type": "as `notice.group`, without `security`",
+    "req": "yes",
+    "example": "`company`",
+    "group": "group",
+    "ntype": 1
+   },
+   {
+    "name": "channel",
+    "type": "`push`, `email`, `slack`, `teams`, `google_chat`",
+    "req": "yes",
+    "example": "`email`",
+    "group": "channel",
+    "ntype": 1
+   },
+   {
+    "name": "on",
+    "type": "bool",
+    "req": "yes",
+    "example": "false",
+    "group": "on",
+    "ntype": 1
+   },
+   {
+    "name": "rhythm",
+    "type": "`immediate`, `daily`, `weekly`",
+    "req": "yes",
+    "example": "`immediate`",
+    "group": "rhythm",
+    "ntype": 1
+   },
+   {
+    "name": "updated_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "`2026-11-17T10:02:00+01:00`",
+    "group": "updated_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "item_receipt",
+  "holds": "PO, number, received on, memo, recorded by, document (procurement.md:292)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `item_receipt`",
+  "cites": [
+   [
+    "procurement",
+    "292"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`item_receipt`; no migration yet",
+  "area": "procurement",
+  "prefix": "rcv_",
+  "fields": [
+   {
+    "name": "po_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "po_id (yes)"
+   },
+   {
+    "name": "number",
+    "type": "yes, \"LUM-RC-0001\"",
+    "req": "",
+    "example": "",
+    "raw": "number (yes, \"LUM-RC-0001\")"
+   },
+   {
+    "name": "received_on",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "received_on (date, yes)"
+   },
+   {
+    "name": "memo",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "memo"
+   },
+   {
+    "name": "recorded_by",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "recorded_by (yes)"
+   },
+   {
+    "name": "document_id",
+    "type": "delivery note",
+    "req": "",
+    "example": "",
+    "raw": "document_id (delivery note)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "item_receipt_line",
+  "holds": "receipt, PO line, quantity (procurement.md:293)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `item_receipt_line`",
+  "cites": [
+   [
+    "procurement",
+    "293"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`item_receipt_line`; no migration yet",
+  "area": "procurement",
+  "prefix": "rcl_",
+  "fields": [
+   {
+    "name": "receipt_id (yes); po_line_id (yes); quantity_milli (yes",
+    "type": "person",
+    "req": "matching",
+    "example": "purchase_order_line",
+    "group": "receipt_id (yes); po_line_id (yes); quantity_milli (yes, 30000)",
+    "ntype": 2
+   },
+   {
+    "name": "30000)",
+    "type": "person",
+    "req": "matching",
+    "example": "purchase_order_line",
+    "group": "receipt_id (yes); po_line_id (yes); quantity_milli (yes, 30000)",
+    "ntype": 2
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "po_match",
+  "holds": "PO, subject, PO line, amount, source, reason, state, decided by (procurement.md:294)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `po_match`",
+  "cites": [
+   [
+    "procurement",
+    "294"
+   ]
+  ],
+  "agent": "the AI may propose a match (`source` `ai`, procurement.md:294)",
+  "table": "`po_match`; no migration yet",
+  "area": "procurement",
+  "prefix": "pom_",
+  "fields": [
+   {
+    "name": "po_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "po_id (yes)"
+   },
+   {
+    "name": "subject_type",
+    "type": "`bill`, `bill_line`, `movement`, yes",
+    "req": "",
+    "example": "",
+    "raw": "subject_type (`bill`, `bill_line`, `movement`, yes)"
+   },
+   {
+    "name": "subject_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "subject_id (yes)"
+   },
+   {
+    "name": "po_line_id",
+    "type": "bill lines only",
+    "req": "",
+    "example": "",
+    "raw": "po_line_id (bill lines only)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes)"
+   },
+   {
+    "name": "source",
+    "type": "`rule`, `ai`, `person`, yes",
+    "req": "",
+    "example": "",
+    "raw": "source (`rule`, `ai`, `person`, yes)"
+   },
+   {
+    "name": "reason",
+    "type": "yes, \"PO number on the bill\"",
+    "req": "",
+    "example": "",
+    "raw": "reason (yes, \"PO number on the bill\")"
+   },
+   {
+    "name": "state",
+    "type": "`proposed`, `confirmed`, `rejected`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`proposed`, `confirmed`, `rejected`, yes)"
+   },
+   {
+    "name": "decided_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "decided_by"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "purchase_order",
+  "holds": "number, entity, supplier, request, owner, name, currency, amount, state, receipt state, source, payment terms, dates, three way match (procurement.md:289)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `purchase_order`",
+  "cites": [
+   [
+    "procurement",
+    "289"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`purchase_order`; no migration yet",
+  "area": "procurement",
+  "prefix": "pur_",
+  "fields": [
+   {
+    "name": "number",
+    "type": "text, yes, \"AUR-PO-0001\", unique per organisation",
+    "req": "",
+    "example": "",
+    "raw": "number (text, yes, \"AUR-PO-0001\", unique per organisation)"
+   },
+   {
+    "name": "entity_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "entity_id (yes)"
+   },
+   {
+    "name": "supplier_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "supplier_id (yes)"
+   },
+   {
+    "name": "request_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "request_id"
+   },
+   {
+    "name": "owner_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "owner_id (yes)"
+   },
+   {
+    "name": "name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "name"
+   },
+   {
+    "name": "memo",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "memo"
+   },
+   {
+    "name": "currency",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "currency (yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes)"
+   },
+   {
+    "name": "state",
+    "type": "`open`, `partially_billed`, `fully_billed`, `closed`, `ended`, `archived`, yes, computed for the billed values",
+    "req": "",
+    "example": "",
+    "raw": "state (`open`, `partially_billed`, `fully_billed`, `closed`, `ended`, `archived`, yes, computed for the billed values)"
+   },
+   {
+    "name": "receipt_state",
+    "type": "`not_received`, `partially_received`, `fully_received`, `over_received`, yes, computed",
+    "req": "",
+    "example": "",
+    "raw": "receipt_state (`not_received`, `partially_received`, `fully_received`, `over_received`, yes, computed)"
+   },
+   {
+    "name": "source",
+    "type": "`tramp`, `issued`, `import`, `accounting`, `interface`, yes",
+    "req": "",
+    "example": "",
+    "raw": "source (`tramp`, `issued`, `import`, `accounting`, `interface`, yes)"
+   },
+   {
+    "name": "external_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "external_id"
+   },
+   {
+    "name": "accounting_id",
+    "type": "the software's id",
+    "req": "",
+    "example": "",
+    "raw": "accounting_id (the software's id)"
+   },
+   {
+    "name": "revision",
+    "type": "int, yes, 1",
+    "req": "",
+    "example": "",
+    "raw": "revision (int, yes, 1)"
+   },
+   {
+    "name": "payment_terms_days",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "payment_terms_days"
+   },
+   {
+    "name": "promise_date",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "promise_date"
+   },
+   {
+    "name": "spend_start",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "spend_start, spend_end"
+   },
+   {
+    "name": "spend_end",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "spend_start, spend_end"
+   },
+   {
+    "name": "bill_to",
+    "type": "address and contact",
+    "req": "",
+    "example": "",
+    "raw": "bill_to, ship_to (address and contact)"
+   },
+   {
+    "name": "ship_to",
+    "type": "address and contact",
+    "req": "",
+    "example": "",
+    "raw": "bill_to, ship_to (address and contact)"
+   },
+   {
+    "name": "three_way_match",
+    "type": "bool, yes",
+    "req": "",
+    "example": "",
+    "raw": "three_way_match (bool, yes)"
+   },
+   {
+    "name": "blanket",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "blanket (bool)"
+   },
+   {
+    "name": "blanket_id",
+    "type": "`pur_` of the blanket, for a release",
+    "req": "",
+    "example": "",
+    "raw": "blanket_id (`pur_` of the blanket, for a release)"
+   },
+   {
+    "name": "no_auto_close",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "no_auto_close (bool)"
+   },
+   {
+    "name": "sent_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "sent_at, sent_by"
+   },
+   {
+    "name": "sent_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "sent_at, sent_by"
+   },
+   {
+    "name": "closed_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "closed_at, archived_at"
+   },
+   {
+    "name": "archived_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "closed_at, archived_at"
+   },
+   {
+    "name": "custom",
+    "type": "fields (jsonb)",
+    "req": "",
+    "example": "",
+    "raw": "custom fields (jsonb)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "purchase_order_line",
+  "holds": "PO, position, description, quantity, unit price, amount, goods flag, dates, accrual cadence, saving (procurement.md:290)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `purchase_order_line`",
+  "cites": [
+   [
+    "procurement",
+    "290"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`purchase_order_line`; no migration yet",
+  "area": "procurement",
+  "prefix": "pul_",
+  "fields": [
+   {
+    "name": "po_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "po_id (yes)"
+   },
+   {
+    "name": "position",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "position (yes)"
+   },
+   {
+    "name": "description",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "description (yes)"
+   },
+   {
+    "name": "quantity_milli",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "quantity_milli (yes)"
+   },
+   {
+    "name": "unit_price",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "unit_price (Money, yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, computed",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, computed)"
+   },
+   {
+    "name": "is_goods",
+    "type": "bool: quantity is received, yes",
+    "req": "",
+    "example": "",
+    "raw": "is_goods (bool: quantity is received, yes)"
+   },
+   {
+    "name": "start_date",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "start_date, end_date"
+   },
+   {
+    "name": "end_date",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "start_date, end_date"
+   },
+   {
+    "name": "accrual_cadence",
+    "type": "`monthly`, `quarterly`, no; read by month-end-close.md CLOSE-16 for a dated line",
+    "req": "",
+    "example": "",
+    "raw": "accrual_cadence (`monthly`, `quarterly`, no; read by month-end-close.md CLOSE-16 for a dated line)"
+   },
+   {
+    "name": "saving_kind",
+    "type": "`price_reduction`, `bundle`, `early_payment`",
+    "req": "",
+    "example": "",
+    "raw": "saving_kind (`price_reduction`, `bundle`, `early_payment`)"
+   },
+   {
+    "name": "saving",
+    "type": "Money",
+    "req": "",
+    "example": "",
+    "raw": "saving (Money)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "customer",
+  "holds": "name, display name, VAT and company numbers, VAT treatment, addresses, language, terms, known payer IBANs, accounting ref, state (receivables.md:295)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `customer`",
+  "cites": [
+   [
+    "receivables",
+    "295"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`customer`; no migration yet",
+  "area": "receivables",
+  "prefix": "cus_",
+  "fields": [
+   {
+    "name": "name",
+    "type": "text, yes, \"Atelier Verhaegen SRL\", unique per entity, case ignored",
+    "req": "",
+    "example": "",
+    "raw": "name (text, yes, \"Atelier Verhaegen SRL\", unique per entity, case ignored)"
+   },
+   {
+    "name": "display_name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "display_name"
+   },
+   {
+    "name": "vat_number",
+    "type": "text, \"BE0412345678\"",
+    "req": "",
+    "example": "",
+    "raw": "vat_number (text, \"BE0412345678\")"
+   },
+   {
+    "name": "company_number",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "company_number"
+   },
+   {
+    "name": "vat_treatment",
+    "type": "`standard`, `reverse_charge`, `exempt`, `outside_eu`, yes",
+    "req": "",
+    "example": "",
+    "raw": "vat_treatment (`standard`, `reverse_charge`, `exempt`, `outside_eu`, yes)"
+   },
+   {
+    "name": "exemption_reason",
+    "type": "text, yes when exempt",
+    "req": "",
+    "example": "",
+    "raw": "exemption_reason (text, yes when exempt)"
+   },
+   {
+    "name": "billing_address",
+    "type": "jsonb",
+    "req": "",
+    "example": "",
+    "raw": "billing_address, shipping_address (jsonb)"
+   },
+   {
+    "name": "shipping_address",
+    "type": "jsonb",
+    "req": "",
+    "example": "",
+    "raw": "billing_address, shipping_address (jsonb)"
+   },
+   {
+    "name": "language",
+    "type": "`fr`, `nl`, `en`, yes",
+    "req": "",
+    "example": "",
+    "raw": "language (`fr`, `nl`, `en`, yes)"
+   },
+   {
+    "name": "terms_days",
+    "type": "int",
+    "req": "",
+    "example": "",
+    "raw": "terms_days (int)"
+   },
+   {
+    "name": "default_cc",
+    "type": "text[]",
+    "req": "",
+    "example": "",
+    "raw": "default_cc (text[])"
+   },
+   {
+    "name": "known_payer_ibans",
+    "type": "text[]",
+    "req": "",
+    "example": "",
+    "raw": "known_payer_ibans (text[])"
+   },
+   {
+    "name": "accounting_ref",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "accounting_ref (text)"
+   },
+   {
+    "name": "state",
+    "type": "`active`, `archived`",
+    "req": "",
+    "example": "",
+    "raw": "state (`active`, `archived`)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "customer_payment",
+  "holds": "customer, movement, source, amount, received on, unapplied, payer name and IBAN, references, state, skip reason (receivables.md:302)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `customer_payment`",
+  "cites": [
+   [
+    "receivables",
+    "302"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`customer_payment`; no migration yet",
+  "area": "receivables",
+  "prefix": "cpy_",
+  "fields": [
+   {
+    "name": "customer_id",
+    "type": "nullable until known",
+    "req": "",
+    "example": "",
+    "raw": "customer_id (nullable until known)"
+   },
+   {
+    "name": "movement_id",
+    "type": "nullable: null for a hand-recorded payment until tied",
+    "req": "",
+    "example": "",
+    "raw": "movement_id (nullable: null for a hand-recorded payment until tied)"
+   },
+   {
+    "name": "source",
+    "type": "`bank_feed`, `stripe`, `by_hand`, yes",
+    "req": "",
+    "example": "",
+    "raw": "source (`bank_feed`, `stripe`, `by_hand`, yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes)"
+   },
+   {
+    "name": "received_on",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "received_on (date, yes)"
+   },
+   {
+    "name": "unapplied",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "unapplied (Money, yes)"
+   },
+   {
+    "name": "payer_name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "payer_name"
+   },
+   {
+    "name": "payer_iban",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "payer_iban"
+   },
+   {
+    "name": "reference",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "reference (text)"
+   },
+   {
+    "name": "structured_reference",
+    "type": "12 digits",
+    "req": "",
+    "example": "",
+    "raw": "structured_reference (12 digits)"
+   },
+   {
+    "name": "state",
+    "type": "`unapplied`, `partly_applied`, `applied`, `skipped`, `returned`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`unapplied`, `partly_applied`, `applied`, `skipped`, `returned`, yes)"
+   },
+   {
+    "name": "skip_reason",
+    "type": "`return`, `reversal`, `chargeback`, `refund`",
+    "req": "",
+    "example": "",
+    "raw": "skip_reason (`return`, `reversal`, `chargeback`, `refund`)"
+   },
+   {
+    "name": "stripe_payment_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "stripe_payment_id"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "invoice",
+  "holds": "customer, contact, number, series, dates, currency, totals, open amount, state, structured reference, PDF and UBL file keys, sync state (receivables.md:300)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `invoice`",
+  "cites": [
+   [
+    "receivables",
+    "300"
+   ]
+  ],
+  "agent": "an `ai_proposal` may name it as its subject (ai-agents.md:377)",
+  "table": "`invoice`; no migration yet",
+  "area": "receivables",
+  "prefix": "inv_",
+  "fields": [
+   {
+    "name": "customer_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "customer_id, contact_id (yes)"
+   },
+   {
+    "name": "contact_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "customer_id, contact_id (yes)"
+   },
+   {
+    "name": "number",
+    "type": "text, null while draft, unique per entity, \"AUR-2026-0042\"",
+    "req": "",
+    "example": "",
+    "raw": "number (text, null while draft, unique per entity, \"AUR-2026-0042\")"
+   },
+   {
+    "name": "series_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "series_id"
+   },
+   {
+    "name": "po_number",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "po_number"
+   },
+   {
+    "name": "terms_days",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "terms_days"
+   },
+   {
+    "name": "invoice_date",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "invoice_date, due_date (date, yes)"
+   },
+   {
+    "name": "due_date",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "invoice_date, due_date (date, yes)"
+   },
+   {
+    "name": "currency",
+    "type": "yes, ISO code, `EUR` until Q6; Money of multi-entity.md",
+    "req": "",
+    "example": "",
+    "raw": "currency (yes, ISO code, `EUR` until Q6; Money of multi-entity.md)"
+   },
+   {
+    "name": "subtotal",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "subtotal, vat_total, total, open_amount (Money, yes)"
+   },
+   {
+    "name": "vat_total",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "subtotal, vat_total, total, open_amount (Money, yes)"
+   },
+   {
+    "name": "total",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "subtotal, vat_total, total, open_amount (Money, yes)"
+   },
+   {
+    "name": "open_amount",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "subtotal, vat_total, total, open_amount (Money, yes)"
+   },
+   {
+    "name": "state",
+    "type": "`draft`, `scheduled`, `open`, `paid`, `paid_elsewhere`, `void`, `written_off`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`draft`, `scheduled`, `open`, `paid`, `paid_elsewhere`, `void`, `written_off`, yes)"
+   },
+   {
+    "name": "structured_reference",
+    "type": "12 digits, set at finalise, unique per entity",
+    "req": "",
+    "example": "",
+    "raw": "structured_reference (12 digits, set at finalise, unique per entity)"
+   },
+   {
+    "name": "payment_methods",
+    "type": "`transfer`, `card`",
+    "req": "",
+    "example": "",
+    "raw": "payment_methods (`transfer`, `card`)"
+   },
+   {
+    "name": "cc",
+    "type": "text[]",
+    "req": "",
+    "example": "",
+    "raw": "cc (text[])"
+   },
+   {
+    "name": "memo",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "memo, footer"
+   },
+   {
+    "name": "footer",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "memo, footer"
+   },
+   {
+    "name": "sent_message_id",
+    "type": "the `outside_message` sent",
+    "req": "",
+    "example": "",
+    "raw": "sent_message_id (the `outside_message` sent)"
+   },
+   {
+    "name": "sent_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "sent_at, sent_by"
+   },
+   {
+    "name": "sent_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "sent_at, sent_by"
+   },
+   {
+    "name": "reminders_paused",
+    "type": "bool",
+    "req": "",
+    "example": "",
+    "raw": "reminders_paused (bool)"
+   },
+   {
+    "name": "source",
+    "type": "`form`, `upload`, `mail`, `import`, `schedule`, `accounting`",
+    "req": "",
+    "example": "",
+    "raw": "source (`form`, `upload`, `mail`, `import`, `schedule`, `accounting`)"
+   },
+   {
+    "name": "source_document_ids",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "source_document_ids"
+   },
+   {
+    "name": "billing_schedule_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "billing_schedule_id"
+   },
+   {
+    "name": "pdf_file_key",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "pdf_file_key"
+   },
+   {
+    "name": "ubl_file_key",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "ubl_file_key"
+   },
+   {
+    "name": "payment_link_token_sha256",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "payment_link_token_sha256"
+   },
+   {
+    "name": "created_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "created_by"
+   },
+   {
+    "name": "sync_state",
+    "type": "`not_ready`, `ready`, `synced`, `failed` , sync_error",
+    "req": "",
+    "example": "",
+    "raw": "sync_state (`not_ready`, `ready`, `synced`, `failed`), sync_error"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "payment_application",
+  "holds": "from (type and id), invoice, amount, state, rule, proposed by, confirmed by, removed by and at (receivables.md:303)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `payment_application`",
+  "cites": [
+   [
+    "receivables",
+    "303"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`payment_application`; no migration yet",
+  "area": "receivables",
+  "prefix": "cpa_",
+  "fields": [
+   {
+    "name": "from_type",
+    "type": "`payment`, `credit_note`, yes",
+    "req": "",
+    "example": "",
+    "raw": "from_type (`payment`, `credit_note`, yes)"
+   },
+   {
+    "name": "from_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "from_id (yes)"
+   },
+   {
+    "name": "invoice_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "invoice_id (yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes)"
+   },
+   {
+    "name": "state",
+    "type": "`suggested`, `applied`, `removed`, `rejected`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`suggested`, `applied`, `removed`, `rejected`, yes)"
+   },
+   {
+    "name": "rule",
+    "type": "text, \"structured reference and amount\"",
+    "req": "",
+    "example": "",
+    "raw": "rule (text, \"structured reference and amount\")"
+   },
+   {
+    "name": "proposed_by",
+    "type": "`rule`, `person`",
+    "req": "",
+    "example": "",
+    "raw": "proposed_by (`rule`, `person`)"
+   },
+   {
+    "name": "confirmed_by",
+    "type": "person, null for a rule's sure application",
+    "req": "",
+    "example": "",
+    "raw": "confirmed_by (person, null for a rule's sure application)"
+   },
+   {
+    "name": "removed_by",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "removed_by, removed_at"
+   },
+   {
+    "name": "removed_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "removed_by, removed_at"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "pay_back",
+  "holds": "kind, state, payee, submitted by, merchant, amount, payout amount, purchase date, note, budget line, spend limit, payment order, dates, sync state (reimbursements.md:318)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `pay_back`",
+  "cites": [
+   [
+    "reimbursements",
+    "318"
+   ]
+  ],
+  "agent": "an `ai_proposal` may name it as its subject (ai-agents.md:377)",
+  "table": "`pay_back`; no migration yet",
+  "area": "reimbursements",
+  "prefix": "pb_",
+  "fields": [
+   {
+    "name": "kind",
+    "type": "`purchase`, `kilometres`, `daily_allowance`, yes",
+    "req": "",
+    "example": "",
+    "raw": "kind (`purchase`, `kilometres`, `daily_allowance`, yes)"
+   },
+   {
+    "name": "state",
+    "type": "`draft`, `pending`, `approved`, `in_batch`, `handed_to_bank_app`, `paid`, `paid_elsewhere`, `failed`, `rejected`, `cancelled`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`draft`, `pending`, `approved`, `in_batch`, `handed_to_bank_app`, `paid`, `paid_elsewhere`, `failed`, `rejected`, `cancelled`, yes)"
+   },
+   {
+    "name": "payee_person_id",
+    "type": "yes, `per_ines01`",
+    "req": "",
+    "example": "",
+    "raw": "payee_person_id (yes, `per_ines01`)"
+   },
+   {
+    "name": "submitted_by",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "submitted_by (yes)"
+   },
+   {
+    "name": "merchant",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "merchant (text)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes, 4680 EUR",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes, 4680 EUR)"
+   },
+   {
+    "name": "payout_amount",
+    "type": "Money, the euro estimate",
+    "req": "",
+    "example": "",
+    "raw": "payout_amount (Money, the euro estimate)"
+   },
+   {
+    "name": "rate_id",
+    "type": "`fxr_`  and rate_date of multi-entity.md's `fx_rate`",
+    "req": "",
+    "example": "",
+    "raw": "rate_id (`fxr_`) and rate_date of multi-entity.md's `fx_rate`"
+   },
+   {
+    "name": "purchase_date",
+    "type": "date, yes",
+    "req": "",
+    "example": "",
+    "raw": "purchase_date (date, yes)"
+   },
+   {
+    "name": "note",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "note"
+   },
+   {
+    "name": "budget_line_id",
+    "type": "plan against actual, budgets area",
+    "req": "",
+    "example": "",
+    "raw": "budget_line_id (plan against actual, budgets area)"
+   },
+   {
+    "name": "spend_limit_id",
+    "type": "`lim_`, the fund: its policy and approval route, budgets area",
+    "req": "",
+    "example": "",
+    "raw": "spend_limit_id (`lim_`, the fund: its policy and approval route, budgets area)"
+   },
+   {
+    "name": "the",
+    "type": "trip is read from `trip_link` of travel.md, never stored here",
+    "req": "",
+    "example": "",
+    "raw": "the trip is read from `trip_link` of travel.md, never stored here"
+   },
+   {
+    "name": "group_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "group_id"
+   },
+   {
+    "name": "source",
+    "type": "`form`, `photo`, `mail`, `personal_bank`, `recurring`, `interface`",
+    "req": "",
+    "example": "",
+    "raw": "source (`form`, `photo`, `mail`, `personal_bank`, `recurring`, `interface`)"
+   },
+   {
+    "name": "personal_bank_ref",
+    "type": "text, the picked payment's bank id only",
+    "req": "",
+    "example": "",
+    "raw": "personal_bank_ref (text, the picked payment's bank id only)"
+   },
+   {
+    "name": "payment_order_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "payment_order_id"
+   },
+   {
+    "name": "submitted_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "submitted_at, approved_at, paid_at (instants)"
+   },
+   {
+    "name": "approved_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "submitted_at, approved_at, paid_at (instants)"
+   },
+   {
+    "name": "paid_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "submitted_at, approved_at, paid_at (instants)"
+   },
+   {
+    "name": "accounting_date",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "accounting_date"
+   },
+   {
+    "name": "sync_state",
+    "type": "`not_ready`, `ready`, `synced`",
+    "req": "",
+    "example": "",
+    "raw": "sync_state (`not_ready`, `ready`, `synced`)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "pay_back_line",
+  "holds": "pay-back, amount, VAT, memo (reimbursements.md:319)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `pay_back_line`",
+  "cites": [
+   [
+    "reimbursements",
+    "319"
+   ]
+  ],
+  "agent": "the AI writes lines (reimbursements.md:319)",
+  "table": "`pay_back_line`; no migration yet",
+  "area": "reimbursements",
+  "prefix": "pbl_",
+  "fields": [
+   {
+    "name": "pay_back_id (yes); amount (Money",
+    "type": "employee, AI",
+    "req": "approvers, accountant",
+    "example": "uses `coding` and `coding_value` of accounting-coding.md, one coding per line",
+    "group": "pay_back_id (yes); amount (Money, yes); vat_amount (Money); memo",
+    "ntype": 2
+   },
+   {
+    "name": "yes); vat_amount (Money); memo",
+    "type": "employee, AI",
+    "req": "approvers, accountant",
+    "example": "uses `coding` and `coding_value` of accounting-coding.md, one coding per line",
+    "group": "pay_back_id (yes); amount (Money, yes); vat_amount (Money); memo",
+    "ntype": 2
+   }
+  ],
+  "how": "table-store"
+ },
+ {
+  "record": "payee_account",
+  "holds": "person, holder name, IBAN, country, currency, check, changed at (reimbursements.md:326)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `payee_account`",
+  "cites": [
+   [
+    "reimbursements",
+    "326"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`payee_account`; no migration yet",
+  "area": "reimbursements",
+  "prefix": "pya_",
+  "fields": [
+   {
+    "name": "person_id",
+    "type": "yes, one active per person",
+    "req": "",
+    "example": "",
+    "raw": "person_id (yes, one active per person)"
+   },
+   {
+    "name": "holder_name",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "holder_name (yes)"
+   },
+   {
+    "name": "iban",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "iban (yes)"
+   },
+   {
+    "name": "country",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "country (yes)"
+   },
+   {
+    "name": "currency",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "currency (yes)"
+   },
+   {
+    "name": "check",
+    "type": "`typed`, `bank_link`",
+    "req": "",
+    "example": "",
+    "raw": "check (`typed`, `bank_link`)"
+   },
+   {
+    "name": "changed_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "changed_at"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "payment_batch",
+  "holds": "rhythm, run date, paying account, state, kind, bill run, name, built by, released by, bank call (reimbursements.md:328)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `payment_batch`",
+  "cites": [
+   [
+    "reimbursements",
+    "328"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`payment_batch`; no migration yet",
+  "area": "reimbursements",
+  "prefix": "pbt_",
+  "fields": [
+   {
+    "name": "rhythm",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "rhythm"
+   },
+   {
+    "name": "run_date",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "run_date (yes)"
+   },
+   {
+    "name": "paying_account",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "paying_account (yes)"
+   },
+   {
+    "name": "state",
+    "type": "`open`, `handed_to_bank_app`, `done`",
+    "req": "",
+    "example": "",
+    "raw": "state (`open`, `handed_to_bank_app`, `done`)"
+   },
+   {
+    "name": "kind",
+    "type": "`pay_back`, `bill_run`, yes; `bill_run` serves bill-pay.md's payment runs",
+    "req": "",
+    "example": "",
+    "raw": "kind (`pay_back`, `bill_run`, yes; `bill_run` serves bill-pay.md's payment runs)"
+   },
+   {
+    "name": "name",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "name (text)"
+   },
+   {
+    "name": "built_by",
+    "type": "`per_`, or null for the batch job",
+    "req": "",
+    "example": "",
+    "raw": "built_by (`per_`, or null for the batch job)"
+   },
+   {
+    "name": "released_by",
+    "type": "`per_`",
+    "req": "",
+    "example": "",
+    "raw": "released_by (`per_`)"
+   },
+   {
+    "name": "bank_call",
+    "type": "`one`, `per_order`: one bank approval for the batch when the bank link allows it, else one per order",
+    "req": "",
+    "example": "",
+    "raw": "bank_call (`one`, `per_order`: one bank approval for the batch when the bank link allows it, else one per order)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "repayment",
+  "holds": "origin, person, amount, reason, state, structured reference, to IBAN, movements, attempts, sync state (reimbursements.md:330)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `repayment`",
+  "cites": [
+   [
+    "reimbursements",
+    "330"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`repayment`; no migration yet",
+  "area": "reimbursements",
+  "prefix": "rpy_",
+  "fields": [
+   {
+    "name": "origin_type",
+    "type": "`pay_back`, `movement`, yes; an expense's repayment has origin its movement",
+    "req": "",
+    "example": "",
+    "raw": "origin_type (`pay_back`, `movement`, yes; an expense's repayment has origin its movement)"
+   },
+   {
+    "name": "origin_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "origin_id (yes)"
+   },
+   {
+    "name": "person_id",
+    "type": "yes",
+    "req": "",
+    "example": "",
+    "raw": "person_id (yes)"
+   },
+   {
+    "name": "amount",
+    "type": "Money, yes, at most the origin's amount",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money, yes, at most the origin's amount)"
+   },
+   {
+    "name": "reason",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "reason"
+   },
+   {
+    "name": "state",
+    "type": "`requested`, `awaiting_payment`, `repaying_by_hand`, `partly_paid`, `repaid`, `failed`, `cancelled`, yes",
+    "req": "",
+    "example": "",
+    "raw": "state (`requested`, `awaiting_payment`, `repaying_by_hand`, `partly_paid`, `repaid`, `failed`, `cancelled`, yes)"
+   },
+   {
+    "name": "structured_reference",
+    "type": "12 digits, yes",
+    "req": "",
+    "example": "",
+    "raw": "structured_reference (12 digits, yes)"
+   },
+   {
+    "name": "to_iban",
+    "type": "the entity's receiving account, yes",
+    "req": "",
+    "example": "",
+    "raw": "to_iban (the entity's receiving account, yes)"
+   },
+   {
+    "name": "movement_ids",
+    "type": "incoming movements matched, several for a partial payment",
+    "req": "",
+    "example": "",
+    "raw": "movement_ids (incoming movements matched, several for a partial payment)"
+   },
+   {
+    "name": "attempts",
+    "type": "int",
+    "req": "",
+    "example": "",
+    "raw": "attempts (int)"
+   },
+   {
+    "name": "sync_state",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "sync_state"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "department",
+  "holds": "name, cost centre code, archived at, source (security-roles.md:387)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `department`",
+  "cites": [
+   [
+    "security-roles",
+    "387"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`department`; no migration yet",
+  "area": "security-roles",
+  "prefix": "dep_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: `id`"
+   },
+   {
+    "name": "organisation_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`organisation_id`"
+   },
+   {
+    "name": "name",
+    "type": "required, unique, \"Operations\"",
+    "req": "",
+    "example": "",
+    "raw": "`name` (required, unique, \"Operations\")"
+   },
+   {
+    "name": "cost_centre_code",
+    "type": "text, nullable; a value of the coding list, spine 7",
+    "req": "",
+    "example": "",
+    "raw": "`cost_centre_code` (text, nullable; a value of the coding list, spine 7)"
+   },
+   {
+    "name": "archived_at",
+    "type": "nullable",
+    "req": "",
+    "example": "",
+    "raw": "`archived_at` (nullable)"
+   },
+   {
+    "name": "source",
+    "type": "`hand`, `scim`, `hr` . No delete",
+    "req": "",
+    "example": "",
+    "raw": "`source` (`hand`, `scim`, `hr`). No delete"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "location",
+  "holds": "entity, name, archived at, source (security-roles.md:390)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `location`",
+  "cites": [
+   [
+    "security-roles",
+    "390"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`location`; no migration yet",
+  "area": "security-roles",
+  "prefix": "loc_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: `id`"
+   },
+   {
+    "name": "organisation_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`organisation_id`"
+   },
+   {
+    "name": "entity_id",
+    "type": "required",
+    "req": "",
+    "example": "",
+    "raw": "`entity_id` (required)"
+   },
+   {
+    "name": "name",
+    "type": "required, \"Lumen, Namur\"",
+    "req": "",
+    "example": "",
+    "raw": "`name` (required, \"Lumen, Namur\")"
+   },
+   {
+    "name": "archived_at",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`archived_at`"
+   },
+   {
+    "name": "source",
+    "type": ". Moving `entity_id` rewrites `home_entity_id` of its people in the same transaction",
+    "req": "",
+    "example": "",
+    "raw": "`source`. Moving `entity_id` rewrites `home_entity_id` of its people in the same transaction"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "role",
+  "holds": "name, description, kind, built in, base roles allowed, actions, fixed actions, scopable, created by (security-roles.md:378)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `role`",
+  "cites": [
+   [
+    "security-roles",
+    "378"
+   ]
+  ],
+  "agent": "an agent acts with a `role` (ai-agents.md:429)",
+  "table": "`role`; no migration yet",
+  "area": "security-roles",
+  "prefix": "rol_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: `id`"
+   },
+   {
+    "name": "organisation_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "`organisation_id`"
+   },
+   {
+    "name": "name",
+    "type": "text, required, unique, \"Centre bookkeeper\"",
+    "req": "",
+    "example": "",
+    "raw": "`name` (text, required, unique, \"Centre bookkeeper\")"
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "`description` (text)"
+   },
+   {
+    "name": "kind",
+    "type": "`base`, `add_on`",
+    "req": "",
+    "example": "",
+    "raw": "`kind` (`base`, `add_on`)"
+   },
+   {
+    "name": "built_in",
+    "type": "key or null: `owner`, `admin`, `employee`, `member`, `finance_lead`, `accountant`, `bookkeeper`, `it_admin`, `view_only_admin`, `accounts_payable`, `accounts_receivable`, `manager`, `assistant`, `guest`",
+    "req": "",
+    "example": "",
+    "raw": "`built_in` (key or null: `owner`, `admin`, `employee`, `member`, `finance_lead`, `accountant`, `bookkeeper`, `it_admin`, `view_only_admin`, `accounts_payable`, `accounts_receivable`, `manager`, `assistant`, `guest`)"
+   },
+   {
+    "name": "base_roles_allowed",
+    "type": "list, for an add-on",
+    "req": "",
+    "example": "",
+    "raw": "`base_roles_allowed` (list, for an add-on)"
+   },
+   {
+    "name": "actions",
+    "type": "list of contract actions, required",
+    "req": "",
+    "example": "",
+    "raw": "`actions` (list of contract actions, required)"
+   },
+   {
+    "name": "fixed_actions",
+    "type": "list; cannot be switched",
+    "req": "",
+    "example": "",
+    "raw": "`fixed_actions` (list; cannot be switched)"
+   },
+   {
+    "name": "scopable",
+    "type": "boolean; true only for custom roles, the built-in bookkeeper included",
+    "req": "",
+    "example": "",
+    "raw": "`scopable` (boolean; true only for custom roles, the built-in bookkeeper included)"
+   },
+   {
+    "name": "created_by",
+    "type": "`per_`",
+    "req": "",
+    "example": "",
+    "raw": "`created_by` (`per_`)"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "security_setting",
+  "holds": "sign-in methods by role, method exceptions, strict two step, invite expiry days, SCIM removal wait days (security-roles.md:393)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `security_setting`",
+  "cites": [
+   [
+    "security-roles",
+    "393"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`security_setting`; no migration yet",
+  "area": "security-roles",
+  "prefix": "secs_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: `methods_by_role` (object: role id → list of `email_code`, `google`, `microsoft`, `saml`)"
+   },
+   {
+    "name": "method_exceptions",
+    "type": "list of `per_`",
+    "req": "",
+    "example": "",
+    "raw": "`method_exceptions` (list of `per_`)"
+   },
+   {
+    "name": "strict_two_step",
+    "type": "boolean, default false",
+    "req": "",
+    "example": "",
+    "raw": "`strict_two_step` (boolean, default false)"
+   },
+   {
+    "name": "invite_expiry_days",
+    "type": "1 to 365",
+    "req": "",
+    "example": "",
+    "raw": "`invite_expiry_days` (1 to 365)"
+   },
+   {
+    "name": "scim_removal_wait_days",
+    "type": "0 to 365",
+    "req": "",
+    "example": "",
+    "raw": "`scim_removal_wait_days` (0 to 365)"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "session",
+  "holds": "id, expires at, token, created and updated at, IP address, user agent, user (server/migrations/0001_stores.sql:339)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, Better Auth's own table `session`, beside the stores (security-roles.md:346)",
+  "cites": [],
+  "agent": "`?` (DM-Q3)",
+  "table": "`session`; server/migrations/0001_stores.sql:339",
+  "area": null,
+  "prefix": null,
+  "fields": [],
+  "how": "none"
+ },
+ {
+  "record": "workbook",
+  "holds": "entity, name, owner, keep, session, current version, template, lock, dates (sheets.md:193)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `workbook`",
+  "cites": [
+   [
+    "sheets",
+    "193"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`workbook`; no migration yet",
+  "area": "sheets",
+  "prefix": "wb_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`wb_aurore13w01`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`org_demo01`",
+    "group": "organisation_id",
+    "ntype": 1
+   },
+   {
+    "name": "entity_id",
+    "type": "id, nullable",
+    "req": "no",
+    "example": "`ent_aurore01` (null when it spans entities)",
+    "group": "entity_id",
+    "ntype": 1
+   },
+   {
+    "name": "name",
+    "type": "text, 1 to 120",
+    "req": "yes",
+    "example": "\"Aurore 13-week cash\"",
+    "group": "name",
+    "ntype": 1
+   },
+   {
+    "name": "owner_id",
+    "type": "id of `person`",
+    "req": "yes",
+    "example": "`per_marc01`",
+    "group": "owner_id",
+    "ntype": 1
+   },
+   {
+    "name": "keep",
+    "type": "enum `kept`, `session_only`",
+    "req": "yes",
+    "example": "`kept`",
+    "group": "keep",
+    "ntype": 1
+   },
+   {
+    "name": "session_id",
+    "type": "text, nullable",
+    "req": "only for `session_only`",
+    "example": "the sign-in session it dies with",
+    "group": "session_id",
+    "ntype": 1
+   },
+   {
+    "name": "current_version_id",
+    "type": "id of `workbook_version`",
+    "req": "yes",
+    "example": "`wbv_aur13w003`",
+    "group": "current_version_id",
+    "ntype": 1
+   },
+   {
+    "name": "template",
+    "type": "enum `blank`, `upload`, `cash_13_weeks`, `operating_model`, `supplier_spend`, `budget_vs_actual`, `month_end_checks`",
+    "req": "yes",
+    "example": "`cash_13_weeks`",
+    "group": "template",
+    "ntype": 1
+   },
+   {
+    "name": "lock_person_id",
+    "type": "id, instant; nullable",
+    "req": "no",
+    "example": "`per_marc01`, `2026-11-17T10:15:00+01:00`",
+    "group": "lock_person_id, lock_until",
+    "ntype": 2
+   },
+   {
+    "name": "lock_until",
+    "type": "id, instant; nullable",
+    "req": "no",
+    "example": "`per_marc01`, `2026-11-17T10:15:00+01:00`",
+    "group": "lock_person_id, lock_until",
+    "ntype": 2
+   },
+   {
+    "name": "created_at",
+    "type": "instants",
+    "req": "first two yes",
+    "example": "",
+    "group": "created_at, updated_at, deleted_at",
+    "ntype": 3
+   },
+   {
+    "name": "updated_at",
+    "type": "instants",
+    "req": "first two yes",
+    "example": "",
+    "group": "created_at, updated_at, deleted_at",
+    "ntype": 3
+   },
+   {
+    "name": "deleted_at",
+    "type": "instants",
+    "req": "first two yes",
+    "example": "",
+    "group": "created_at, updated_at, deleted_at",
+    "ntype": 3
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "workbook_link",
+  "holds": "workbook, tab name, dataset, filters, columns, flags, refreshed at (sheets.md:242)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `workbook_link`",
+  "cites": [
+   [
+    "sheets",
+    "242"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`workbook_link`; no migration yet",
+  "area": "sheets",
+  "prefix": "wbl_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbl_aurmv01`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "organisation_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbl_aurmv01`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "workbook_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbl_aurmv01`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "tab_name",
+    "type": "text",
+    "req": "yes",
+    "example": "\"Movements\"",
+    "group": "tab_name",
+    "ntype": 1
+   },
+   {
+    "name": "dataset",
+    "type": "enum of the REP-07 catalogue: `movement`, `bill`, `document`, `supplier`, `budget_line`, `cash_forecast`",
+    "req": "yes",
+    "example": "`movement`",
+    "group": "dataset",
+    "ntype": 1
+   },
+   {
+    "name": "filters",
+    "type": "json: entity ids, from, to, other filters of the dataset",
+    "req": "yes",
+    "example": "`{ \"entityIds\": [\"ent_aurore01\"], \"from\": \"2026-10-01\", \"to\": \"2026-10-31\" }`",
+    "group": "filters",
+    "ntype": 1
+   },
+   {
+    "name": "columns",
+    "type": "text[]",
+    "req": "yes",
+    "example": "`[\"date\",\"counterparty\",\"amount\",\"document_state\"]`",
+    "group": "columns",
+    "ntype": 1
+   },
+   {
+    "name": "flags",
+    "type": "text[] of `document_missing`, `paid_twice`, `uncertain_pair`",
+    "req": "no",
+    "example": "`[\"document_missing\"]`",
+    "group": "flags",
+    "ntype": 1
+   },
+   {
+    "name": "refreshed_at",
+    "type": "instant, nullable",
+    "req": "no",
+    "example": "",
+    "group": "refreshed_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "workbook_turn",
+  "holds": "workbook, person, mode, request, base version, plan, steps, state, result version, confidence, start and end (sheets.md:256)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `workbook_turn`",
+  "cites": [
+   [
+    "sheets",
+    "256"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`workbook_turn`; no migration yet",
+  "area": "sheets",
+  "prefix": "wbt_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbt_aur13w002`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "organisation_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbt_aur13w002`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "workbook_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbt_aur13w002`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "person_id",
+    "type": "id of `person`",
+    "req": "yes",
+    "example": "`per_marc01`",
+    "group": "person_id",
+    "ntype": 1
+   },
+   {
+    "name": "mode",
+    "type": "enum `plan`, `build`, `formula`, `check` (a question is an `ask_turn` of dashboards.md)",
+    "req": "yes",
+    "example": "`build`",
+    "group": "mode",
+    "ntype": 1
+   },
+   {
+    "name": "request",
+    "type": "text, at most 4,000 characters",
+    "req": "yes",
+    "example": "\"13-week cash for Aurore from today\"",
+    "group": "request",
+    "ntype": 1
+   },
+   {
+    "name": "base_version_id",
+    "type": "id",
+    "req": "yes",
+    "example": "the version the turn started from",
+    "group": "base_version_id",
+    "ntype": 1
+   },
+   {
+    "name": "plan",
+    "type": "json: tabs, assumptions, alternatives, recommendation",
+    "req": "no",
+    "example": "",
+    "group": "plan",
+    "ntype": 1
+   },
+   {
+    "name": "steps",
+    "type": "json list: operation, cells, result (ok, refused with reason, error), model, code (for a code run), web source (url)",
+    "req": "yes",
+    "example": "",
+    "group": "steps",
+    "ntype": 1
+   },
+   {
+    "name": "sent",
+    "type": "json: provider, model per task, cell count, file ids",
+    "req": "yes",
+    "example": "`{ \"cells\": 40, \"files\": [] }`",
+    "group": "sent",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "enum `running`, `ready`, `accepted`, `undone`, `failed`, `cancelled`",
+    "req": "yes",
+    "example": "`accepted`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "result_version_id",
+    "type": "id, nullable",
+    "req": "when accepted",
+    "example": "",
+    "group": "result_version_id",
+    "ntype": 1
+   },
+   {
+    "name": "confidence",
+    "type": "number 0 to 1, nullable",
+    "req": "no",
+    "example": "spine section 9",
+    "group": "confidence",
+    "ntype": 1
+   },
+   {
+    "name": "started_at",
+    "type": "instants",
+    "req": "first yes",
+    "example": "",
+    "group": "started_at, ended_at",
+    "ntype": 2
+   },
+   {
+    "name": "ended_at",
+    "type": "instants",
+    "req": "first yes",
+    "example": "",
+    "group": "started_at, ended_at",
+    "ntype": 2
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "workbook_version",
+  "holds": "workbook, number, content key, source, turn, author, summary, cell count (sheets.md:211)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `workbook_version`",
+  "cites": [
+   [
+    "sheets",
+    "211"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`workbook_version`; no migration yet",
+  "area": "sheets",
+  "prefix": "wbv_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbv_aur13w003`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "organisation_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbv_aur13w003`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "workbook_id",
+    "type": "ids",
+    "req": "yes",
+    "example": "`wbv_aur13w003`",
+    "group": "id, organisation_id, workbook_id",
+    "ntype": 3
+   },
+   {
+    "name": "number",
+    "type": "integer from 1",
+    "req": "yes",
+    "example": "3",
+    "group": "number",
+    "ntype": 1
+   },
+   {
+    "name": "content_key",
+    "type": "text, file-store key `<organisation>/<workbook>/<version>.json`",
+    "req": "yes",
+    "example": "the engine's workbook snapshot",
+    "group": "content_key",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "enum `person`, `ai_turn`, `upload`, `restore`",
+    "req": "yes",
+    "example": "`ai_turn`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "turn_id",
+    "type": "id of `workbook_turn`, nullable",
+    "req": "when source is `ai_turn`",
+    "example": "`wbt_aur13w002`",
+    "group": "turn_id",
+    "ntype": 1
+   },
+   {
+    "name": "author_id",
+    "type": "id of `person`",
+    "req": "yes",
+    "example": "the person who saved or accepted",
+    "group": "author_id",
+    "ntype": 1
+   },
+   {
+    "name": "summary",
+    "type": "text",
+    "req": "yes",
+    "example": "\"Added tab Weeks, 13 columns, 41 formulas\"",
+    "group": "summary",
+    "ntype": 1
+   },
+   {
+    "name": "cell_count",
+    "type": "integer",
+    "req": "yes",
+    "example": "1,240",
+    "group": "cell_count",
+    "ntype": 1
+   },
+   {
+    "name": "created_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "",
+    "group": "created_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "trip",
+  "holds": "entity, traveller, guest, name, purpose, dates, destinations, state, source, purchase request, refundable, created by, acts for (travel.md:212)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `trip`",
+  "cites": [
+   [
+    "travel",
+    "212"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`trip`; no migration yet",
+  "area": "travel",
+  "prefix": "trp_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`trp_lyon2611`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ent_aurore1`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "entity_id",
+    "type": "id",
+    "req": "yes",
+    "example": "`ent_aurore1`",
+    "group": "organisation_id, entity_id",
+    "ntype": 2
+   },
+   {
+    "name": "traveller_person_id",
+    "type": "`per_` id (a person, or a person with the `guest` role)",
+    "req": "one of the two",
+    "example": "`per_julien01`",
+    "group": "traveller_person_id",
+    "ntype": 1
+   },
+   {
+    "name": "guest_name",
+    "type": "text",
+    "req": "one of the two (a guest with no account)",
+    "example": "",
+    "group": "guest_name, guest_email",
+    "ntype": 2
+   },
+   {
+    "name": "guest_email",
+    "type": "text",
+    "req": "one of the two (a guest with no account)",
+    "example": "",
+    "group": "guest_name, guest_email",
+    "ntype": 2
+   },
+   {
+    "name": "name",
+    "type": "text",
+    "req": "yes",
+    "example": "Lyon training",
+    "group": "name",
+    "ntype": 1
+   },
+   {
+    "name": "purpose",
+    "type": "text",
+    "req": "no",
+    "example": "Supplier training",
+    "group": "purpose",
+    "ntype": 1
+   },
+   {
+    "name": "start_date",
+    "type": "date",
+    "req": "yes",
+    "example": "2026-11-24, 2026-11-26",
+    "group": "start_date, end_date",
+    "ntype": 2
+   },
+   {
+    "name": "end_date",
+    "type": "date",
+    "req": "yes",
+    "example": "2026-11-24, 2026-11-26",
+    "group": "start_date, end_date",
+    "ntype": 2
+   },
+   {
+    "name": "destinations",
+    "type": "list of {city, country ISO}",
+    "req": "yes",
+    "example": "[{Lyon, FR}]",
+    "group": "destinations",
+    "ntype": 1
+   },
+   {
+    "name": "state",
+    "type": "`draft`, `upcoming`, `ongoing`, `completed`, `cancelled`",
+    "req": "yes",
+    "example": "`upcoming`",
+    "group": "state",
+    "ntype": 1
+   },
+   {
+    "name": "source",
+    "type": "`request`, `booking_email`, `person`",
+    "req": "yes",
+    "example": "`request`",
+    "group": "source",
+    "ntype": 1
+   },
+   {
+    "name": "purchase_request_id",
+    "type": "`prq_` id (procurement.md)",
+    "req": "no",
+    "example": "`prq_lyon2611`",
+    "group": "purchase_request_id",
+    "ntype": 1
+   },
+   {
+    "name": "refundable",
+    "type": "`yes`, `no`, `unknown`",
+    "req": "yes",
+    "example": "`yes`",
+    "group": "refundable",
+    "ntype": 1
+   },
+   {
+    "name": "created_by",
+    "type": "`per_` id",
+    "req": "yes, no",
+    "example": "",
+    "group": "created_by, acts_for_id",
+    "ntype": 2
+   },
+   {
+    "name": "acts_for_id",
+    "type": "`per_` id",
+    "req": "yes, no",
+    "example": "",
+    "group": "created_by, acts_for_id",
+    "ntype": 2
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "trip_link",
+  "holds": "trip, subject, segment, category and its source, linked by, reason, per diem exclusion, personal part (travel.md:234)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `trip_link`",
+  "cites": [
+   [
+    "travel",
+    "234"
+   ]
+  ],
+  "agent": "the AI may set the category (`category_source` `ai`, travel.md:234)",
+  "table": "`trip_link`; no migration yet",
+  "area": "travel",
+  "prefix": "tlk_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: trip_id (required)"
+   },
+   {
+    "name": "subject_type",
+    "type": "`movement`, `pay_back`, `bill` (required)",
+    "req": "",
+    "example": "",
+    "raw": "subject_type `movement`, `pay_back`, `bill` (required)"
+   },
+   {
+    "name": "subject_id",
+    "type": "required",
+    "req": "",
+    "example": "",
+    "raw": "subject_id (required)"
+   },
+   {
+    "name": "segment_id",
+    "type": "optional, a paid seat to its flight",
+    "req": "",
+    "example": "",
+    "raw": "segment_id (optional, a paid seat to its flight)"
+   },
+   {
+    "name": "category",
+    "type": "six values, required",
+    "req": "",
+    "example": "",
+    "raw": "category (six values, required)"
+   },
+   {
+    "name": "category_source",
+    "type": "`rule`, `ai`, `person`",
+    "req": "",
+    "example": "",
+    "raw": "category_source `rule`, `ai`, `person`"
+   },
+   {
+    "name": "linked_by",
+    "type": "`rule`, `person`",
+    "req": "",
+    "example": "",
+    "raw": "linked_by `rule`, `person`"
+   },
+   {
+    "name": "link_reason",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "link_reason (text)"
+   },
+   {
+    "name": "excluded_from_per_diem",
+    "type": "bool, default false",
+    "req": "",
+    "example": "",
+    "raw": "excluded_from_per_diem (bool, default false)"
+   },
+   {
+    "name": "personal_part",
+    "type": "Money, default 0). Unique (subject_type, subject_id : one subject sits on one trip. The spine's movement \"trip\" field and the trip of a pay-back are read from this link",
+    "req": "",
+    "example": "",
+    "raw": "personal_part (Money, default 0). Unique (subject_type, subject_id): one subject sits on one trip. The spine's movement \"trip\" field and the trip of a pay-back are read from this link"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "trip_segment",
+  "holds": "trip, kind, supplier, booking reference, start and end, places, fare class, refund terms, amount, booked on, document, intake mail, state (travel.md:231)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `trip_segment`",
+  "cites": [
+   [
+    "travel",
+    "231"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`trip_segment`; no migration yet",
+  "area": "travel",
+  "prefix": "tseg_",
+  "fields": [
+   {
+    "name": null,
+    "raw": "Fields: trip_id (required)"
+   },
+   {
+    "name": "kind",
+    "type": "`flight`, `hotel`, `car`, `rail`, `other` (required)",
+    "req": "",
+    "example": "",
+    "raw": "kind `flight`, `hotel`, `car`, `rail`, `other` (required)"
+   },
+   {
+    "name": "supplier_id",
+    "type": "`sup_`, when known",
+    "req": "",
+    "example": "",
+    "raw": "supplier_id (`sup_`, when known)"
+   },
+   {
+    "name": "booking_reference",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "booking_reference (text)"
+   },
+   {
+    "name": "start_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "start_at, end_at (instants)"
+   },
+   {
+    "name": "end_at",
+    "type": "instants",
+    "req": "",
+    "example": "",
+    "raw": "start_at, end_at (instants)"
+   },
+   {
+    "name": "start_place",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "start_place, end_place (text)"
+   },
+   {
+    "name": "end_place",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "start_place, end_place (text)"
+   },
+   {
+    "name": "fare_class",
+    "type": "text",
+    "req": "",
+    "example": "",
+    "raw": "fare_class (text)"
+   },
+   {
+    "name": "refund_terms",
+    "type": "`refundable`, `non_refundable`, `unknown`",
+    "req": "",
+    "example": "",
+    "raw": "refund_terms (`refundable`, `non_refundable`, `unknown`)"
+   },
+   {
+    "name": "amount",
+    "type": "Money",
+    "req": "",
+    "example": "",
+    "raw": "amount (Money)"
+   },
+   {
+    "name": "booked_on",
+    "type": "date",
+    "req": "",
+    "example": "",
+    "raw": "booked_on (date)"
+   },
+   {
+    "name": "document_id",
+    "type": "`doc_`, required: the booking email",
+    "req": "",
+    "example": "",
+    "raw": "document_id (`doc_`, required: the booking email)"
+   },
+   {
+    "name": "intake_mail_id",
+    "type": "extension.md's `intake_mail`, when it came by mail",
+    "req": "",
+    "example": "",
+    "raw": "intake_mail_id (extension.md's `intake_mail`, when it came by mail)"
+   },
+   {
+    "name": "state",
+    "type": "`confirmed`, `changed`, `cancelled`. Its verdicts are `policy_check` rows (expenses.md, subject_type `trip_segment`), overruled through `overrulePolicyCheck`",
+    "req": "",
+    "example": "",
+    "raw": "state `confirmed`, `changed`, `cancelled`. Its verdicts are `policy_check` rows (expenses.md, subject_type `trip_segment`), overruled through `overrulePolicyCheck`"
+   }
+  ],
+  "how": "heading-prose"
+ },
+ {
+  "record": "supplier_bank_account",
+  "holds": "supplier, IBAN, holder name, BIC, state, source, first and last paid on, first paid movement, holder check (vendors.md:301)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `supplier_bank_account`",
+  "cites": [
+   [
+    "vendors",
+    "301"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`supplier_bank_account`; no migration yet",
+  "area": "vendors",
+  "prefix": "sba_",
+  "fields": [
+   {
+    "name": "supplier_id",
+    "type": "required",
+    "req": "",
+    "example": "",
+    "raw": "supplier_id (required)"
+   },
+   {
+    "name": "iban",
+    "type": "required, `BE34 0019 9471 8821`",
+    "req": "",
+    "example": "",
+    "raw": "iban (required, `BE34 0019 9471 8821`)"
+   },
+   {
+    "name": "holder_name",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "holder_name"
+   },
+   {
+    "name": "bic",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "bic"
+   },
+   {
+    "name": "state",
+    "type": "`pending`, `approved`, `known`, `archived`, required",
+    "req": "",
+    "example": "",
+    "raw": "state (`pending`, `approved`, `known`, `archived`, required)"
+   },
+   {
+    "name": "source",
+    "type": "`bill`, `form`, `person`, `import`, `accounting`, `bank_seen`",
+    "req": "",
+    "example": "",
+    "raw": "source (`bill`, `form`, `person`, `import`, `accounting`, `bank_seen`)"
+   },
+   {
+    "name": "first_paid_on",
+    "type": "dates",
+    "req": "",
+    "example": "",
+    "raw": "first_paid_on, last_paid_on (dates)"
+   },
+   {
+    "name": "last_paid_on",
+    "type": "dates",
+    "req": "",
+    "example": "",
+    "raw": "first_paid_on, last_paid_on (dates)"
+   },
+   {
+    "name": "first_paid_movement_id",
+    "type": "",
+    "req": "",
+    "example": "",
+    "raw": "first_paid_movement_id"
+   },
+   {
+    "name": "holder_check",
+    "type": "`not_checked`, `same`, `differs`",
+    "req": "",
+    "example": "",
+    "raw": "holder_check (`not_checked`, `same`, `differs`)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "supplier_change",
+  "holds": "supplier, kind, fields, source, requested by, state (vendors.md:309)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `supplier_change`",
+  "cites": [
+   [
+    "vendors",
+    "309"
+   ]
+  ],
+  "agent": "`?` (DM-Q3)",
+  "table": "`supplier_change`; no migration yet",
+  "area": "vendors",
+  "prefix": "sch_",
+  "fields": [
+   {
+    "name": "supplier_id",
+    "type": "nullable for a new supplier",
+    "req": "",
+    "example": "",
+    "raw": "supplier_id (nullable for a new supplier)"
+   },
+   {
+    "name": "kind",
+    "type": "`create`, `edit`",
+    "req": "",
+    "example": "",
+    "raw": "kind (`create`, `edit`)"
+   },
+   {
+    "name": "fields",
+    "type": "jsonb: field, old, new",
+    "req": "",
+    "example": "",
+    "raw": "fields (jsonb: field, old, new)"
+   },
+   {
+    "name": "source",
+    "type": "`person`, `form`, `import`, `bill`, `accounting`",
+    "req": "",
+    "example": "",
+    "raw": "source (`person`, `form`, `import`, `bill`, `accounting`)"
+   },
+   {
+    "name": "requested_by",
+    "type": "person, or null for a form",
+    "req": "",
+    "example": "",
+    "raw": "requested_by (person, or null for a form)"
+   },
+   {
+    "name": "state",
+    "type": "`pending`, `approved`, `rejected`, `cancelled`",
+    "req": "",
+    "example": "",
+    "raw": "state (`pending`, `approved`, `rejected`, `cancelled`)"
+   }
+  ],
+  "how": "row-prose"
+ },
+ {
+  "record": "balance_snapshot",
+  "holds": "entity, bank account, balance, currency, as-of time, source (bank read) (cash-forecast.md:201)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `balance_snapshot`",
+  "cites": [
+   [
+    "cash-forecast",
+    "201"
+   ]
+  ],
+  "agent": "read only",
+  "table": "written by svc-cash's migration",
+  "area": "cash-forecast",
+  "prefix": "bal_",
+  "fields": [
+   {
+    "name": "id",
+    "type": "id",
+    "req": "yes",
+    "example": "`bal_2204d20261117`",
+    "group": "id",
+    "ntype": 1
+   },
+   {
+    "name": "organisation_id",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "entity_id",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "bank_account_iban",
+    "type": "id, text",
+    "req": "yes",
+    "example": "",
+    "group": "organisation_id, entity_id, bank_account_iban",
+    "ntype": 3
+   },
+   {
+    "name": "on_date",
+    "type": "date (Brussels)",
+    "req": "yes; unique (`bank_account_iban`, `on_date`)",
+    "example": "2026-11-17",
+    "group": "on_date",
+    "ntype": 1
+   },
+   {
+    "name": "current",
+    "type": "Money",
+    "req": "no (null when the bank does not say)",
+    "example": "€18,420.55",
+    "group": "current",
+    "ntype": 1
+   },
+   {
+    "name": "available",
+    "type": "Money",
+    "req": "no",
+    "example": "null",
+    "group": "available",
+    "ntype": 1
+   },
+   {
+    "name": "read_at",
+    "type": "instant",
+    "req": "yes",
+    "example": "2026-11-17T09:12:00+01:00",
+    "group": "read_at",
+    "ntype": 1
+   }
+  ],
+  "how": "heading-table"
+ },
+ {
+  "record": "pay_back_setting",
+  "holds": "entity, kilometre rate, approver rule, payment day, message pattern (reimbursements.md:366)",
+  "kind": "STATE",
+  "home": "tramp's Postgres, table `pay_back_setting`",
+  "cites": [
+   [
+    "reimbursements",
+    "366"
+   ]
+  ],
+  "agent": "read only",
+  "table": "written by svc-pay-backs's migration",
+  "area": "reimbursements",
+  "prefix": null,
+  "fields": [],
+  "how": "none"
+ }
+]

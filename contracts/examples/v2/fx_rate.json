@@ -1,0 +1,12 @@
+{
+  "id": "fxr_demoa441c9",
+  "currency": "EUR",
+  "rateDate": "2026-11-17",
+  "perEuro": {
+    "micros": 420000,
+    "currency": "EUR",
+    "per": "km"
+  },
+  "source": "Example",
+  "readAt": "2026-11-17T09:12:00+01:00"
+}

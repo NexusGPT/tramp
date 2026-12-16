@@ -1,0 +1,15 @@
+{
+  "id": "wbl_democ9a130",
+  "organisationId": "org_demo01",
+  "workbookId": "wb_demo01",
+  "tabName": "Example",
+  "dataset": "movement",
+  "filters": {},
+  "columns": [
+    "example"
+  ],
+  "flags": [
+    "example"
+  ],
+  "refreshedAt": "2026-11-17T09:12:00+01:00"
+}

@@ -1,0 +1,14 @@
+{
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "reminderDays": [
+    1
+  ],
+  "afterDueDays": [
+    1
+  ],
+  "disputeText": "Example",
+  "escalationText": "Example",
+  "escalateAfterDays": 1,
+  "tone": "friendly"
+}

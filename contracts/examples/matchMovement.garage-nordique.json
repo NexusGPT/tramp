@@ -1,0 +1,47 @@
+{
+  "pair": {
+    "id": "pair_gn20261117",
+    "movementId": "mv_gn20261017",
+    "documentId": "doc_gnphoto001",
+    "rule": "four details match",
+    "createdAt": "2026-11-17T09:20:00+01:00",
+    "state": "confirmed",
+    "confirmedBy": "per_camille1",
+    "confirmedAt": "2026-11-17T09:20:00+01:00",
+    "candidateGroup": null
+  },
+  "openItem": {
+    "id": "oi_gn20261017",
+    "entityId": "ent_aurore01",
+    "movementId": "mv_gn20261017",
+    "state": "closed",
+    "openedOn": "2026-10-18",
+    "askedDate": "2026-10-17",
+    "remindersSent": 3,
+    "lastRemindedOn": "2026-11-14",
+    "handedOverOn": null,
+    "reason": null,
+    "closedAt": "2026-11-17T09:20:00+01:00",
+    "closedBy": "match"
+  },
+  "next": {
+    "kind": "document",
+    "entity": {
+      "id": "ent_aurore01",
+      "name": "Centre Aurore"
+    },
+    "supplier": {
+      "id": "sup_cabalpha1",
+      "name": "Cabinet Alpha"
+    },
+    "amount": {
+      "cents": 81743,
+      "currency": "EUR"
+    },
+    "movementId": "mv_ca20261029",
+    "paidOn": "2026-10-29",
+    "state": "late",
+    "daysSincePayment": 19,
+    "daysLeftBeforeHandOver": 9
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "alr_demo357aa7",
+  "organisationId": "org_demo01",
+  "entityId": "ent_demo01",
+  "kind": "kilometre",
+  "country": "Example",
+  "vehicleClass": "Example",
+  "tier": "Example",
+  "rate": {
+    "micros": 420000,
+    "currency": "EUR",
+    "per": "km"
+  },
+  "validFrom": "Example",
+  "validTo": "Example",
+  "scope": "Example",
+  "source": "Example"
+}
