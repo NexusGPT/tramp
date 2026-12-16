@@ -1,6 +1,13 @@
-<a href="https://github.com/NexusGPT/tramp"><img src="docs/images/banner.png" alt="tramp, the open-source Ramp alternative, on Mac, Windows, iPhone, the browser and the web" width="100%"></a>
+<img src="docs/images/banner.svg" alt="tramp" width="100%">
 
-<h3 align="center">Every payment has its invoice. Every bill has its approval.<br>Your bank, your server, your code.</h3>
+<h1 align="center">The open-source Ramp alternative</h1>
+
+<p align="center">
+  <b>Every payment has its invoice. Every bill has its approval.</b><br>
+  Your bank, your server, your code.
+</p>
+
+<p align="center">iPhone &nbsp;·&nbsp; Web &nbsp;·&nbsp; Mac &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Browser extension</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-6AE6F9?style=for-the-badge&labelColor=08090C" alt="MIT licence"></a>
